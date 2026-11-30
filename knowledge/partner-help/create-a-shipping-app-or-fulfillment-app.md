@@ -36,7 +36,7 @@ To create a new application, follow these steps:
 
 ​
 
-(https://downloads.intercomcdn.com/i/o/893756245/47843cc57ca0dd2267a3524d/SHipping+1.png?expires=1794346200&signature=0dbf9e0a349c968abc71ccee65ef741fbb2f6971fd2d560070ffe983fb855052&req=fCkkEcx4n4VaFb4f3HP0gEPlU%2Fd0kjln%2FG3xllGBKoxNo6rpkg6jXVOayjTj%0A9sw%3D%0A)
+(https://downloads.intercomcdn.com/i/o/893756245/47843cc57ca0dd2267a3524d/SHipping+1.png?expires=1796059800&signature=bbdf22db25b7ea1432fe5d9bc3db1d28c7685fefcae18632882c6217b8d6ed03&req=fCkkEcx4n4VaFb4f3HP0gEPlUfR1nTNn%2FG3xllGBKozgqWkYP1XythHmWDY9%0AjvI%3D%0A)
 
 - **company name:** The name of your App that will appear to the merchant. "make sure to write the App name in Arabic and English Language"
 
@@ -66,7 +66,7 @@ To create a new application, follow these steps:
 
 ## 2. Implement OAuth
 
-(https://downloads.intercomcdn.com/i/o/893758024/ddc2b353e0425c69dc646b13/Shipping+2.png?expires=1794346200&signature=44557fcdb3b0fa585288b33e41c89d85031ea435d6a5e48d87fe76cb1d2f2a03&req=fCkkEcx2nYNbFb4f3HP0gBf7kS0SxRS2BIw%2BxE%2FfskTov9icHxjcXy2g5Nel%0A%2BI2%2FM1Df%2FLZXqR6YwA%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/893758024/ddc2b353e0425c69dc646b13/Shipping+2.png?expires=1796059800&signature=1fc7c1799509e4d09099b5332b027718ef548ef2a6383dd20c32644c39a89009&req=fCkkEcx2nYNbFb4f3HP0gBf7ky4Tyh62BIw%2BxE%2FfskSXCaXA1XsRp0BvG4Vk%0Arqk2DrHmNhtmLW0T4w%3D%3D%0A)
 
 In this section, you can set up your OAuth. You'll be provided with your OAUTH 2.0 ENDPOINT, CLIENT ID, and CLIENT SECRET, to set up three requirements:
 
@@ -90,7 +90,7 @@ Our Standard APIs (https://docs.zid.sa/start-here)
 
 In this section, you can set up your shipping option details to appear in your App page and be seen by the merchants.
 
-(https://downloads.intercomcdn.com/i/o/893760116/8fa391e439fadcf481a9e9a8/Shipping+3.png?expires=1794346200&signature=c6d7baa03990da61ea9d2ec51d6c7f34e7dcc6a9db2b4f568d8ab191a865e7bd&req=fCkkEc9%2BnIBZFb4f3HP0gMFwITBRn3fg7bpq4LdIBJyTTh0RXQ2srKGlD6%2Fv%0A5GzPiA81bKa6N9zJfA%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/893760116/8fa391e439fadcf481a9e9a8/Shipping+3.png?expires=1796059800&signature=4441c0fe7bc0366ae3a9934422cbec44cbb8f37208289a52dc83fc993aa5ccc6&req=fCkkEc9%2BnIBZFb4f3HP0gMFwIzNQkH3g7bpq4LdIBJxSufR1jpndiYhT4bBs%0A1FHVDenndGKLTKW97g%3D%3D%0A)
 
 - **Delivery/Pickup coverage:** Select the countries and cities covered by your company
 
@@ -122,13 +122,13 @@ The merchant needs to request an activation and prices are according to the cont
 
 **Note that the merchant** will need to set up the shipping option manually from his dashboard.
 
-(https://downloads.intercomcdn.com/i/o/893786951/2c8724dd8fb28fa5ef5aceac/Screenshot+2023-11-27+at+12.33.59%E2%80%AFPM.png?expires=1794346200&signature=f26982d18c955a01a5a114a47b9a2c96f71d7cae68fee195774175a0afd0711f&req=fCkkEcF4lIReFb4f3HP0gNFDb4ixWRnw9V2q0tIvGKx5XgGixo4r93i%2FiYDA%0AK1Tw8haJrQJnIf3b7Q%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/893786951/2c8724dd8fb28fa5ef5aceac/Screenshot+2023-11-27+at+12.33.59%E2%80%AFPM.png?expires=1796059800&signature=a1b15cf822e2c44fe7052d2e7bceb7cbd4a15844cec6a0067a826a0f8677b7b8&req=fCkkEcF4lIReFb4f3HP0gNFDbYuwVhPw9V2q0tIvGKwQ%2Fjk4PuInKFdB%2BUm8%0APG4FW%2FX9ZBzzAByKhw%3D%3D%0A)
 
 ### Fixed price
 
 By using this model, the merchant account will activate immediately and the prices are fixed
 
-(https://downloads.intercomcdn.com/i/o/893785556/dd23fa10d40fdb55d0bc73f9/Shipping+4.png?expires=1794346200&signature=9642e56bb3529563889b3d2b740fa890ebf95938d0ef36916ad5489bf75c2ef3&req=fCkkEcF7mIRZFb4f3HP0gKO0v17wTXcV1245s7%2BHpfo5cNn8HLJEEiBUA4TE%0ANg2FOkttENbbEBaDqg%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/893785556/dd23fa10d40fdb55d0bc73f9/Shipping+4.png?expires=1796059800&signature=beac86332473bc039d44e8e1907b793bb00281fb821b3bd40143faa8a5d3aae6&req=fCkkEcF7mIRZFb4f3HP0gKO0vV3xQn0V1245s7%2BHpfpGsCCEnHXCKQuzl0Dv%0AmZ%2BYt5z3LU1POQVmkQ%3D%3D%0A)
 
 - Add customization
 
@@ -172,7 +172,7 @@ For more information about webhooks, check our technical references (https://doc
 
 These webhooks are for companies that provide **only** Shipping services. As a shipping system, you're required to subscribe in **4 webhooks**. 2 for order updates, and 2 for App updates
 
-(https://downloads.intercomcdn.com/i/o/893798406/dd3d88449bf96ca9c49b5765/webhooks+sh.png?expires=1794346200&signature=a99736ea4e000b4a9ffb5d651546878f5400e5a505b27889398859ea731a756c&req=fCkkEcB2mYFZFb4f3HP0gIte%2BK%2Bkv0LbUgKKzEvLo4Dq%2FMCHIZ7tjmSpFVJ%2B%0AcoYibgGl0UgJ1MaIMQ%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/893798406/dd3d88449bf96ca9c49b5765/webhooks+sh.png?expires=1796059800&signature=06cb409d1f4d5b3972ed2e2d4f1ef786855f5066d19984464497838980b5a95b&req=fCkkEcB2mYFZFb4f3HP0gIte%2BqylsEjbUgKKzEvLo4DQpp1s15W2drXqFi1H%0AXGVcCgP3CPLeEN8wZg%3D%3D%0A)
 
 - **Create webhooks for Order updates:**
 
@@ -194,9 +194,9 @@ These webhooks are for companies that provide Shipping and Fulfillment services,
 
 As a Shipping and Fulfillment company, you're required to subscribe to **13 webhooks**. 3 for order updates, 2 for App updates, 4 for products updates, and 4 for Fulfillment options
 
-(https://downloads.intercomcdn.com/i/o/893800704/b5bfb4a7cedf39227bc01a09/ff+1.png?expires=1794346200&signature=56f588a330ace24bba9ebb9e58e02caede5ceefaec380b230c32eb02ab248e03&req=fCkkHsl%2BmoFbFb4f3HP0gC2wt6%2F9SD1vUBhAVJxziA9bH1i5rfaEAEhIrKSQ%0AOgCvQNEfG6%2FicpkZZg%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/893800704/b5bfb4a7cedf39227bc01a09/ff+1.png?expires=1796059800&signature=6c2a72dc53ee0ec5100c570a0740c4a14853e7c54abb5400d3c0cb35634069ce&req=fCkkHsl%2BmoFbFb4f3HP0gC2wtaz8RzdvUBhAVJxziA8t%2BZVUxVDGL9hkZd2m%0AcP4vh66DtlaUdTXKNw%3D%3D%0A)
 
-(https://downloads.intercomcdn.com/i/o/893800796/2cbfed3ad3fede426ff85fbd/ff2+.png?expires=1794346200&signature=ea7f687baed0c979e4fdfa5b2ce6b23979c9c3e846bf6fee107b281a12b80549&req=fCkkHsl%2BmohZFb4f3HP0gCaMQW7XUiGW4U0tkAtzhVxQ3QSsIxsllRvqZ5D%2B%0AjQjRREuxexQXHR9stA%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/893800796/2cbfed3ad3fede426ff85fbd/ff2+.png?expires=1796059800&signature=57aa83d9259aeca2cea862f82f544517284527a11dd53e0c91a6e3477abb3775&req=fCkkHsl%2BmohZFb4f3HP0gCaMQ23WXSuW4U0tkAtzhVzQJJnZsIi5CKQuEtVP%0AFaKZrpgYqToSRnQYIQ%3D%3D%0A)
 
 **1. Create webhooks for Orders updates:**
 
@@ -288,9 +288,9 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/15544622-guide-to-integrating-shipping-systems-with-the-zid-platform)
 
-- Creation of the Last Mile Shipping App part 4
+- Creation of the Last Mile Shipping App part 1
 
-(https://help-partner.zid.sa/en/articles/15545553-creation-of-the-last-mile-shipping-app-part-4)
+(https://help-partner.zid.sa/en/articles/15545034-creation-of-the-last-mile-shipping-app-part-1)
 
 - Creating and Setting Up a Shipping & Fulfillment App - part 2
 

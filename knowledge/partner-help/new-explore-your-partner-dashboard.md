@@ -7,7 +7,7 @@ title: "New: Explore Your Partner Dashboard"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-02
+updated: 2026-11-25
 source_url: https://help-partner.zid.sa/en/articles/17731590-new-explore-your-partner-dashboard
 tags: [from-docs-site, partner-help-center]
 language: en
@@ -58,7 +58,7 @@ The left sidebar is your primary navigation tool. Some sections contain expandab
 
 ## **2. Dashboard Overview**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765176445/e865025a77781e06ab9eb931e62e/image.png?expires=1794346200&signature=ce82369ee4b18fc795e8f1dfd2dd86f8707c55af9fff2b1022d27a207b5621bc&req=dichE8h5m4VbXPMW1HO4zekYfKlSJ83%2B%2BO9xvn%2Bff3jUuO3%2FS77z3kfsZmx2%0AigEmwYMVXCcS1BR2SqQ%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765176445/e865025a77781e06ab9eb931e62e/image.png?expires=1796059800&signature=ff4aaf7b1926de4cfebb894d088aab6568f8e6d21f4f2902ed2fe4f9173c6179&req=dichE8h5m4VbXPMW1HO4zekYfKtRJsL0%2BO9xvn%2Bff3iLlTy7NF%2BzS4McgEKM%0AADcyBqNrM2Vrwl0oK9Q%3D%0A)
 
 **Navigation:** `Partner Dashboard → Dashboard`
 
@@ -170,7 +170,7 @@ To review a specific reporting period:
 
 ## **3. Apps**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765180145/5505a29fda5e9521e1a6df6bc278/image.png?expires=1794346200&signature=e56b6241d0d8718f4bd83c6998e4019cec00b4e6e81a20da89f0349fd5f1ac49&req=dichE8h2nYBbXPMW1HO4zZ5MyIbvwS0ede3Dbp15d8EWBRd4HWFEes1gDTCg%0AolYkBnj5MH8yCKTwe1A%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765180145/5505a29fda5e9521e1a6df6bc278/image.png?expires=1796059800&signature=676c6d1588c49b4cdb86f6bb87c3da5910f76cf951f72ecd8633660142bd5fc1&req=dichE8h2nYBbXPMW1HO4zZ5MyITswCIUde3Dbp15d8HdONKlG0%2FlWT6J4NXq%0Ap4FzxMWr7pf5Cj2npjI%3D%0A)
 
 **Navigation:** `Partner Dashboard → Apps`
 
@@ -206,21 +206,25 @@ Depending on the application and its status, you can use this area to:
 
 - Manage available application settings.
 
-#### Creating a new application
-
 To start creating an application:
 
-- Open **Apps → All Apps**.
+- Complete your required bank and business details in the Partner Dashboard.
 
-- Select the available application creation action.
+- Navigate to **Apps → All Apps**.
 
-- Choose the appropriate application type.
+- Click **Create application**.
+
+- If prompted, review and accept the current **App Terms & Conditions**.
+
+- Select the appropriate application type.
 
 - Complete the required application information.
 
 - Follow the relevant application creation and submission process.
 
-The available steps depend on whether you're developing a public or private application.
+**Important:** Both new and existing partners must complete their bank and business details and accept the current Terms & Conditions before creating an application. If Zid publishes a new version, an authorized user must accept it before the account can create another application.
+
+For detailed prerequisites, see Accepting Zid Partner Terms & Conditions (https://help-partner.zid.sa/en/articles/18346966-accepting-zid-partner-terms-conditions).
 
 **Related guides:**
 
@@ -332,7 +336,7 @@ This is particularly useful when investigating installation issues, subscription
 
 ## **4. Themes**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765212075/3b5df78916244fa18244230b14c8/image.png?expires=1794346200&signature=ed2d3ad2145e25da363ea61a6ba7441ea41dd7c667719e8c5bd28ce451d8e059&req=dichE8t%2Fn4FYXPMW1HO4zYNYsLg6eS%2BaX6v%2BFmRLfIvy82FBK20%2BfmoB2jX4%0AhrfmWr10hu7dUxkqX5c%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765212075/3b5df78916244fa18244230b14c8/image.png?expires=1796059800&signature=412d83cb04a356551a523d4db196db96c0365e38a38176d5bc941197c63426ea&req=dichE8t%2Fn4FYXPMW1HO4zYNYsLo5eCCQX6v%2BFmRLfIsRMG0qH5ZoAZ3NLU96%0A6Po%2FiFSMZBNkWx3Bii4%3D%0A)
 
 **Navigation:** `Partner Dashboard → Themes`
 
@@ -366,17 +370,21 @@ You can use it to:
 
 - Access theme management actions.
 
-### Create or update a theme
+## Create or update a theme
 
 - Navigate to **Themes → All Themes**.
 
-- Select the available creation action to start a new theme, or open an existing theme.
+- Click **Add theme** to create a new theme, or open an existing theme to update it.
+
+- When creating a theme, ensure your bank and business details are complete. If prompted, review and accept the current **Theme Terms & Conditions**.
 
 - Complete or update the relevant theme information.
 
 - Follow the submission or change-request workflow when applicable.
 
 Changes to a published theme may require review before becoming visible to merchants.
+
+**Note:** These prerequisites also apply to existing partners. If Zid publishes a new version of the Theme Terms & Conditions, an authorized user must accept it before creating another theme.
 
 For detailed instructions, see Create & Update Your Public Theme (https://help-partner.zid.sa/en/articles/11471777-create-update-your-public-theme).
 
@@ -388,7 +396,13 @@ The **Product Landing Pages** section provides access to landing-page offerings 
 
 Use this section to review and manage the available product landing-page listings and their related information.
 
-For guidance on preparing and publishing themes or landing-page offerings, visit the Theme Support collection (https://help-partner.zid.sa/en/collections/7131520-theme-support).
+**Note:** Before creating a landing page, you must complete your required bank and business details and accept the current Terms & Conditions.
+
+Landing pages use the same Terms & Conditions text as themes, but acceptance is recorded separately. Even if you've already accepted the Theme Terms & Conditions, you'll be asked to accept them once for landing pages when creating your first landing page.
+
+- For more information, see Accepting Zid Partner Terms & Conditions (https://help-partner.zid.sa/en/articles/18346966-accepting-zid-partner-terms-conditions).
+
+- For guidance on preparing and publishing themes or landing-page offerings, visit the Theme Support collection (https://help-partner.zid.sa/en/collections/7131520-theme-support).
 
 ### 4.3 Theme Dashboard
 
@@ -450,7 +464,7 @@ This information is useful when tracking theme sales, reviewing merchant purchas
 
 ## **5. Shipping Apps**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765185380/0588c2fe86f2540a65de269b66a7/image.png?expires=1794346200&signature=1d65d95c676b3025f93c68d3c0e6ffa1342d55143dbacec3ff5eafe165218da8&req=dichE8h2mIJXWfMW1HO4zcVVbatGHy4twOjlP2DcEbjzhVrViFdseXTmnO3q%0AJhVF0q4%2FHK820UcaAVU%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765185380/0588c2fe86f2540a65de269b66a7/image.png?expires=1796059800&signature=0df200fc76a861c5e8bb8abef30913bbb856739e68f6ab6421421f0db3d5f6ff&req=dichE8h2mIJXWfMW1HO4zcVVbalFHiEnwOjlP2DcEbjv2NCgCdHn5SMHtO%2BB%0AbUlTKmxDgZfLVmGEQ2g%3D%0A)
 
 **Navigation:** `Partner Dashboard → Shipping Apps`
 
@@ -486,7 +500,7 @@ Review merchant activation activity associated with your shipping applications.
 
 ## **6. Coupons**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765187397/83e1439e78380e2c7b59db472e71/image.png?expires=1794346200&signature=9c241958cce6581c404a995d07336875bbb57e185f9b24e2692cf0c81a2aa6e3&req=dichE8h2moJWXvMW1HO4zeFBTX4Jzp3AxBnly50wOY4bCW7Nz%2B%2F6tunDwNTy%0AIEmbW3itv%2BN5HNWQix8%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765187397/83e1439e78380e2c7b59db472e71/image.png?expires=1796059800&signature=d0981329e9fca5f00a5eb198d010bd8be4712b44e8f43f8f8ddee9202c7cbdf5&req=dichE8h2moJWXvMW1HO4zeFBTXwKz5LKxBnly50wOY6kxBO7xbj4UMDxAVwz%0AFttVbFzAIwaqtuVDAy8%3D%0A)
 
 **Navigation:** `Partner Dashboard → Coupons`
 
@@ -584,7 +598,7 @@ You can also restrict usage at the individual store level when supported.
 
 ## **7. Development Store**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765216353/62a700f75aeed0418fe00e0dfe0a/image.png?expires=1794346200&signature=fe6510f1314607a7d2f13b0a7210e72b27ce8177bc81aa3c25de3d4e68d228a5&req=dichE8t%2Fm4JaWvMW1HO4zbzeJkEq5LwQcFZ%2BJmlZJ9YCyyRyx%2Fa%2BKqvblTvZ%0A%2FrbsNaEeEJ5BbiO5Vj0%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765216353/62a700f75aeed0418fe00e0dfe0a/image.png?expires=1796059800&signature=8edee5e16df7dfc67d6f4c5fb62ebb667286636cbf8bf25cf3323c1ceed68229&req=dichE8t%2Fm4JaWvMW1HO4zbzeJkMp5bMacFZ%2BJmlZJ9Z0KRJH%2F4rw1whwUphR%0APhq5on7h9QjJYRvbCBk%3D%0A)
 
 **Navigation:** `Partner Dashboard → Development Store`
 
@@ -642,7 +656,7 @@ For more guidance on development and publishing, see Integration and Development
 
 ## **8. AI Connections**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765217705/9a981ee36746409b4196a93c7de9/image.png?expires=1794346200&signature=5b2111fd4b0f5eff20e4445b6722cac7e079f92efccf90bd0f523e7c7baa1438&req=dichE8t%2FmoZfXPMW1HO4zehZPMtNcZDG%2F78lZHQp2GdH5Wz%2BT%2FfmLiu%2Bm9hm%0AC6M%2FPgnDA8J0q5jXRtA%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765217705/9a981ee36746409b4196a93c7de9/image.png?expires=1796059800&signature=edbcf2a39161c63aeb14cf018079b1a5276e052d164a11b48a2f414a98b5b792&req=dichE8t%2FmoZfXPMW1HO4zehZPMlOcJ%2FM%2F78lZHQp2GfsTbXfZZmKvCJIbFRh%0Asap14wgkVgYrOuJKO%2FI%3D%0A)
 
 **Navigation:** `Partner Dashboard → AI Connections`
 
@@ -678,7 +692,7 @@ For setup instructions and supported tools, see Connect Your Zid Partner Account
 
 ## **9. Webhooks**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765219849/7bb46fd4ecaeb34d8903cb3bfbc5/image.png?expires=1794346200&signature=9739faac832192d7a9ef87c4c07ba8f78c6bd3bdfd34bdab51a55b5c8651990d&req=dichE8t%2FlIlbUPMW1HO4zbodG4zs4Pd8%2FSP%2B3I0mg%2FKHxnj2YJGLbnQN9ahm%0AoU4QnkgDNEpmSenEIQQ%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765219849/7bb46fd4ecaeb34d8903cb3bfbc5/image.png?expires=1796059800&signature=a36091c275528e7a0b3db6e575a1fac5538df0a7e72af4a9db257dc0982d77e9&req=dichE8t%2FlIlbUPMW1HO4zbodG47v4fh2%2FSP%2B3I0mg%2FKFbWZ7n4WRGr2an81c%0ApsFHuVK6CGN%2FmIilZzA%3D%0A)
 
 **Navigation:** `Partner Dashboard → Webhooks`
 
@@ -746,93 +760,91 @@ When investigating a delivery issue:
 
 For technical integration details, refer to the Zid Developer Documentation (https://docs.zid.sa/).
 
-## **10. Partnership**
+## 10. Partnership
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765220996/d68f783e753183a1a3d94c771e1c/image.png?expires=1794346200&signature=b0d9054cd0befcad99fa3a193c43212a9567152c34fde867613186318abaec5e&req=dichE8t8nYhWX%2FMW1HO4zfEKvid1NvU%2B0DS1D9ty2UBfh64CLVLbcoCC9xlG%0AzhPk6pM3B5osCbsnwkA%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2802261354/474035de93cf71f63372c02dfe30/image.png?expires=1796059800&signature=ab01371c418f4dd1dceac4f1ffa82a5f8c4d567812a0c433670568a08e54d79b&req=dignFMt4nIJaXfMW1HO4ze5Rn9LEZXpsHNWou6C4L9yS639enLPCjMRIFVQ8%0AGjORLNaFBehW00Te79M%3D%0A)
 
 **Navigation:** `Partner Dashboard → Partnership`
 
-The **Partnership** section helps you manage the business and agreement information associated with your relationship with Zid.
+The Partnership section helps you manage your business information and partnership details with Zid.
 
-This section is relevant when completing formal partnership requirements for eligible public applications, themes, and shipping integrations.
+Before creating an app, theme, or landing page, you must complete your required bank and business details and accept the current Terms & Conditions.
 
-### Partnership information
+### Partnership Information
 
-Depending on the partnership process, you may need to provide information about:
+The following information is required based on your bank account location and partner type.
 
-- The authorized partnership representative.
+**Bank Details**
 
-- Contact information.
+- **IBAN:** Provide a valid IBAN, or a bank account number if your country doesn't use IBAN.
 
-- Business registration information.
+- **SWIFT Code:** Required for all bank accounts.
 
-- Financial contacts.
+- **Routing Number:** Required for US bank accounts.
 
-- Required documents and agreements.
+**Business Details**
 
-### Assign a partnership representative
+- **Companies:** Provide your Commercial Registration (CR) number and upload the CR document.
 
-The partnership representative serves as an authorized point of contact for the agreement process.
+- **Saudi-banked companies:** Indicate whether you're VAT-registered. If yes, provide your VAT number.
 
-The representative may be:
+- **Freelancers:** Provide a passport or national ID.
+
+**Important:** These requirements apply to both new and existing partner accounts. If your information is incomplete, you cannot create a new app, theme, or landing page until you provide the missing details.
+
+### Accepting Terms & Conditions
+
+Zid uses electronic Terms & Conditions acceptance instead of the previous contract upload and approval process.
+
+To accept the terms:
+
+- Complete your required bank and business details in the Partner Dashboard.
+
+- Select the appropriate creation action:
+
+- **Apps:** Navigate to **Apps → All Apps → Create application**.
+
+- **Themes:** Click **Add theme**.
+
+- **Landing Pages:** Click **Create Landing Page**.
+
+- Review the Terms & Conditions document when prompted.
+
+- Select the acceptance checkbox and click **Accept**.
+
+- Continue creating your app, theme, or landing page.
+
+**Note:** Apps, themes, and landing pages have separate acceptance records. Landing pages use the same Terms & Conditions text as themes, but you'll be asked to accept it separately when creating your first landing page, even if you've already accepted it for themes.
+
+For detailed instructions, see Accepting Zid Partner Terms & Conditions (https://help-partner.zid.sa/en/articles/18346966-accepting-zid-partner-terms-conditions).
+
+### Who Can Accept?
+
+Only the following users can accept the Terms & Conditions:
 
 - The partner account owner.
 
-- An authorized member of the partner's organization.
+- A team member with the `manage.partner.partnership.details` permission.
 
-Make sure the selected person is authorized to manage the partnership process and communicate with Zid.
+**Account-Level Acceptance**
 
-### Individual and company information
+Acceptance applies to the entire partner account, not individual team members.
 
-The information required may differ based on your partner type.
+Once an authorized user accepts the current Terms & Conditions, other team members can proceed with creation according to their assigned permissions without accepting the same version again.
 
-**Individual partners**
+Acceptance is recorded separately for each document type and version and is recognized across both Partner Dashboards.
 
-**Company partners**
+**New Terms & Conditions Versions**
 
-Country and city
+If Zid publishes a new version, an authorized user must review and accept it before the account can create another app, theme, or landing page under the affected document type.
 
-Legal company name
+**Important:** There is no fixed acceptance deadline. However, you cannot create new apps, themes, or landing pages until the required account information is complete and the current Terms & Conditions have been accepted.
 
-Business or correspondence address
-
-Registered business address
-
-Identification documents
-
-Commercial registration information
-
-Applicable freelance documentation
-
-Applicable VAT registration information
-
-Additional details may be requested depending on the agreement and partner type.
-
-### Partnership agreements
-
-The Partnership section also provides access to relevant agreement workflows and records.
-
-Depending on your service type and agreement status, you may be able to:
-
-- Review agreement requirements.
-
-- Provide the requested partnership details.
-
-- Initiate an applicable agreement process.
-
-- Track agreement progress.
-
-- Review existing agreements.
-
-- Access approved agreement documents.
-
-**Important:** Partnership requirements differ by offering type. Private app activation follows its own process and should not be assumed to require the same agreement workflow as public marketplace offerings.
-
-For more information, see Integration and Development Cycle (https://help-partner.zid.sa/en/articles/8716995-integration-and-development-cycle).
+For more information about the development process, see Integration and Development Cycle (https://help-partner.zid.sa/en/articles/8716995-integration-and-development-cycle).
 
 ## 11. Team Management
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765222053/acb37eac5539bea46fb9e47194c9/image.png?expires=1794346200&signature=43b222f81453f708c7a5e6b4332528113eee9557067ea693d31e2ad6ecbf4efc&req=dichE8t8n4FaWvMW1HO4zV%2FqRjDdHWU5Ok9bJiXDM8lnnkpv5v2MpCTP07OO%0AcAPQcKe8z5KWc8g7tdo%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765222053/acb37eac5539bea46fb9e47194c9/image.png?expires=1796059800&signature=ab88e520d3c57a46be05857fa105fe0190b47385f534ccecf2b0ff824e390324&req=dichE8t8n4FaWvMW1HO4zV%2FqRjLeHGozOk9bJiXDM8nyrCRKvBYFSLwffAPr%0AnbjCHpxZ%2BVeOGDzqec8%3D%0A)
 
 **Navigation:** `Partner Dashboard → Team Management`
 
@@ -900,9 +912,11 @@ Available permission categories can include:
 
 - **Users Management:** Add, update, and manage team members.
 
-- **Manage Partnership Information:** Maintain partnership details and update the account's Zid Communications Email. Team members without this permission can view the email but cannot edit it.
+- **Manage Partnership Information:** Allows authorized team members to manage partnership details, update the Zid Communications Email, and accept the current Partner Terms & Conditions. Accepting the terms requires the `manage.partner.partnership.details` permission.
 
 - **Manage Development Stores:** Create and manage development stores.
+
+- **Support tickets:** Allows team members to access and manage merchant support tickets assigned to the partner account.
 
 The available permissions may depend on the account and role configuration.
 
@@ -922,7 +936,7 @@ To remove someone who no longer requires access:
 
 ## 12. **Payments**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765224300/6df0007cff6c2d48408378d79c86/image.png?expires=1794346200&signature=1db9ca69c95e8ae64f0cc6d786e08077374044e4f127311822557287b2513aea&req=dichE8t8mYJfWfMW1HO4zXufIVqtebUgrUoxgQ75uBbbOiIrHvMUo0FVlG5r%0AmCOW1ncDNxHNjLYvfj8%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765224300/6df0007cff6c2d48408378d79c86/image.png?expires=1796059800&signature=2596dcd1c80af3169aaad774a63c65dec4ed21e29b6204631862c1b23f9ee496&req=dichE8t8mYJfWfMW1HO4zXufIViueLoqrUoxgQ75uBaLRJNtitrzqOXjjaNc%0Av4iMPOof3lBRl0IXZXM%3D%0A)
 
 **Navigation:** `Partner Dashboard → Payments`
 
@@ -1058,7 +1072,7 @@ Use this section to review or manage available bank account details as permitted
 
 ## **13. My Profile and Account Settings**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2781754395/f99c49d49e47a32efaac0b7815ad/image.png?expires=1794346200&signature=0decc88f7a5fb65dbac4420044ba69f1897e8f1602de0407c4f8f3dc1b5bac32&req=dicvF857mYJWXPMW1HO4zbLJVLD2C%2F6BplNcI6LS3yMaD3M0PIUF1FqZMSiJ%0AWsjtyiz3xULlt0TbXeQ%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2781754395/f99c49d49e47a32efaac0b7815ad/image.png?expires=1796059800&signature=9534025a6612993d7b2e20b58dd4113de64da03e6913f6e5b379d5cb910cfdf7&req=dicvF857mYJWXPMW1HO4zbLJVLL1CvGLplNcI6LS3yMQ3RjLnva6q%2FyJ6gAE%0AJBY3lBKos1M2gmqZDbY%3D%0A)
 
 You can access personal and account-related controls through the account menu in the upper-right area of the dashboard.
 
@@ -1086,7 +1100,7 @@ Keep these details accurate so Zid can contact you when needed.
 
 ### Z**id Communications Email**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2781758406/574392fd8641779ac5659a894e7b/image.png?expires=1794346200&signature=95a679ab89a9c8762757c4c78d8a25a804056093fcfa3b42fa4cb8d31006c8d2&req=dicvF857lYVfX%2FMW1HO4zZchzCT1RJYCfjPwx3U88wNP4PZLolI0UZjGbKqz%0AHzBwc0d04eqVxp%2F1%2F5U%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2781758406/574392fd8641779ac5659a894e7b/image.png?expires=1796059800&signature=99a80a2ff5dafde3bbb653e445ddd000505fcf8e7734223cbc5e292f1bb95ef4&req=dicvF857lYVfX%2FMW1HO4zZchzCb2RZkIfjPwx3U88wMPE81qaHGyFrs%2FBgnb%0AlRfmr3stCMyU88fRgaU%3D%0A)
 
 The **Zid Communications Email** is your partner account's dedicated email address for receiving:
 
@@ -1154,9 +1168,35 @@ The top navigation bar includes interface preferences such as:
 
 These preferences help you customize your dashboard experience.
 
-## **14. Help & Support**
+## **14. Support Tickets**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765226334/3e50704df225d81a2ad712f048b9/image.png?expires=1794346200&signature=a713e20fa792ed038e19e8baf7248cdcf5f09c2baeb41c8faeacfb22a1a16849&req=dichE8t8m4JcXfMW1HO4zRcW4x3SyM73PB%2BVEF8UZnXTgMa4EgAvTyuO7EGt%0AyKii%2BJhRsKgNhkek%2Ffg%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2828227146/b9de68f55b60d3969e64fab14bdc/image.png?expires=1796059800&signature=ef4216edd5182516b60171a71567600bb68f805d6037051c1f7c9015fc24e7b2&req=diglHst8moBbX%2FMW1HO4zZfJ8Ee2h2w38VPGrvXtrh2bdQ%2FCJ2i5f9ExFsCV%0A9GIn3N4nDbz34sVnA1o%3D%0A)
+
+Navigation: `Partner Dashboard → Support Tickets`
+
+The **Support Tickets** section allows you to manage merchant support requests assigned by Zid for your published apps or themes.
+
+From this page, you can:
+
+- View and filter assigned support tickets.
+
+- Reply to merchants and add internal notes.
+
+- Escalate issues that require Zid's assistance.
+
+- Submit resolutions for merchant confirmation.
+
+- Track ticket progress and status.
+
+**Note:** This section is available to partners with at least one published app or theme. Shipping app support tickets are handled directly by Zid's team.
+
+Team members must have the **Support tickets** permission enabled in Team Management to access this section.
+
+For detailed instructions, see Manage Merchant Support Tickets (https://help-partner.zid.sa/en/articles/18488807-manage-merchant-support-tickets).
+
+## **15. Help & Support**
+
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765226334/3e50704df225d81a2ad712f048b9/image.png?expires=1796059800&signature=ef2fa851accd2093e462aa01e44b32f682a0c75312184cd7a920dc30ad273b5d&req=dichE8t8m4JcXfMW1HO4zRcW4x%2FRycH9PB%2BVEF8UZnX7RiqP2p2mzikSY2qn%0AL9Beb3xDtCxeiImxiww%3D%0A)
 
 If you encounter an issue or need assistance with your Zid Partner account, you can access support resources from the dashboard.
 
@@ -1238,7 +1278,7 @@ You may also find options for community participation, meetings, and additional 
 
 For general partner documentation, visit the Zid Partners Help Center (https://help-partner.zid.sa/en/).
 
-## 1**5. Developer Documentation**
+## 1**6. Developer Documentation**
 
 If you're building applications, integrating with Zid APIs, or developing storefront themes, the technical documentation provides implementation details beyond this dashboard guide.
 
@@ -1258,7 +1298,7 @@ Visit the Zid Developer Documentation (https://docs.zid.sa/) to explore:
 
 **Tip:** Use the Partner Help Center for dashboard workflows and partner operations. Use the Developer Documentation when you need technical implementation details or API specifications.
 
-## **16. Frequently Asked Questions**
+## **Frequently Asked Questions**
 
 ### What's the difference between the main Dashboard and the Theme Dashboard?
 
@@ -1318,7 +1358,7 @@ Open **AI Connections** to access your partner MCP connection information and av
 
 Open **Help & Support** in the Partner Dashboard, or visit the Zid Partners Help Center (https://help-partner.zid.sa/en/).
 
-## **17. Related Guides and Resources**
+## **Related Guides and Resources**
 
 Use the following resources when you need detailed instructions beyond this dashboard overview.
 
@@ -1388,9 +1428,9 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8750045-get-started-with-partner-payouts)
 
-- Theme Type and Appearance
+- App Payouts
 
-(https://help-partner.zid.sa/en/articles/11471758-theme-type-and-appearance)
+(https://help-partner.zid.sa/en/articles/11501759-app-payouts)
 
 - Connect your Zid partner account to your AI assistant with Partner MCP
 

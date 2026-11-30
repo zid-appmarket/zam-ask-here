@@ -72,7 +72,7 @@ The payout has been approved and payment has been completed.
 
 ## View Payout Details and Invoice
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734239563/b1c1501b5eb92a4ae200379fd00b/image+-2-.png?expires=1794345300&signature=aab8008f3d031c6ffd5e117648722654666fd44f1a933631fdb35eaf2c6f3c7f&req=dickEst9lIRZWvMW1HO4zUoX25YJR1abjz5fUvKfdlgrhAIum1PsZgCS4yes%0ARU08CGtsv%2B%2Baij1cJi4%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734239563/b1c1501b5eb92a4ae200379fd00b/image+-2-.png?expires=1796059800&signature=148a84229acc1f97f0d3655a56d9a5ff1cea3fb0655c24cc0ba5bf1700091bcf&req=dickEst9lIRZWvMW1HO4zUoX25QKRlqQjz5fUvKfdlhaj62ZJNk5BRJYQWpj%0AiohXkN3%2BhwZ3IEdB6DM%3D%0A)
 
 To view the details of a payout:
 
@@ -82,7 +82,7 @@ To view the details of a payout:
 
 - Click the **View/Open details** action.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734244134/c6f3e28cba5c7a5772fe5cede6ee/image.png?expires=1794345300&signature=38d60ab4361d0e2044c06df6555ea1b3da40487d113cbaeca671ae4ab14fd375&req=dickEst6mYBcXfMW1HO4zcGz5xkAWB9ATzGFIeSCja4BZmIbAoLrImHU1rii%0Aaf8ugqnIcWjfgE%2Bc75Q%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734244134/c6f3e28cba5c7a5772fe5cede6ee/image.png?expires=1796059800&signature=ffe546ea9bf2ff238328f43b5833a915d61d72b99cded15d4d99474b1d9067b0&req=dickEst6mYBcXfMW1HO4zcGz5xsDWRNLTzGFIeSCja7qHvzGrvF5ArvgUbED%0AwgWUofAo0svW4uei1lg%3D%0A)
 
 The **Payout details** window displays information such as:
 

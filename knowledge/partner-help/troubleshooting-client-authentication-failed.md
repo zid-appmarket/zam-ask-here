@@ -46,7 +46,7 @@ Check your API call parameters against the documentation. Confirm that you are s
 
 connect with us via chat support and share the cURL command. This will enable us to conduct a more in-depth analysis and provide thorough support.
 
-(https://downloads.intercomcdn.com/i/o/908115027/26b16809a6cf4ee47c4012ee/IMG_20231112_195857.png?expires=1794346200&signature=5925068e3691e7a610cfc522ff2b5662c2835d889f702abc34eff04536ac4937&req=fSAvF8h7nYNYFb4f3HP0gK1Y6PYWYNFDnc2W4OjU4QmPbkdkWnXcAwS0GWL%2F%0ApKqahwdfvK5o65WiKw%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/908115027/26b16809a6cf4ee47c4012ee/IMG_20231112_195857.png?expires=1796059800&signature=fded1f10a72f62c8492988a3bf2ee45611f6a09efcb2205eca0273b4ce653eb4&req=fSAvF8h7nYNYFb4f3HP0gK1Y6vUXb9tDnc2W4OjU4QluZirSciT8%2BJssB6CB%0AK52pXGxpCCQ%2BazLeeg%3D%3D%0A)
 
 ​
 
@@ -60,9 +60,9 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8717631-troubleshooting-the-authorization-grant-type-is-not-supported-by-the-authorization-server)
 
-- Troubleshooting the request is missing a required parameter, including an invalid parameter value,. 'Includes a parameter more than once, or is otherwise malformed.
+- Troubleshooting the user credentials were incorrect
 
-(https://help-partner.zid.sa/en/articles/8717683-troubleshooting-the-request-is-missing-a-required-parameter-including-an-invalid-parameter-value-includes-a-parameter-more-than-once-or-is-otherwise-malformed)
+(https://help-partner.zid.sa/en/articles/8717911-troubleshooting-the-user-credentials-were-incorrect)
 
 - Troubleshooting the user credentials were incorrect
 

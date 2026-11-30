@@ -42,7 +42,7 @@ Here are the steps to create the application in the Partner Dashboard:
 
 - **Define the Exact App Category (Critical Step):** You will be asked to precisely define the type of shipping service. Options include: **Fulfillment & Shipping**, or **Shipping Only / Last Mile**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484011263/d5009c9585501a3ead3aa217c924/image.png?expires=1794346200&signature=fa9894ad32df976f12754e304d77afcd000324a97f31f514fbfbfd8511e68893&req=diQvEsl%2FnINZWvMW1HO4zZVfc3%2BivAVvaEMVyL1YvbDWFJtkQamrfWqTqOMB%0A2bdx%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484011263/d5009c9585501a3ead3aa217c924/image.png?expires=1796059800&signature=89da1a310cf9de1a8563d312af6e0ea0c876fdc1325981608d6556fc6c802c37&req=diQvEsl%2FnINZWvMW1HO4zZVfc32hvQplaEMVyL1YvbBJdtdq6HTODZD5qyr3%0AebCr%0A)
 
 **Very Important Warning:** Selecting the application type in step (4) is an **irreversible action**. Please ensure you select the exact category that matches your company's business model before saving.
 
@@ -72,7 +72,7 @@ After creating the application through the Partner Dashboard, we now move to und
 
 - **Help Center:** Zid provides a "Help Center," which is a highly important reference for developers and shipping companies before starting. This center helps you understand how the merchant manages their store and how orders are created and processed within the dashboard, giving you an accurate picture of the Order Journey and how your service will intervene.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484007687/aa86a1a11e9b0b336480db26aef6/image.png?expires=1794346200&signature=584c87768752fdde4248340432fb004a39c035a71a1d4a3d4afb3be3aaf40f49&req=diQvEsl%2BmodXXvMW1HO4zRaSOE5UZ%2BacqRxtoMfsINoltSdgjNJBULq6z58s%0ASMRF%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484007687/aa86a1a11e9b0b336480db26aef6/image.png?expires=1796059800&signature=f86253989e14a214a2351f3ca1daa448134b48c815f7d6402df0a94e2245d4dd&req=diQvEsl%2BmodXXvMW1HO4zRaSOExXZumWqRxtoMfsINoB2%2BGuj%2FvfEg5xOKao%0AUnKx%0A)
 
 ## **VI. Technical Documentation & APIs**
 
@@ -92,7 +92,7 @@ This step is the technical backbone of the integration process. For your applica
 
 - Upon clicking "Activate," the merchant views the service details and grants your application the authorization to manage their orders. At this precise moment, the Tokens are sent to your system.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484032985/d9aee5bbace16a37ad7d90b4d1fe/image.png?expires=1794346200&signature=b31a863a7e78d4586a484c0f49a55e371142f1be918eabdf1f4e4fc015b66763&req=diQvEsl9n4hXXPMW1HO4zUUpgKGn44Cr9DW4wCJU9pVdc8bfOJ3NVON7cay%2B%0As3Qp%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484032985/d9aee5bbace16a37ad7d90b4d1fe/image.png?expires=1796059800&signature=3f007e252c1eb1c3344d8dc138fd225864931b9756369f58cf2a9b3e5b4c9996&req=diQvEsl9n4hXXPMW1HO4zUUpgKOk4o%2Bh9DW4wCJU9pVWqD%2BRGWf4s04dTmVs%0Abibf%0A)
 
 **Note on Development Store:** During the development phase, you will be able to see and activate your test application through your own dedicated development store (linked to your account). This application will not be visible to other Zid merchants until it is fully approved and published.
 
@@ -134,6 +134,6 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/12867648-oddo-integration-arabic-session-on-how-to-connect-odoo-with-zid-app-market-apis)
 
-- New: Explore Your Partner Dashboard
+- Creating and Setting Up a Shipping & Fulfillment App - part 2
 
-(https://help-partner.zid.sa/en/articles/17731590-new-explore-your-partner-dashboard)
+(https://help-partner.zid.sa/en/articles/15545648-creating-and-setting-up-a-shipping-fulfillment-app-part-2)

@@ -16,13 +16,13 @@ If the app type is a shipping or shipping and fulfillment app the webhook will b
 
 Related Articles
 
-- App type and appearance
-
-(https://help-partner.zid.sa/en/articles/8637255-app-type-and-appearance)
-
 - Create a shipping app or Fulfillment App
 
 (https://help-partner.zid.sa/en/articles/8637270-create-a-shipping-app-or-fulfillment-app)
+
+- Create a Public App
+
+(https://help-partner.zid.sa/en/articles/8637655-create-a-public-app)
 
 - Creation of the Last Mile Shipping App part 3
 

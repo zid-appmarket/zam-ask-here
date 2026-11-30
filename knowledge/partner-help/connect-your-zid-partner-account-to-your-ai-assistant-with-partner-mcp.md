@@ -156,7 +156,7 @@ The Partner MCP server address is:
 
 You do not need to create, copy, or store an API key. Authentication happens when you sign in to your Zid partner account.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2718267267/2137410b45f2df5e6179124d7de0/Screenshot+2026-10-07+at+2_50_16%E2%80%AFAM.png?expires=1794346200&signature=ccb7d9f5a61555d776e4fdd4eec23538d9dfdfa1745250009575c607a0a57a64&req=dicmHst4moNZXvMW1HO4zVmN0Ev6beN3nUvcLXsHZ%2FELQKM0EhY4eotLHiHk%0AD%2B9ab1949bH4h%2BpXeF0%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2718267267/2137410b45f2df5e6179124d7de0/Screenshot+2026-10-07+at+2_50_16%E2%80%AFAM.png?expires=1796059800&signature=4512dc56151bce019c167b7913840d509bc6be1ba74cd240a68afc364f6c5fe6&req=dicmHst4moNZXvMW1HO4zVmN0En5bOx9nUvcLXsHZ%2FE4YLb3bMNwbeWWl6LL%0Av0IeVBI0H8MaLs9jSQY%3D%0A)
 
 ### 2. Add Partner MCP to your AI assistant
 

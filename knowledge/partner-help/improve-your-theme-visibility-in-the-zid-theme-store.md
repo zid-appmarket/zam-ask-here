@@ -54,7 +54,7 @@ Make sure the following information is accurate and up to date.
 
 ### Industries
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2705624139/fecb0118f62970a7a94d9a1f561f/image.png?expires=1794346200&signature=fcbf389010857336479c1e5b4ebf43cbdd681c7ad96e710a1b05e886354eb962&req=dicnE898mYBcUPMW1HO4za97EFIVafF2KlOaNIN3lz9tr2WzahpH3Rm1wwo5%0A58oWb3aGUQwYe%2FPy1O8%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2705624139/fecb0118f62970a7a94d9a1f561f/image.png?expires=1796059800&signature=ffdc7ebe6093007598e059d186369d65b45f9e338870bd618227d2df6e8a95d3&req=dicnE898mYBcUPMW1HO4za97EFAWaP58KlOaNIN3lz%2B%2FY7lfMNXpV0lp%2FiMG%0AMe4X0di%2Bw17lsvITB7I%3D%0A)
 
 The **Industries** field identifies the types of stores your theme is best suited for.
 
@@ -68,7 +68,7 @@ In the Partner Dashboard, you can find this field under **Industries — Pick th
 
 The **Catalog sizes** attribute helps merchants discover themes suitable for their store's number of products.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765333645/3489edaa5c30b8823a057373c8db/image.png?expires=1794346200&signature=a3bc1943e10f407b27e965ab0d2291a827eb5e7147121aae390eeb244f37d349&req=dichE8p9nodbXPMW1HO4zV8KKhkhhHI8gDZgh8Qcs8eBs9dHN2RDM%2F57%2BMJa%0A%2Bhm3O8cH00UaTxQcUCM%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765333645/3489edaa5c30b8823a057373c8db/image.png?expires=1796059800&signature=3ade62b7f16549e2e93861b16e1df9551f5fcda806ca457665c73643a5461b78&req=dichE8p9nodbXPMW1HO4zV8KKhsihX02gDZgh8Qcs8c18FSBBXkXLj6RoJcW%0A0xzdMf%2FQy0azvxp8D48%3D%0A)
 
 Merchants can filter themes by five catalog sizes:
 
@@ -94,11 +94,11 @@ For detailed instructions, see Create & Update Your Public Theme (https://help-p
 
 ## Preset category tags
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2705623570/c12b1515f1f610e3372b762d5794/image.png?expires=1794346200&signature=9033ada13777a3b0482f9483a15c20ff31c8a137ec261a81e42931ee7c3925f5&req=dicnE898noRYWfMW1HO4zRa%2BngotewlCAWz4%2BYVKo3evY%2Fes4sffSe5sQp%2BH%0Al2tei90CoFdj05D4ZZM%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2705623570/c12b1515f1f610e3372b762d5794/image.png?expires=1796059800&signature=b5f5b7c6cdbf5537276c090438afd99a5e2518155f8ff8f1be1451fd5b3cccfc&req=dicnE898noRYWfMW1HO4zRa%2BngguegZIAWz4%2BYVKo3dhsgOQ6JPuyDZwMFXQ%0A1ze5Z2dkK0K8afjhqBs%3D%0A)
 
 Each preset can include category tags that describe the types of stores the preset is designed for. These tags are used for preset availability filtering.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2705625584/86b0ffbbfb4215c38620dc65b0bd/image.png?expires=1794346200&signature=a425538184fdd884f8b8f1e23fe7f127a7ebc80f5efb0ab6379076abc5c99467&req=dicnE898mIRXXfMW1HO4zVQZRtVZdkShxNTpq0qSFh7Lj6Sd4gKeFiIWrxVV%0AwTF8EyfzeA%2FB2zpGHPI%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2705625584/86b0ffbbfb4215c38620dc65b0bd/image.png?expires=1796059800&signature=1d4dbe7d338f11da1e4287a0391403c4aa6bb0e8a694136d5cfae3d5a03448bc&req=dicnE898mIRXXfMW1HO4zVQZRtdad0urxNTpq0qSFh6YUysCJejs9h%2Fk%2BnDC%0AxM%2BLSGEz0dIJuYVRK%2BU%3D%0A)
 
 Adding relevant presets for different categories can increase your theme's coverage when merchants search for themes suitable for specific businesses.
 

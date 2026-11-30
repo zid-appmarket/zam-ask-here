@@ -94,7 +94,7 @@ Your submission has been accepted, and payment is being processed!
 
 Upon issuance of the monthly payout, the partner can check the details of a single payout, each payout contains all the payments which can be accessed by clicking on the **Download Report** icon as shown below:
 
-(https://downloads.intercomcdn.com/i/o/918628355/df6d0e716c7f0b5d0d97624d/Download+Report.png?expires=1794345300&signature=29457f4071873af00e0e68ccdd4ff7116c3fb55b31dabc24b91566c9b995f69e&req=fSEvEMt2noRaFb4f3HP0gAb%2BCg9XDI2sVeMKhodsymRYLurhnyhxtrpspEMa%0Av157LwI42dK0kf%2FGtQ%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/918628355/df6d0e716c7f0b5d0d97624d/Download+Report.png?expires=1796059800&signature=407dea7043706afd4990e4fd31649398d52142cd5c3577d43c276e224cd99116&req=fSEvEMt2noRaFb4f3HP0gAb%2BCAxWAIasVeMKhodsymTOL%2BVnSy9hyMQw4iRi%0Aq2BTE1NciRT%2F940Fyg%3D%3D%0A)
 
 The payment initial status is **Pending**
 
@@ -102,7 +102,7 @@ The default status for payouts is "Pending", in this phase, you need to initiate
 
 **Action:** Once amounts has been confirmed, please upload and submit your VAT invoice by clicking on the Payout Details icon. Partners located outside of KSA must include withholding tax before submission.
 
-(https://downloads.intercomcdn.com/i/o/918639202/889b49555349305787cda6f3/2023-12-27+00.17.34.gif?expires=1794345300&signature=982da7168c5bf0d0595824d73813545621a73d2dee171a9e8d5114fd837a8b64&req=fSEvEMp3n4FdFb4f3HP0gLowLt85mt3ZFncfqfDri6UycicbilL6S5KkspGI%0ABUKKzPn5nowlOgf8IQ%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/918639202/889b49555349305787cda6f3/2023-12-27+00.17.34.gif?expires=1796059800&signature=b9675e1a676fc4c66e91696d188bfe8ba917dd6b8d7bd626bec7da19801f0a2a&req=fSEvEMp3n4FdFb4f3HP0gLowLNw4ltbZFncfqfDri6VequkUO1jm6YJJi5c4%0AO7bvfxYOZsYKAqc5jw%3D%3D%0A)
 
 The payment status is **In Review**
 
@@ -126,7 +126,7 @@ You can access payment information and receipts at any time. 🎉
 
 In case of concerns or issues with the report, contact our team through the support chat widget, navigating to **Finance Concerns → Payout Issue**.
 
-(https://downloads.intercomcdn.com/i/o/918631428/61ccc82092779748f5197a89/2023-12-27+00.00.38.gif?expires=1794345300&signature=c5b425c99de0477bbf3e21eb4bfaba419264a950b0f8ae57a2367e6881bdb7a5&req=fSEvEMp%2FmYNXFb4f3HP0gJWydlW08IdVjBHUNX9qosKswkwyWOU4GHy6QSVZ%0A2TZUtoGLsUQgLZzwTg%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/918631428/61ccc82092779748f5197a89/2023-12-27+00.00.38.gif?expires=1796059800&signature=548097b07e4f3e68b5d691c2c66789c0db07edb25560bc4044ab8e6234ee6982&req=fSEvEMp%2FmYNXFb4f3HP0gJWydFa1%2FIxVjBHUNX9qosL10oD5m2EXHpLiMH3u%0Aa72BcT73TRrH4dwb2Q%3D%3D%0A)
 
 Related Articles
 
@@ -146,6 +146,6 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/11501759-app-payouts)
 
-- Theme Payouts
+- Landing Page Payouts
 
-(https://help-partner.zid.sa/en/articles/17432699-theme-payouts)
+(https://help-partner.zid.sa/en/articles/11791955-landing-page-payouts)

@@ -384,7 +384,3 @@ Related Articles
 - Managing your app's support channels on Zid App Market
 
 (https://help-partner.zid.sa/en/articles/17129233-managing-your-app-s-support-channels-on-zid-app-market)
-
-- Connect your Zid partner account to your AI assistant with Partner MCP
-
-(https://help-partner.zid.sa/en/articles/17430435-connect-your-zid-partner-account-to-your-ai-assistant-with-partner-mcp)

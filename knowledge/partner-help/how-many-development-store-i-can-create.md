@@ -28,9 +28,9 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8716995-integration-and-development-cycle)
 
-- Create a Private Theme
+- Creating a New Landing Page
 
-(https://help-partner.zid.sa/en/articles/11471800-create-a-private-theme)
+(https://help-partner.zid.sa/en/articles/11646413-creating-a-new-landing-page)
 
 - Guide to Integrating Shipping Systems with the Zid Platform
 

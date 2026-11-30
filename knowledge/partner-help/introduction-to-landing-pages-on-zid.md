@@ -52,9 +52,9 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/11678128-managing-landing-pages)
 
-- Publishing Guidelines for Landing Pages
+- Testing Landing Pages
 
-(https://help-partner.zid.sa/en/articles/11744902-publishing-guidelines-for-landing-pages)
+(https://help-partner.zid.sa/en/articles/11744950-testing-landing-pages)
 
 - Support & Maintenance for Landing Pages
 

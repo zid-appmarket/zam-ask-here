@@ -7,7 +7,7 @@ title: "Create a Private App"
 product: zam
 audience: all
 status: verified
-updated: 2026-10-06
+updated: 2026-11-12
 source_url: https://help-partner.zid.sa/en/articles/17348249-create-a-private-app
 tags: [from-docs-site, partner-help-center]
 language: en
@@ -18,41 +18,53 @@ A **private app** is an application created for **one specific Zid store**. It i
 
 Private apps can now be created and activated through a self-service flow. You do not need to upload a contract, submit the app for Zid review, or wait for Zid to install or activate it.
 
-## Create a private app
+Before creating a private app, make sure your bank and business details are complete and the current **App Terms & Conditions** have been accepted.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715611813/612e73b6b905b0857f14c260a54b/image.png?expires=1794346200&signature=fd195ce2d9c1ae6f85cb2971a2dbf34e502f5d6348e5c83c305c2b18af65af75&req=dicmE89%2FnIleWvMW1HO4zcxqixH%2BnuxJvwOVKZQtgEAMBNIG8nlcQzvyuauF%0AfqwfrMsiLOO5P2sy6ws%3D%0A)
+These requirements apply to both new and existing partner accounts. Incomplete account information prevents app creation.
 
-To create a private app:
+For detailed prerequisites, see Accepting Zid Partner Terms & Conditions (https://help-partner.zid.sa/en/articles/18346966-accepting-zid-partner-terms-conditions).
 
-- Open the **Partner Dashboard (https://partners.zid.sa/)**.
+**Note:** Existing partners who never completed their bank or business details cannot create a private app until they provide the missing information.
 
-- Go to **All Apps (https://partners.zid.sa/en-sa/partner/186/apps?page=1)**.
+**To create a private app:**
 
-- Click **Create Application**.
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2804824930/c4fbd595efe4b84e100d00885a79/image.png?expires=1796059800&signature=d4e7ab7ec760e39d6bdb5060a5abcf07df39419fc42bd133735bb02f5bbea7b6&req=dignEsF8mYhcWfMW1HO4zStSnpARx1KIsVP%2F%2FitmywzcMbNJp9cl0Pv6LnvS%0APGHOk8YyyaI%2F5mguDCg%3D%0A)
+
+- Sign in to your Partner Dashboard (https://partners.zid.sa).
+
+- Navigate to **Apps → All Apps**.
+
+- Click **Create application**.
+
+- If prompted, review the current **App Terms & Conditions**, select the acceptance checkbox, and click **Accept** to proceed.
 
 - Select **Private** as the application type.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715614087/74c5b9a64e5cefcd9f1946c47269/image.png?expires=1794346200&signature=bee0d44bc183cf7f141a7f7abf72d0e2dffadf6020f53c1798f8f7f776fce30a&req=dicmE89%2FmYFXXvMW1HO4zWDvsvBL3qLGZdMvvtVAEdf2G7UZYUpRMXP82P%2B8%0ANdjD%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2804825465/cf94085249e2479586b218d1ab54/image.png?expires=1796059800&signature=7b52a939d592adb6fcdc50fe92c54579ac94289955d46a7d64d360102a2df925&req=dignEsF8mIVZXPMW1HO4zQJUwEnMDK0SRNkOCJkXPYooi14u4segvUmdGmPF%0AUHtv%0A)
 
 - Enter the required technical information:
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715615095/91b44a22dd4afec60a39fabb064f/image.png?expires=1794346200&signature=c6103b03ebc69304e174526d19a7432314d489ff6b0b20ed6d18a529b33f43e7&req=dicmE89%2FmIFWXPMW1HO4zRXfQjtnqZVmgcJwbjSDDW07IEFyodK0PLh0XNIs%0Arp%2FW%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2804825851/4ac988d74a762501bf9c81818498/image.png?expires=1796059800&signature=dc55fe7ab4fb49970d62f380ef491fd968427d83c21103ce212b6cc43f639aa2&req=dignEsF8mIlaWPMW1HO4zWTIYjndDf55PthAvwo6lZXYz6g1%2FMnuatcFnP%2BO%0AZ2ic%0A)
 
-- **Application Name (Arabic)**
+- Application Name (Arabic)
 
-- **Application Name (English)**
+- Application Name (English)
 
-- **Application URL**
+- Application URL
 
-- **Maintainer Email**
+- Maintainer Email
 
-- **Application Scopes**
+- Application Scopes
 
 - Enter the **Store ID** of the merchant who will use the app.
 
 - Complete the application creation.
 
-**Note:** A private app can be connected to only **one store**. The system validates that the Store ID exists and that the store is not already linked to the private app.
+**Note:** Only the account owner or a team member with the `manage.partner.partnership.details` permission can accept the Terms & Conditions. Acceptance applies to the entire partner account, so other team members don't need to accept the same version individually.
+
+If Zid publishes a new version, an authorized user must accept it before the account can create another application. No contract upload or manual contract approval is required.
+
+**Important:** A private app can be connected to only one store. The system validates that the Store ID exists and that the store is not already linked to the private app.
 
 ## Store eligibility
 
@@ -74,7 +86,7 @@ For more information, see the Zid **Authorization Documentation (https://docs.zi
 
 ## Select application scopes
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715656345/8222a2e8ae8f215ec6da129fbdee/image.png?expires=1794346200&signature=8b9cef8cb773ecb912758717817742230c9dfe23ae22f8ae97f0d3945e78648b&req=dicmE897m4JbXPMW1HO4zaIiWL1risDaWkTe0dVe2wzAhMXJIlosyekN2BhL%0AB19ntD14DE%2BbVafUHi4%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715656345/8222a2e8ae8f215ec6da129fbdee/image.png?expires=1796059800&signature=5cf72a28d0fdc8342243940c3a2e476ff546eb46dcfa23d1973d90006cdfb4a6&req=dicmE897m4JbXPMW1HO4zaIiWL9oi8%2FQWkTe0dVe2wz0eH9wy5DAgOxGuuIU%0ALv4JTj1ChNNY7Qn7AUM%3D%0A)
 
 Select the permissions your app requires from the **Application Scopes** section.
 
@@ -84,7 +96,7 @@ Private apps do not require Zid to review or approve the selected scopes before 
 
 ## Activate the private app
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715649632/a522e6a7b4cb121337c6fcb3f3d7/image.png?expires=1794346200&signature=21dd7dd532232a19106d0f58de1159d1eadc08559a68a8675cc509baa7d2068f&req=dicmE896lIdcW%2FMW1HO4zZtnlfzLvz9Q2RBeluGSZQAiR1IwNH2hADa5xsfv%0AYyZJW%2Fmm0zHzHmpa%2B8Q%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715649632/a522e6a7b4cb121337c6fcb3f3d7/image.png?expires=1796059800&signature=86293a9c18fcdb673bb7d4ef441645fe5fbc8182e6aa1d88e4da6d295ab1bbee&req=dicmE896lIdcW%2FMW1HO4zZtnlf7IvjBa2RBeluGSZQCQQuUzeYB1w5gw6vk5%0ABpv%2B8bTMLUOFynlTcEE%3D%0A)
 
 After the app is created, the Partner Dashboard displays a confirmation indicating that the app has been added and that the merchant must activate it.
 
@@ -120,11 +132,11 @@ Receiving the OAuth callback confirms that the merchant has activated the app.
 
 ## Webhooks
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715653541/cf72361f856e8add5fee236cd8dc/image.png?expires=1794346200&signature=31c7b3e493d486f562f13363547a0168de1f3f98c13d3d9c2cdd1c13a2a7bafe&req=dicmE897noRbWPMW1HO4zQmOGUD0njMx1pFwlRKFe2uzPDhg%2Bm316mElgCM1%0AFhPLgFbzoydaqMSmTcc%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715653541/cf72361f856e8add5fee236cd8dc/image.png?expires=1796059800&signature=cb6fd4fbc09e9ec106593697fc783a55a8680df70411febe16d2655d0e8e89bb&req=dicmE897noRbWPMW1HO4zQmOGUL3nzw71pFwlRKFe2tP5utpLeX10%2FuYs4Mx%0AtEeqtyNjotLZj84Oeoo%3D%0A)
 
 You can configure webhooks while creating the application or later from the application's webhook settings.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715654553/82c3c95934123664df8ccb30b0de/image.png?expires=1794346200&signature=23c0956db29390766a1d9bbc5b42b1b32e20a53c721bd4289d3c77fc15a10632&req=dicmE897mYRaWvMW1HO4zcI1ECBBgEAqb9bPHwA%2Fe0En21UQaginRDJF2S9I%0Ahd1BM2MA0WeTgccQgqQ%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715654553/82c3c95934123664df8ccb30b0de/image.png?expires=1796059800&signature=8182a91ba3216994db65ad606fb2ebb5393d7584b98be50e23a781f62021daae&req=dicmE897mYRaWvMW1HO4zcI1ECJCgU8gb9bPHwA%2Fe0EGxHMqTjbhOnpR6Fc9%0A7Yyn3q8FGoh6%2BjM76eM%3D%0A)
 
 For more information, see the Zid technical documentation for **Webhooks (https://docs.zid.sa/webhooks)**.
 
@@ -184,13 +196,13 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8637270-create-a-shipping-app-or-fulfillment-app)
 
+- Integration and Development Cycle
+
+(https://help-partner.zid.sa/en/articles/8716995-integration-and-development-cycle)
+
 - Create a Private Theme
 
 (https://help-partner.zid.sa/en/articles/11471800-create-a-private-theme)
-
-- Oddo Integration - Arabic session on how to connect Odoo with Zid App Market APIs
-
-(https://help-partner.zid.sa/en/articles/12867648-oddo-integration-arabic-session-on-how-to-connect-odoo-with-zid-app-market-apis)
 
 - New: Explore Your Partner Dashboard
 

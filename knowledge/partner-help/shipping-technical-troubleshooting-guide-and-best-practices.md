@@ -12,7 +12,7 @@ source_url: https://help-partner.zid.sa/en/articles/17603812-shipping-technical-
 tags: [from-docs-site, partner-help-center]
 language: en
 ---
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2741330904/85587ff7453a601ce84fbe50e0c2/Gemini_Generated_Image_uspveruspveruspv.jpg?expires=1794346200&signature=fac0c08946b3deae7d24430ba94fa1b1df173d9b855a30b2cca9b88868b5da1d&req=dicjF8p9nYhfXfMW1HO4zXNQTQVQXz9jQ00QBjCSVR%2F5q%2FJc3VR%2FovyyT4ja%0A%2BH0Q60MmmPTh4McIyuk%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2741330904/85587ff7453a601ce84fbe50e0c2/Gemini_Generated_Image_uspveruspveruspv.jpg?expires=1796059800&signature=c66aae548531a48a5aa83bf86aae21a4ac9beea13e5b7898dc7ad3027ee83b55&req=dicjF8p9nYhfXfMW1HO4zXNQTQdTXjBpQ00QBjCSVR%2BZ3izpF3%2BRMpchWUh3%0AoLKmw5YIy3fW2wDeOYU%3D%0A)
 
 ##
 
@@ -136,13 +136,13 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8645309-test-your-app)
 
+- How can I get the KSA national short address?
+
+(https://help-partner.zid.sa/en/articles/12981222-how-can-i-get-the-ksa-national-short-address)
+
 - Guide to Integrating Shipping Systems with the Zid Platform
 
 (https://help-partner.zid.sa/en/articles/15544622-guide-to-integrating-shipping-systems-with-the-zid-platform)
-
-- Creation of the Last Mile Shipping App part 3
-
-(https://help-partner.zid.sa/en/articles/15545496-creation-of-the-last-mile-shipping-app-part-3)
 
 - Creating and Setting Up a Shipping & Fulfillment App - part 3
 

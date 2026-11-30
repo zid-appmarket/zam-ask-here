@@ -20,11 +20,11 @@ language: en
 
 ### Go to Development Stores (https://partner.zid.sa/development-stores)
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610780381/f4cf3325a4e35b13b0ecedd4290e/image.png?expires=1794346200&signature=83fd7acbe7e45af21718d6ec3cabb5faca15ef51b0f033f906fe36272e7e5dc8&req=dSYmFs52nYJXWPMW1HO4zeqXGuzJVOsOMocIQ%2BrCxjn3Lr6kvskKKc2%2Bv3qN%0AuumE%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610780381/f4cf3325a4e35b13b0ecedd4290e/image.png?expires=1796059800&signature=16c3422afec7edebfccdceb9eae9d700bd79b92a50af30d60182fcb167232bc8&req=dSYmFs52nYJXWPMW1HO4zeqXGu7KVeQEMocIQ%2BrCxjmT%2B%2FxtR7lEvbajVyOT%0Ai1IP%0A)
 
 ### To log in directly, click on ** Dashboard Access **
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610780167/54062690e6011af7f8a97efd5642/image.png?expires=1794346200&signature=19128a35cc4c3449e695f95aa994c84167582cfa81b413d64365ca4523a14b9f&req=dSYmFs52nYBZXvMW1HO4zTZRPLn3KgfdE0AKQ5USDrfuXeFI2FCmszoaOfNd%0AtERP%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610780167/54062690e6011af7f8a97efd5642/image.png?expires=1796059800&signature=40b271fa2bbec9cb3f4ef8414a77ce40a8897fc721be53bcbb0e55c50de358b3&req=dSYmFs52nYBZXvMW1HO4zTZRPLv0KwjXE0AKQ5USDrePh0uso4KtCQM6Ti5H%0AHTmQ%0A)
 
 ## 2. Install your App in your development store.
 
@@ -36,7 +36,7 @@ language: en
 
 - Click on the " Install on my development store button
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610782623/66ad0e066772013a3f101b543ab3/image.png?expires=1794346200&signature=f9f7875aaa8f093d261a6c121109864536f595099f57a9c81be32c1ae9b32393&req=dSYmFs52n4ddWvMW1HO4zb4R8F9R1FVvAZq43ICFvX95z5lX4%2F6LlO4raRHR%0A8tkN%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610782623/66ad0e066772013a3f101b543ab3/image.png?expires=1796059800&signature=9eb0ffda0ea1747ba0d4a9d7770d9b666f2004e021397cfebd9753abd1f19943&req=dSYmFs52n4ddWvMW1HO4zb4R8F1S1VplAZq43ICFvX9cSlm1odzFVqvLfsqf%0AAlkj%0A)
 
 - To view the App in the store and start testing, click on ** View your app here. **Note that, if you want to view it in other store, you have to login to that store first, by going back to step 1.
 
@@ -50,7 +50,7 @@ language: en
 
 - Add Bank account "make sure to add accurate account information"
 
-(https://downloads.intercomcdn.com/i/o/912157071/e3f44b5b1b662e92d662d392/image.png?expires=1794346200&signature=02ee5d22c9859f6169d6bc9530e9d5c5d96ebb13799eba5c9c420d2325f84694&req=fSElF8x5nYZeFb4f3HP0gDClqObxwyCkQ5ByMuENXvZRdqYdKrqdfU%2BkZx5l%0A5Co%3D%0A)
+(https://downloads.intercomcdn.com/i/o/912157071/e3f44b5b1b662e92d662d392/image.png?expires=1796059800&signature=7c0a797ae5cf8ef62ea7d958c500e56ca0dfa4ff05be36ad33efdd6bb8e5d29f&req=fSElF8x5nYZeFb4f3HP0gDClquXwzCqkQ5ByMuENXvZ4TMuz9a3kE162Rf57%0AY4E%3D%0A)
 
 ### Cash On Delivery "COD"
 
@@ -58,11 +58,11 @@ language: en
 
 ​
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610786467/c768ad386932765862789f97fc76/image.png?expires=1794346200&signature=50bd341f813c2fd895beb4a029f4c06bf955d0d1ffd1257dc72e6debb4ca793d&req=dSYmFs52m4VZXvMW1HO4zdZEpOTbHvjiL%2BgXiVuMqZZUO0wrQFltepj%2ByCXe%0AElf6%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610786467/c768ad386932765862789f97fc76/image.png?expires=1796059800&signature=4ebe09c6f9c5b9ccff6055c8874a8512b77f2d480ecd1670086137a9f22711df&req=dSYmFs52m4VZXvMW1HO4zdZEpObYH%2FfoL%2BgXiVuMqZYwcoba%2F7%2FXHQBY%2BavY%0Aq%2Bh0%0A)
 
 - Activate cash on delivery
 
-(https://downloads.intercomcdn.com/i/o/912160504/81b7c0aa0fd01a7dc1d2fd12/image.png?expires=1794346200&signature=56fd1b6320ec6f6a382bbfee0cabd02c45ff89e78248532a8556c3eb0fb7e807&req=fSElF89%2BmIFbFb4f3HP0gAXXN0nI7jdry99YeWKLo9Ve1yHnTae%2FsB52uHzj%0AWCY%3D%0A)
+(https://downloads.intercomcdn.com/i/o/912160504/81b7c0aa0fd01a7dc1d2fd12/image.png?expires=1796059800&signature=8145a864bc1721978422a274b331406e1b0753e2e21eadecd0ac135312f3ab7b&req=fSElF89%2BmIFbFb4f3HP0gAXXNUrJ4T1ry99YeWKLo9Uhgebhigbuh3%2BllfBA%0ASiw%3D%0A)
 
 ### Cards payment
 
@@ -78,7 +78,7 @@ You are publishing a new application and you want to test it, but you still don'
 
 - Click the **import products** button to bulk upload a list of products to your store, or click the **Add new Product** button to use the UI form to add a new product.
 
-(https://downloads.intercomcdn.com/i/o/902426949/99856fdd4bd82bbb73baed66/Screenshot+2023-12-06+at+5.41.36%E2%80%AFPM.png?expires=1794346200&signature=c3a8cf38251c58e20338d63621c8f18bbd275c71b876cac0d19968d6395106bf&req=fSAlEst4lIVWFb4f3HP0gKU1i4JUm5wuB3uUYgNYBYk5iqfCbFm3l%2FocJNtP%0ApeU%3D%0A)
+(https://downloads.intercomcdn.com/i/o/902426949/99856fdd4bd82bbb73baed66/Screenshot+2023-12-06+at+5.41.36%E2%80%AFPM.png?expires=1796059800&signature=74507e55d3f9328efecd398cc639450b20d77ee9faef888d7db041fc188b8a09&req=fSAlEst4lIVWFb4f3HP0gKU1iYFVlJYuB3uUYgNYBYmLjsbDni3UcbO4AJpR%0ABVE%3D%0A)
 
 ### Adding Demo customers (https://web.zid.sa/customers)
 
@@ -86,7 +86,7 @@ You are publishing a new application and you want to test it, but you still don'
 
 - Click on Add new customer
 
-(https://downloads.intercomcdn.com/i/o/912165131/dfbd38ba833b1a06dccc93a8/image.png?expires=1794346200&signature=333aa5e67177f0ecaf08b7880e66a4a8cd33c43061416ed4a47be2d6116ea4d4&req=fSElF897nIJeFb4f3HP0gFLVWzTogWuf%2Bwh21oHsljH%2FsAq1ZDky1bVRKhRb%0Ayk8%3D%0A)
+(https://downloads.intercomcdn.com/i/o/912165131/dfbd38ba833b1a06dccc93a8/image.png?expires=1796059800&signature=aba3a8ae27399a5490f03c658cda4bca71c7fa92228abf840bb19deae0a4393c&req=fSElF897nIJeFb4f3HP0gFLVWTfpjmGf%2Bwh21oHsljG6zll0fhu7ay821MX%2B%0AEbM%3D%0A)
 
 ### Creating Demo Orders (https://web.zid.sa/orders)
 
@@ -94,7 +94,7 @@ You are publishing a new application and you want to test it, but you still don'
 
 - Fill in all required information to be able to place an order.
 
-(https://downloads.intercomcdn.com/i/o/902431142/8404a4175582cc2c611786a5/Screenshot+2023-12-06+at+5.45.24%E2%80%AFPM.png?expires=1794346200&signature=d582f165c318b43134fac870a032f5aed641670669487c4edf72d4ee311f8e87&req=fSAlEsp%2FnIVdFb4f3HP0gDlOpqjRHGlOqbVL%2FcPaN8oX13kv1G7Zirx5LtSU%0ACYM%3D%0A)
+(https://downloads.intercomcdn.com/i/o/902431142/8404a4175582cc2c611786a5/Screenshot+2023-12-06+at+5.45.24%E2%80%AFPM.png?expires=1796059800&signature=a2dbcdf7fa0bad2abb9c159510509c3922bba5a05945aa8f503cacad03fbe1ab&req=fSAlEsp%2FnIVdFb4f3HP0gDlOpKvQE2NOqbVL%2FcPaN8okZ%2FbTGzgm6uCQTCFy%0ASzE%3D%0A)
 
 # Start your test
 
@@ -114,7 +114,7 @@ To reach successful testing results, follow the below Scenarios according to the
 
 - Search by your App name.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610790202/6191f6f0176b782753be46d26765/image.png?expires=1794346200&signature=724511f871d957984668757b9e386708ffb9404cf9eed32971ec23f9683ecaba&req=dSYmFs53nYNfW%2FMW1HO4zSBS5oOT%2FwfQ0ES5B%2FL0v8fOHRif5pkFNFWDLloN%0AjkIt%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610790202/6191f6f0176b782753be46d26765/image.png?expires=1796059800&signature=9344509c7e2bba16d9e9d4c3ec4ba024ea8623ec74f6bbe54f892eaa5513741b&req=dSYmFs53nYNfW%2FMW1HO4zSBS5oGQ%2Fgja0ES5B%2FL0v8dtx4X2bmXkdm4ezsc1%0A%2FcPj%0A)
 
 - Access it ​to start the test
 

@@ -24,7 +24,7 @@ In this step, you will precisely define the geographical scope covered by your s
 
 - **Ship To:** Define the destinations you deliver to. Similarly, you can choose the country and all cities, or exclude specific areas that your service does not cover.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484259785/065db23c8ddb2412e526dcc41ea2/image.png?expires=1794346200&signature=bc5d5768b1ca72d86413af78e1d03b3cee55db27146b30d99cf9124752b30d95&req=diQvEst7lIZXXPMW1HO4zdjI3vbEYl5A0OXug60dV7yeRZluK2LcH5ARqv8G%0AP%2BUR%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484259785/065db23c8ddb2412e526dcc41ea2/image.png?expires=1796059800&signature=67c394378d7e164aaa117b5b746356a732d5c7af1617e854498d5a6c6ad13781&req=diQvEst7lIZXXPMW1HO4zdjI3vTHY1FK0OXug60dV7zbvnxHImNGzyXcjRmy%0AxLTQ%0A)
 
 ## **VIII. Delivery & Collection Durations**
 

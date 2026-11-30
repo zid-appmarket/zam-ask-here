@@ -12,7 +12,7 @@ source_url: https://help-partner.zid.sa/en/articles/12981222-how-can-i-get-the-k
 tags: [from-docs-site, partner-help-center]
 language: en
 ---
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1896193327/f68dd7484d1b7c858f5940427755/Partner+Update.png?expires=1794345300&signature=d297cee56899734de874f029268ae24375e3fcb522c63a4c7b8bcd337c7c312c&req=dSguEMh3noJdXvMW1HO4zeSOXOOobiGR6oL33WNP442sGiH%2ByZ1r%2FfMu5ayF%0AB7NwCteQyi%2FAkpduia0%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1896193327/f68dd7484d1b7c858f5940427755/Partner+Update.png?expires=1796059800&signature=de34228388f0ccef85038eb9096b76d01af0208152279cf4536d9f1270979bf6&req=dSguEMh3noJdXvMW1HO4zeSOXOGrby2a6oL33WNP442FInDHsb%2FAVysHabOI%0A2XbA%2FfCJqx%2Bv0HG6eM4%3D%0A)
 
 In compliance with the Kingdom of Saudi Arabia’s Logistics Mandate, all shipments within KSA must utilize the **National Short Address** (e.g., `RCTA4483`). To ensure successful Waybill (AWB) generation and delivery rates, Zid ensured exposing these fields clearly for both the **Origin** (Merchant Inventory) and **Destination** (Customer Location).
 

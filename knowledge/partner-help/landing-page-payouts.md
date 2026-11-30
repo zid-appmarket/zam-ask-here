@@ -40,7 +40,7 @@ Landing pages that are not covered by the VAT automatic invoice flow follow a se
 
 ## Where to Access Payouts
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734084730/cd8e217f108e6c0154470fb7c82a/image.png?expires=1794345300&signature=b6ed93b28276eb6d9b187ee7d7d89ba04f411590020bb87f578142565c8f1321&req=dickEsl2mYZcWfMW1HO4zVtqhrLor9Yjxf2G0inYAfVfG4c%2B7CGisAKomFuN%0ArROHiRws1glKUI0Elrs%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734084730/cd8e217f108e6c0154470fb7c82a/image.png?expires=1796059800&signature=bff0490c7aa734db52abfc1fe267234cbd9063b421c789af5c05018fa2975959&req=dickEsl2mYZcWfMW1HO4zVtqhrDrrtooxf2G0inYAfUt1BnBCKemSXwQEoIj%0Az6%2Fd5%2FbnBmMErQQNCLc%3D%0A)
 
 - Log in to the Partner Dashboard (https://partners.zid.sa/).
 
@@ -136,7 +136,7 @@ For example, if you have three VAT-eligible landing pages, three separate invoic
 
 ## View or Download Your Invoice
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734085145/7fb05637256f1eadd1044f973c5e/image.png?expires=1794345300&signature=5f0bb5e915483ee9424cd28afb3cd9fb4936b934f23d30faa69a1db111fda639&req=dickEsl2mIBbXPMW1HO4zXyIeBhaIHMnSwWXjSTBrjr8RdycYRuzE0T3mbZO%0AuUMKcbDk19ZQkimrqM4%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734085145/7fb05637256f1eadd1044f973c5e/image.png?expires=1796059800&signature=3767eefd394008296388daf6a637cd16b274f96812e10d88dbd0e145306a623b&req=dickEsl2mIBbXPMW1HO4zXyIeBpZIX8sSwWXjSTBrjpCA8n%2F%2BES4wYqVWitz%0A45TpH9UmNyNzSeRvbn8%3D%0A)
 
 To access an automatically generated invoice:
 
