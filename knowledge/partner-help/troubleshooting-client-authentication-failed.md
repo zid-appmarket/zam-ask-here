@@ -46,15 +46,11 @@ Check your API call parameters against the documentation. Confirm that you are s
 
 connect with us via chat support and share the cURL command. This will enable us to conduct a more in-depth analysis and provide thorough support.
 
-(https://downloads.intercomcdn.com/i/o/908115027/26b16809a6cf4ee47c4012ee/IMG_20231112_195857.png?expires=1794346200&signature=5925068e3691e7a610cfc522ff2b5662c2835d889f702abc34eff04536ac4937&req=fSAvF8h7nYNYFb4f3HP0gK1Y6PYWYNFDnc2W4OjU4QmPbkdkWnXcAwS0GWL%2F%0ApKqahwdfvK5o65WiKw%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/908115027/26b16809a6cf4ee47c4012ee/IMG_20231112_195857.png?expires=1796665500&signature=c7f8c32d1741122dbf3ba1b74cf2972cc17e54e836aea162ec9522977ce81308&req=fSAvF8h7nYNYFb4f3HP0gK1Y6vMUY9ZDnc2W4OjU4QlXPhXl5xmHebj0tr%2FI%0AtW%2B3b33wijuu9KcuLw%3D%3D%0A)
 
 ​
 
 Related Articles
-
-- Missing Some Details in Get Products Endpoint
-
-(https://help-partner.zid.sa/en/articles/8693827-missing-some-details-in-get-products-endpoint)
 
 - Troubleshooting The authorization grant type is not supported by the authorization server
 
@@ -63,6 +59,10 @@ Related Articles
 - Troubleshooting the request is missing a required parameter, including an invalid parameter value,. 'Includes a parameter more than once, or is otherwise malformed.
 
 (https://help-partner.zid.sa/en/articles/8717683-troubleshooting-the-request-is-missing-a-required-parameter-including-an-invalid-parameter-value-includes-a-parameter-more-than-once-or-is-otherwise-malformed)
+
+- Troubleshooting the user credentials were incorrect
+
+(https://help-partner.zid.sa/en/articles/8717911-troubleshooting-the-user-credentials-were-incorrect)
 
 - Troubleshooting the user credentials were incorrect
 

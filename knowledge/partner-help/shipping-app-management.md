@@ -18,7 +18,7 @@ language: en
 
 List of your App's orders from Zid stores, with the ability to filter them by Order status, create date, and Delivery date.
 
-(https://downloads.intercomcdn.com/i/o/912522732/91ac50da9c0052dcaa235b22/image.png?expires=1794345300&signature=3eebc0f8074f888ce5af0a7bfe73011a2fe429a3f13129111db79c8c93ba9503&req=fSElE8t8moJdFb4f3HP0gGVuxPTKiNEdX7kMYfJfaMHaa5rtUPIjk59oFfgl%0ANtIczgEPvvG8%2FKDcEw%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/912522732/91ac50da9c0052dcaa235b22/image.png?expires=1796665500&signature=2cca86f7f45c7fb18efc01c87be729754e60a5adbc7ea1c89b48e3029de7b1e5&req=fSElE8t8moJdFb4f3HP0gGVuxvHIiNcdX7kMYfJfaMFd%2FEMtitnZ7P4YnaPh%0Ad9qg%2B%2Ft2EhE%2FV3DI0A%3D%3D%0A)
 
 Also, the main order information will be listed such as:
 
@@ -58,7 +58,7 @@ This section will display your App activation events by the merchants, with abil
 
 - Activation date
 
-(https://downloads.intercomcdn.com/i/o/912524266/4ca990bed7184c8ce6fc2de5/image.png?expires=1794345300&signature=c979bd604b091a8f052d9891194bb9b1c837adc1284d9a6793a7f1875261617d&req=fSElE8t6n4dZFb4f3HP0gF4S3txK87Bopw2HQcGSuMD5Dzc2hLrk9IodJ8RA%0A5Ob7pGUjVpv2JR6u%2Bw%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/912524266/4ca990bed7184c8ce6fc2de5/image.png?expires=1796665500&signature=9698be51699ee9a74f2eb47d3d78502a4957f733d4f49b27d204738929616903&req=fSElE8t6n4dZFb4f3HP0gF4S3NlI87Zopw2HQcGSuMCD3AbVHkgEbCvQqOWL%0APzNJJQg9uWBlKEtCDg%3D%3D%0A)
 
 ​
 

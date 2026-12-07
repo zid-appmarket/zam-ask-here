@@ -26,9 +26,9 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8645309-test-your-app)
 
-- Integration and Development Cycle
+- Theme Development Cycle
 
-(https://help-partner.zid.sa/en/articles/8716995-integration-and-development-cycle)
+(https://help-partner.zid.sa/en/articles/8683883-theme-development-cycle)
 
 - Test Your Theme
 

@@ -38,7 +38,7 @@ To access and manage your landing pages:
 
 Here you can view, manage, and track all your landing page templates.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721920/cc19029c50c2387193bc464ccb51/image%2B-2839-29.png?expires=1794345300&signature=9378079780d2c3440a4fc58f09fceb2c59138d74c8634c0ca4219b87b938e714&req=dSUvE858nIhdWfMW1HO4zfvaviqIii44Em%2Fk4LKf%2BVMDzjV7awZtUVK482Ff%0AMZfzGWfSG9dgmqa5zuI%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721920/cc19029c50c2387193bc464ccb51/image%2B-2839-29.png?expires=1796665500&signature=d09ead9b46bdb12f3b6fd6ee8fb771d2e69c157cc55c9dae08b411b4f6043d75&req=dSUvE858nIhdWfMW1HO4zfvaviiNiC4%2BEm%2Fk4LKf%2BVMg96u3E5X5PHWvv3iE%0AFUDQkjitwNTHgPJRc9U%3D%0A)
 
 # Creating a New Landing Page
 
@@ -48,11 +48,11 @@ To create a new landing page template:
 
 - In the **Choose Template Type** dialog, select **Landing Page**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721923/d20bc41d4699a3a0d4a401bf73aa/Screenshot%2B2025-06-24%2B125619.png?expires=1794345300&signature=44f5003915618747dd2dd24b830d7d2488e0c4397f3a1c508469e7f9bc0df0a7&req=dSUvE858nIhdWvMW1HO4zSMtezDDCYtkHV4Cq06zKc6E34RPJdgPJMhjZgle%0ABf%2Fdd5VzWV1NmigLfDw%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721923/d20bc41d4699a3a0d4a401bf73aa/Screenshot%2B2025-06-24%2B125619.png?expires=1796665500&signature=69ed186e07d257bcb3a2d852711edb079643ab6e0128a4e0105e2063422becb4&req=dSUvE858nIhdWvMW1HO4zSMtezLGC4tiHV4Cq06zKc5Md97yHXEvzCZYvXmo%0AjQjRP2dka8v23F5Ppqo%3D%0A)
 
 3. Enter your **landing page name** in both Arabic and English.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721921/02bb3281ba77e9172d0ea244487a/Screenshot%2B2025-06-24%2B125641.png?expires=1794345300&signature=8ffbb408d6c2fe6e567e411f3cce7f146d68bf9b63d879de195eb50c75794730&req=dSUvE858nIhdWPMW1HO4zREiDAO9SKd54O5SpPlGkaWH9BqXbtCTUZhdOU2f%0ANFtejIkCMcbkwOWy3uQ%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721921/02bb3281ba77e9172d0ea244487a/Screenshot%2B2025-06-24%2B125641.png?expires=1796665500&signature=5a04ab91a017b1c9444455501af3c76377e078c16942245f5e682bd8aeffdd79&req=dSUvE858nIhdWPMW1HO4zREiDAG4Sqd%2F4O5SpPlGkaUJB4eiVCQ%2BWjxTK6xc%0AjZNYVsKq3gqjvygXpPI%3D%0A)
 
 4. Click **Create** to proceed to the setup steps.
 
@@ -62,15 +62,15 @@ You’ll be prompted to upload your landing page ZIP file:
 
 - **Template file:** Upload the landing page ZIP package (required).
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721924/58302fae07bfa4148ed75368733a/Screenshot%2B2025-06-24%2B130116.png?expires=1794345300&signature=b5ea4f67495cd57b5839f4a93c7a5b93dd4686fc5665e6407778a8aa5e6231a5&req=dSUvE858nIhdXfMW1HO4zaHpi0IKKsUd1Til7iqo0zHhDiuC4lnErGhZd6v%2B%0ACZfVwO3VUqJVJKSAqoE%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721924/58302fae07bfa4148ed75368733a/Screenshot%2B2025-06-24%2B130116.png?expires=1796665500&signature=3a60eb837a8cecdc7a7482ccb450cd5dc81fb851d91fd32c103e4ceebb615658&req=dSUvE858nIhdXfMW1HO4zaHpi0APKMUb1Til7iqo0zHc44Zfl2iXTWn1qpJz%0AP%2BzZf5Qn7nxSpLTc0vA%3D%0A)
 
 - Click **Next** to continue.
 
 ## Step 2: Landing Page Details
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721928/b6c002b533cc5739e21304b57208/Screenshot%2B2025-06-24%2B130145.png?expires=1794345300&signature=ec70744c9a583d45ffed201c48b2e8f921d6abca62724169d4378ce1683157e6&req=dSUvE858nIhdUfMW1HO4zdv8uDQ8EVhgibueR7KNwbtdhNgaHcqe8K%2BXGKh3%0AEbJ5dunlpMd53ns%2FtFE%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721928/b6c002b533cc5739e21304b57208/Screenshot%2B2025-06-24%2B130145.png?expires=1796665500&signature=2b1d7b6673b0a664fc51b90b06ca89eb577f5c0b283e2f75c248f297bbca6410&req=dSUvE858nIhdUfMW1HO4zdv8uDY5E1hmibueR7KNwbtMpGfRFo7jFGYBgUDQ%0AoWL6HCyX0QVGX6xU7wI%3D%0A)
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721931/3d0b224c355b5ac58821cdb3dd79/Screenshot%2B2025-06-24%2B130243.png?expires=1794345300&signature=6a27835e66728b90312cc53612f8f0a376b484dfc52e8fd311a9a01ed051bda8&req=dSUvE858nIhcWPMW1HO4zYahoc8Wd2vXAOFlX9WHGkR34XUeBcMLb%2FrxRyCs%0A0eGJjmr5x1HzFueTCfU%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721931/3d0b224c355b5ac58821cdb3dd79/Screenshot%2B2025-06-24%2B130243.png?expires=1796665500&signature=fad22cc53b9ad23b555691019924e877b4bd60d28ddc86ae246efc4c0a0d611f&req=dSUvE858nIhcWPMW1HO4zYahoc0TdWvRAOFlX9WHGkQszXdPKT9AyF6DJdRc%0A4BW68UUAM9GuuPwxU4k%3D%0A)
 
 Fill in the required details:
 
@@ -98,7 +98,7 @@ Click **Next** to proceed.
 
 ## Step 3: Landing Page Images
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721932/386fb925addf4f723dc06855742d/Screenshot%2B2025-06-24%2B130316.png?expires=1794345300&signature=490b47c7e837c4a7cfa6c3501ec9a7cee2d7e62a152cb2bf6a2bb96d3cd6b28d&req=dSUvE858nIhcW%2FMW1HO4zc4qF1GO3tkqPwOZjn9cFKLosIIecORi3FFIZ70%2B%0A26dVe9V%2FZbhWMftqsvw%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721932/386fb925addf4f723dc06855742d/Screenshot%2B2025-06-24%2B130316.png?expires=1796665500&signature=51a071df222d82906b511059f538c4908bc6571cd5ceb0682ca719ad3d9527c9&req=dSUvE858nIhcW%2FMW1HO4zc4qF1OL3NksPwOZjn9cFKK8cXZEe3OaY1OccCtr%0AqVrhP1jTnAGk5WeWZCk%3D%0A)
 
 Upload your landing page images. Ensure your submission meets these criteria:
 
@@ -126,7 +126,7 @@ Upload your landing page images. Ensure your submission meets these criteria:
 
 ## Saving or Publishing
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721929/6138f12910f0963f4b07f97eb7c1/image%2B-2840-29.png?expires=1794345300&signature=97766e3865370faa18e8a9952ee2caad518455889cdde6a6338883249d7020ef&req=dSUvE858nIhdUPMW1HO4zQmUM5wwdce8sTqIiOUsm62uBHpVDOMP%2BMS1s1Mj%0ANEDu1QQjHC%2FyBYItMWk%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1585721929/6138f12910f0963f4b07f97eb7c1/image%2B-2840-29.png?expires=1796665500&signature=b827c93029bc661df1ca8daaee3b03d7e185df3c3147cc17c463def1e608a2d6&req=dSUvE858nIhdUPMW1HO4zQmUM541d8e6sTqIiOUsm60Bebl0XqvZg%2FoDx1QE%0AXBUsHEoSORjl8Vhom4Q%3D%0A)
 
 Once all three steps are completed:
 

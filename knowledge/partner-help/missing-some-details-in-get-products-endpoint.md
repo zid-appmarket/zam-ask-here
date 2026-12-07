@@ -48,7 +48,7 @@ Please send **`role: manager`** on the header of the endpoint
 
 connect with us via chat support and share the cURL command. This will enable us to conduct a more in-depth analysis and provide thorough support.
 
-(https://downloads.intercomcdn.com/i/o/908115027/26b16809a6cf4ee47c4012ee/IMG_20231112_195857.png?expires=1794346200&signature=5925068e3691e7a610cfc522ff2b5662c2835d889f702abc34eff04536ac4937&req=fSAvF8h7nYNYFb4f3HP0gK1Y6PYWYNFDnc2W4OjU4QmPbkdkWnXcAwS0GWL%2F%0ApKqahwdfvK5o65WiKw%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/908115027/26b16809a6cf4ee47c4012ee/IMG_20231112_195857.png?expires=1796665500&signature=c7f8c32d1741122dbf3ba1b74cf2972cc17e54e836aea162ec9522977ce81308&req=fSAvF8h7nYNYFb4f3HP0gK1Y6vMUY9ZDnc2W4OjU4QlXPhXl5xmHebj0tr%2FI%0AtW%2B3b33wijuu9KcuLw%3D%3D%0A)
 
 Related Articles
 
@@ -56,13 +56,13 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8717683-troubleshooting-the-request-is-missing-a-required-parameter-including-an-invalid-parameter-value-includes-a-parameter-more-than-once-or-is-otherwise-malformed)
 
-- The authorization server encountered an unexpected condition that prevented it from fulfilling
+- Troubleshooting the user credentials were incorrect
 
-(https://help-partner.zid.sa/en/articles/8717971-the-authorization-server-encountered-an-unexpected-condition-that-prevented-it-from-fulfilling)
+(https://help-partner.zid.sa/en/articles/8717946-troubleshooting-the-user-credentials-were-incorrect)
 
-- The refresh token is invalid
+- HTTP Error 429
 
-(https://help-partner.zid.sa/en/articles/8717984-the-refresh-token-is-invalid)
+(https://help-partner.zid.sa/en/articles/8718001-http-error-429)
 
 - If you got a bad request in Create a new product endpoint
 

@@ -96,7 +96,7 @@ Your payment has been received, and payout is settled!
 
 Upon issuance of the monthly payout, the partner can check the details of a single payout, each payout contains all the payments which can be accessed by clicking on the **Download Report** icon as shown below:
 
-(https://downloads.intercomcdn.com/i/o/918628355/df6d0e716c7f0b5d0d97624d/Download+Report.png?expires=1794345300&signature=29457f4071873af00e0e68ccdd4ff7116c3fb55b31dabc24b91566c9b995f69e&req=fSEvEMt2noRaFb4f3HP0gAb%2BCg9XDI2sVeMKhodsymRYLurhnyhxtrpspEMa%0Av157LwI42dK0kf%2FGtQ%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/918628355/df6d0e716c7f0b5d0d97624d/Download+Report.png?expires=1796665500&signature=72f8922d7876142e6ce6f626858ecb31eb6d5e301e226469112f6557776ec84b&req=fSEvEMt2noRaFb4f3HP0gAb%2BCApVDIusVeMKhodsymTI1c9uE5z37n5p92b7%0AO9mrc7azd9ghOttNdg%3D%3D%0A)
 
 The payment initial status is **Pending**
 
@@ -110,7 +110,7 @@ Upon invoice submission by our finance team, the payment status transitions to "
 
 **Action:** Review the uploaded invoice, make the required payment, and upload the receipt to confirm the settlement.
 
-(https://downloads.intercomcdn.com/i/o/919211932/19ea43c702cd25fbd8f60a7c/2023-12-27+18.53.35.gif?expires=1794345300&signature=8bfcde8835ee3d402f56875257f48c5a15b569f4bc62eaeba19f1cf14fc225e9&req=fSEuFMh%2FlIJdFb4f3HP0gPYpAyLkk1fIbo%2BpW3aezok8chWNkAKf%2BNK8kfnf%0A%2BJCrL%2FWCVBBEMhppig%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/919211932/19ea43c702cd25fbd8f60a7c/2023-12-27+18.53.35.gif?expires=1796665500&signature=3ca4496f98850a966f49c577a1e60801c85eddac6a1b1d2949d58e9ef4ebdc3f&req=fSEuFMh%2FlIJdFb4f3HP0gPYpASfmk1HIbo%2BpW3aezomohUJZtfuFJNA2BhnV%0A4FKJm0f4cQEUHbfjrg%3D%3D%0A)
 
 The payment status is **In Review**
 
@@ -124,7 +124,7 @@ In case of identified invoice issues or collection errors, our finance team may 
 
 **Action:** Review the reason for rejection, upload a new invoice, and proceed with resubmission.
 
-(https://downloads.intercomcdn.com/i/o/919218652/1060b7b4012e91eccd39f2d9/2023-12-27+19.00.55.gif?expires=1794345300&signature=cb08d6d4450dd202eacc453e61d51af6a73d5e79e4ee6d4aca6c153557b37894&req=fSEuFMh2m4RdFb4f3HP0gL9X5zf9MALpRMdSCaLTp3D3f8d20D3v0HzQ3A5X%0AksTa%2BXRsKxo6KeOwVw%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/919218652/1060b7b4012e91eccd39f2d9/2023-12-27+19.00.55.gif?expires=1796665500&signature=5a678a36acc5be1a047ab3e69cc1cc6286d3035e814d4b2bd8f9bd5f64cbddfe&req=fSEuFMh2m4RdFb4f3HP0gL9X5TL%2FMATpRMdSCaLTp3A4DB7HjE44%2BgPGLtCY%0AJIrbpyB8mVpeBY0sSQ%3D%3D%0A)
 
 The payment status is **Settled**
 
@@ -136,7 +136,7 @@ You can access payment information and receipts at any time. 🎉
 
 In case of concerns or issues with the report, contact our team through the support chat widget, navigating to **Finance Concerns → Payout Issue**.
 
-(https://downloads.intercomcdn.com/i/o/918631428/61ccc82092779748f5197a89/2023-12-27+00.00.38.gif?expires=1794345300&signature=c5b425c99de0477bbf3e21eb4bfaba419264a950b0f8ae57a2367e6881bdb7a5&req=fSEvEMp%2FmYNXFb4f3HP0gJWydlW08IdVjBHUNX9qosKswkwyWOU4GHy6QSVZ%0A2TZUtoGLsUQgLZzwTg%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/918631428/61ccc82092779748f5197a89/2023-12-27+00.00.38.gif?expires=1796665500&signature=fc2703ce72a3695fbadbcca2b0205d6e03698f6fb4c17c20ce820d18d430cc46&req=fSEvEMp%2FmYNXFb4f3HP0gJWydFC28IFVjBHUNX9qosLPHtiguZRFYuzLajVW%0AsfZFI3Ow6mZn9OitNQ%3D%3D%0A)
 
 ​
 

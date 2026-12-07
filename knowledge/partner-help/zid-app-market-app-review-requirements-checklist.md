@@ -60,7 +60,7 @@ Use Keywords of your app features in a short description so your app will be eas
 
 ​
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1403808589/6447105cd2b7c16b08aace61ea74/image+%288%29.png?expires=1794345300&signature=e220e483d6fdcb011448951652a687423b87497004174c7c7cdff1fec82491b9&req=dSQnFcF%2BlYRXUPMW1HO4zeVmWBjWJUXIUXFk5Fkz6Vir2D2Iy%2BRnU5qeEbvL%0A1Ygu%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1403808589/6447105cd2b7c16b08aace61ea74/image+%288%29.png?expires=1796665500&signature=28543d43339dc71ca5dc943c1b4fb97345178303749dde97afe17674d97f3eef&req=dSQnFcF%2BlYRXUPMW1HO4zeVmWBrTJ0XOUXFk5Fkz6VheuGXEHB1Oebgd%2BfXW%0A8EFC%0A)
 
 - **Developed by**
 

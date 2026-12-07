@@ -7,7 +7,7 @@ title: "رخص الكاشير"
 product: general
 audience: all
 status: verified
-updated: 2026-11-02
+updated: 2026-12-01
 source_url: https://help.zid.sa/ar/pos/cashiers
 tags: [from-docs-site, merchant-help-center]
 language: ar
@@ -90,6 +90,8 @@ language: ar
 
 ولربط كاشير واحد، استخدم كذلك حقل **المخزون** في نافذة **تعديل** الخاصة به.
 
+شاهد «اربط الكاشير بموقع الفرع» على يوتيوب (https://www.youtube.com/watch?v=iFTTK7hKteM)
+
 إن فعّلت الوصول بناءً على الموقع، فتأكد أن كل موظف يبيع مضاف كاشيرًا في صفحة إدارة الفريق، ثم اربط كل كاشير بموقعه هنا. راجع أعضاء الفريق .
 
 ## تجديد كاشير
@@ -112,7 +114,7 @@ language: ar
 
 - سجل عمليات نقاط البيع
 
-آخر تحديث: 2 نوفمبر 2026
+آخر تحديث: 1 ديسمبر 2026
 
 هل حلّ المقال مشكلتك؟
 

@@ -46,7 +46,7 @@ if you subscribed on the webhooks section in your app in PD so you don’t need 
 
 connect with us via chat support and share the cURL command. This will enable us to conduct a more in-depth analysis and provide thorough support.
 
-(https://downloads.intercomcdn.com/i/o/908115027/26b16809a6cf4ee47c4012ee/IMG_20231112_195857.png?expires=1794345300&signature=0824dbef724e31ac3442c0acd22d5c2f04f5c031e959dcb6746f6c6da49c0ab4&req=fSAvF8h7nYNYFb4f3HP0gK1Y6PYWY9BDnc2W4OjU4QmxP7fEQRhFKXLrUSTZ%0AYdQ%2BC9g6NhjD9oODWA%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/908115027/26b16809a6cf4ee47c4012ee/IMG_20231112_195857.png?expires=1796665500&signature=c7f8c32d1741122dbf3ba1b74cf2972cc17e54e836aea162ec9522977ce81308&req=fSAvF8h7nYNYFb4f3HP0gK1Y6vMUY9ZDnc2W4OjU4QlXPhXl5xmHebj0tr%2FI%0AtW%2B3b33wijuu9KcuLw%3D%3D%0A)
 
 Related Articles
 
@@ -62,10 +62,10 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8717984-the-refresh-token-is-invalid)
 
-- Error message Changing order status disallowed / لا يمكن تغيير حالة الطلب
+- Creation of the Last Mile Shipping App part 3
 
-(https://help-partner.zid.sa/en/articles/8718012-error-message-changing-order-status-disallowed-لا-يمكن-تغيير-حالة-الطلب)
+(https://help-partner.zid.sa/en/articles/15545496-creation-of-the-last-mile-shipping-app-part-3)
 
-- Unauthenticated
+- Creating and Setting Up a Shipping & Fulfillment App - part 3
 
-(https://help-partner.zid.sa/en/articles/8718048-unauthenticated)
+(https://help-partner.zid.sa/en/articles/15545669-creating-and-setting-up-a-shipping-fulfillment-app-part-3)

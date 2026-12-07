@@ -12,7 +12,7 @@ source_url: https://help-partner.zid.sa/en/articles/12981222-how-can-i-get-the-k
 tags: [from-docs-site, partner-help-center]
 language: en
 ---
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1896193327/f68dd7484d1b7c858f5940427755/Partner+Update.png?expires=1794345300&signature=d297cee56899734de874f029268ae24375e3fcb522c63a4c7b8bcd337c7c312c&req=dSguEMh3noJdXvMW1HO4zeSOXOOobiGR6oL33WNP442sGiH%2ByZ1r%2FfMu5ayF%0AB7NwCteQyi%2FAkpduia0%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1896193327/f68dd7484d1b7c858f5940427755/Partner+Update.png?expires=1796665500&signature=896e21ae56afd25ae0db48377e9ea195d890499776d14246bc859c1c57120a63&req=dSguEMh3noJdXvMW1HO4zeSOXOGtbCGX6oL33WNP442SGxJBDufb0ahS2sFm%0AVNGh0wJ63oTxa8QF9Yw%3D%0A)
 
 In compliance with the Kingdom of Saudi Arabia’s Logistics Mandate, all shipments within KSA must utilize the **National Short Address** (e.g., `RCTA4483`). To ensure successful Waybill (AWB) generation and delivery rates, Zid ensured exposing these fields clearly for both the **Origin** (Merchant Inventory) and **Destination** (Customer Location).
 
@@ -197,6 +197,10 @@ Related Articles
 - How can i get the tokens ?
 
 (https://help-partner.zid.sa/en/articles/8513579-how-can-i-get-the-tokens)
+
+- Creating and Setting Up a Shipping & Fulfillment App - part 1
+
+(https://help-partner.zid.sa/en/articles/15545607-creating-and-setting-up-a-shipping-fulfillment-app-part-1)
 
 - Shipping Technical Troubleshooting Guide and Best Practices
 

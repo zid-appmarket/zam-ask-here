@@ -7,7 +7,7 @@ title: "List Bundle Offers"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
+updated: 2026-12-07
 source_url: https://docs.zid.sa/retrieve-all-bundle-offers
 tags: [from-docs-site, partner-docs]
 language: en
@@ -21,6 +21,8 @@ GET
 https://api.zid.sa/ v1/managers/store/discounts/bundle-offers
 
 This endpoint retrieves all available bundle offers for the store. Bundle offers are special promotions where customers can get a discount if they buy a specific bundle of products.
+
+Bundle offers also support product variants. A parent product ID includes all its variants, while a specific variant ID applies only to that variant.
 
 Bundle offers can now apply to specific products, categories, or all products using the new `applies_to` field. Additionally, you can now `exclude on-sale` products using the exclude_on_sale_products flag in both conditions and actions.
 
@@ -848,7 +850,7 @@ Response Response Example
 } `
 ```
 
-Modified at 2026-10-13 10:09:46
+Modified at 2026-11-25 09:39:40
 
 Previous
 

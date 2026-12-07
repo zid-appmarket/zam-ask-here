@@ -42,7 +42,7 @@ Here are the steps to create the application in the Partner Dashboard:
 
 - **Define the Exact App Category (Critical Step):** You will be asked to precisely define the type of shipping service. Options include: **Fulfillment & Shipping**, or **Shipping Only / Last Mile**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484011263/d5009c9585501a3ead3aa217c924/image.png?expires=1794346200&signature=fa9894ad32df976f12754e304d77afcd000324a97f31f514fbfbfd8511e68893&req=diQvEsl%2FnINZWvMW1HO4zZVfc3%2BivAVvaEMVyL1YvbDWFJtkQamrfWqTqOMB%0A2bdx%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484011263/d5009c9585501a3ead3aa217c924/image.png?expires=1796665500&signature=13ddb715b01ddaef05bb0c22cb920042d3094c334ed61f2bb3d938fe9336ccc8&req=diQvEsl%2FnINZWvMW1HO4zZVfc32nvgZoaEMVyL1YvbDv8UV7%2F3ci%2FJN8N2rK%0AaW16%0A)
 
 **Very Important Warning:** Selecting the application type in step (4) is an **irreversible action**. Please ensure you select the exact category that matches your company's business model before saving.
 
@@ -72,7 +72,7 @@ After creating the application through the Partner Dashboard, we now move to und
 
 - **Help Center:** Zid provides a "Help Center," which is a highly important reference for developers and shipping companies before starting. This center helps you understand how the merchant manages their store and how orders are created and processed within the dashboard, giving you an accurate picture of the Order Journey and how your service will intervene.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484007687/aa86a1a11e9b0b336480db26aef6/image.png?expires=1794346200&signature=584c87768752fdde4248340432fb004a39c035a71a1d4a3d4afb3be3aaf40f49&req=diQvEsl%2BmodXXvMW1HO4zRaSOE5UZ%2BacqRxtoMfsINoltSdgjNJBULq6z58s%0ASMRF%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484007687/aa86a1a11e9b0b336480db26aef6/image.png?expires=1796665500&signature=07231d1d46c3923f566fbf8e8ec9fe4acd7937c6545395695d3b904a17ebd0dd&req=diQvEsl%2BmodXXvMW1HO4zRaSOExRZeWbqRxtoMfsINoAHNozRvZ%2FLMamLGAw%0AkSLz%0A)
 
 ## **VI. Technical Documentation & APIs**
 
@@ -92,7 +92,7 @@ This step is the technical backbone of the integration process. For your applica
 
 - Upon clicking "Activate," the merchant views the service details and grants your application the authorization to manage their orders. At this precise moment, the Tokens are sent to your system.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484032985/d9aee5bbace16a37ad7d90b4d1fe/image.png?expires=1794346200&signature=b31a863a7e78d4586a484c0f49a55e371142f1be918eabdf1f4e4fc015b66763&req=diQvEsl9n4hXXPMW1HO4zUUpgKGn44Cr9DW4wCJU9pVdc8bfOJ3NVON7cay%2B%0As3Qp%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484032985/d9aee5bbace16a37ad7d90b4d1fe/image.png?expires=1796665500&signature=0b306f0b415e9b7748215575be988e21f9ca5def2c30a45b0f3565353aab1b98&req=diQvEsl9n4hXXPMW1HO4zUUpgKOi4YOs9DW4wCJU9pWrmEXIPDWv7JAMHBYm%0Aw1Yy%0A)
 
 **Note on Development Store:** During the development phase, you will be able to see and activate your test application through your own dedicated development store (linked to your account). This application will not be visible to other Zid merchants until it is fully approved and published.
 
@@ -118,10 +118,6 @@ Explore the guides (https://help-partner.zid.sa/en/collections/18315261-shipping
 
 Related Articles
 
-- App type and appearance
-
-(https://help-partner.zid.sa/en/articles/8637255-app-type-and-appearance)
-
 - Create a shipping app or Fulfillment App
 
 (https://help-partner.zid.sa/en/articles/8637270-create-a-shipping-app-or-fulfillment-app)
@@ -133,6 +129,10 @@ Related Articles
 - Oddo Integration - Arabic session on how to connect Odoo with Zid App Market APIs
 
 (https://help-partner.zid.sa/en/articles/12867648-oddo-integration-arabic-session-on-how-to-connect-odoo-with-zid-app-market-apis)
+
+- Creating and Setting Up a Shipping & Fulfillment App - part 2
+
+(https://help-partner.zid.sa/en/articles/15545648-creating-and-setting-up-a-shipping-fulfillment-app-part-2)
 
 - New: Explore Your Partner Dashboard
 

@@ -26,7 +26,7 @@ Before you start testing your landing page, ensure that you have developed it fu
 
 - **Testing Setup**: For testing purposes, you can upload your landing page in a development store or by following the testing process outlined in the Partner Dashboard.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1612696902/ff91c48359387cd432a0c62ea682/image%2B-2846-29.png?expires=1794345300&signature=3ed370b415f5580f9a42ca444ff3ca47ca6397b38c76033fd74cff20939e1d2a&req=dSYmFM93m4hfW%2FMW1HO4zaovJ%2FsAcraZ5%2BBLTPbetysTkrIsPWbKQgHGorEy%0AE23suDb5uMgL1H3I9mE%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1612696902/ff91c48359387cd432a0c62ea682/image%2B-2846-29.png?expires=1796665500&signature=6d18746e363dee1714b30ab38dba1cab4d96331366cb83ca56659822c91303af&req=dSYmFM93m4hfW%2FMW1HO4zaovJ%2FkFcLaf5%2BBLTPbetyvLdc26MBVBmIEzntkQ%0AAtVrSvzletERpIM2KkU%3D%0A)
 
 # **Test Your Landing Page**
 
@@ -40,11 +40,11 @@ Here's how to test your landing pages based on your development path.
 
 - Go to Development Stores (https://partner.zid.sa/development-stores)
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610780381/f4cf3325a4e35b13b0ecedd4290e/image.png?expires=1794345300&signature=d1fed8fdf8d1c3d74cace51f855dd3c97d69a121874656496c0f53697295c8c6&req=dSYmFs52nYJXWPMW1HO4zeqXGuzJVOgPMocIQ%2BrCxjnC0lsrsopwlltFy6ep%0A4JEH%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610780381/f4cf3325a4e35b13b0ecedd4290e/image.png?expires=1796665500&signature=597220bd1d1e68c82daa3714adb84be51806f2ad1d4f8ec65cf60e4c5ec64da7&req=dSYmFs52nYJXWPMW1HO4zeqXGu7MVugJMocIQ%2BrCxjlxQcYL2j0n6DVCfp%2FO%0AOVqM%0A)
 
 - To log in directly, click on ** Dashboard Access **
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610780167/54062690e6011af7f8a97efd5642/image.png?expires=1794345300&signature=e7e572d435c0ab1e21213f4ec33e991088dda5c4ca6077b7468d1b9166780575&req=dSYmFs52nYBZXvMW1HO4zTZRPLn3KgTcE0AKQ5USDrctW6bFROBSNSs9CIso%0AGrPx%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610780167/54062690e6011af7f8a97efd5642/image.png?expires=1796665500&signature=99ba1a1a44a7d2a3ad5806c1cde3862a4e141fd7f90bee646292ee647230290c&req=dSYmFs52nYBZXvMW1HO4zTZRPLvyKATaE0AKQ5USDrcoh58kwpdTnwH3ZWic%0AqivZ%0A)
 
 ​
 
@@ -56,7 +56,7 @@ Here's how to test your landing pages based on your development path.
 
 - Add Bank account "make sure to add accurate account information"
 
-(https://downloads.intercomcdn.com/i/o/912157071/e3f44b5b1b662e92d662d392/image.png?expires=1794345300&signature=b59e3583fedcbf07678571c282b474f6e71d784155dbece695820dd739ec5575&req=fSElF8x5nYZeFb4f3HP0gDClqObxwCGkQ5ByMuENXvaRLF0hfE%2BQ6SeJw6Ap%0AiEY%3D%0A)
+(https://downloads.intercomcdn.com/i/o/912157071/e3f44b5b1b662e92d662d392/image.png?expires=1796665500&signature=d0c2f147044335aee110d695136b4b35f5185b1db9a37d3e28b309a1e2d1f3fc&req=fSElF8x5nYZeFb4f3HP0gDClquPzwCekQ5ByMuENXvYP%2BxRTqjNstP8Q4rnn%0A%2FSM%3D%0A)
 
 ## Cash On Delivery "COD"
 
@@ -64,11 +64,11 @@ Here's how to test your landing pages based on your development path.
 
 ​
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610786467/c768ad386932765862789f97fc76/image.png?expires=1794345300&signature=b7aa83dde7d23898f4d0f456bbfabbbf31e8c7f8d0f8684741d548c7acfa708c&req=dSYmFs52m4VZXvMW1HO4zdZEpOTbHvvjL%2BgXiVuMqZYg3RAaPpwtEJ96xYqc%0A5ILT%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1610786467/c768ad386932765862789f97fc76/image.png?expires=1796665500&signature=b64c46e6675065840ee7ac4f03052923175942a2a9277e728138fb0334ab0041&req=dSYmFs52m4VZXvMW1HO4zdZEpObeHPvlL%2BgXiVuMqZbwaTWTeU02s%2FCqjAbL%0AEUW2%0A)
 
 - Activate cash on delivery
 
-(https://downloads.intercomcdn.com/i/o/912160504/81b7c0aa0fd01a7dc1d2fd12/image.png?expires=1794345300&signature=a7c850f4edb291ffbc03a8f1b3007b13bd0e01b5a8579b64666e1c96c97fb42f&req=fSElF89%2BmIFbFb4f3HP0gAXXN0nI7TZry99YeWKLo9Vmbqma%2BT9hsNJf5w77%0AAhc%3D%0A)
+(https://downloads.intercomcdn.com/i/o/912160504/81b7c0aa0fd01a7dc1d2fd12/image.png?expires=1796665500&signature=a3a979a16b52638a11eb72d22d5fa98361cdda47494aa06ba1f9fc0e30a3ba49&req=fSElF89%2BmIFbFb4f3HP0gAXXNUzK7TBry99YeWKLo9XqmbX%2BpeW03ngxMaCa%0AUlI%3D%0A)
 
 ## Cards payment
 
@@ -84,7 +84,7 @@ You are publishing a new application and you want to test it, but you still don'
 
 - Click the **import products** button to bulk upload a list of products to your store, or click the **Add new Product** button to use the UI form to add a new product.
 
-(https://downloads.intercomcdn.com/i/o/902426949/99856fdd4bd82bbb73baed66/Screenshot+2023-12-06+at+5.41.36%E2%80%AFPM.png?expires=1794345300&signature=3631582bd640921f697c6853b6bb36d0dfd7a5f15fcc16d69235b653b5a371fc&req=fSAlEst4lIVWFb4f3HP0gKU1i4JUmJ0uB3uUYgNYBYk%2Bkebtu1XFtqo8%2FYCO%0AudU%3D%0A)
+(https://downloads.intercomcdn.com/i/o/902426949/99856fdd4bd82bbb73baed66/Screenshot+2023-12-06+at+5.41.36%E2%80%AFPM.png?expires=1796665500&signature=c3a9640467b8abaca372bca21ad5eb2ed7566509f7bfd516c2dec527148bc792&req=fSAlEst4lIVWFb4f3HP0gKU1iYdWmJsuB3uUYgNYBYnjiyNgGXvatB9h%2Bi99%0ATp0%3D%0A)
 
 - **Adding Demo customers (https://web.zid.sa/customers)**
 
@@ -92,7 +92,7 @@ You are publishing a new application and you want to test it, but you still don'
 
 - Click on Add new customer
 
-(https://downloads.intercomcdn.com/i/o/912165131/dfbd38ba833b1a06dccc93a8/image.png?expires=1794345300&signature=d8d12799c89ece66e984ba967cca41804703402f91aabb42ed47b3a76916d307&req=fSElF897nIJeFb4f3HP0gFLVWzTogmqf%2Bwh21oHsljE0weXubLqNSejIJfRF%0Ahj8%3D%0A)
+(https://downloads.intercomcdn.com/i/o/912165131/dfbd38ba833b1a06dccc93a8/image.png?expires=1796665500&signature=26f1c14509213667dd6638bd7c7b968e0429f8576e9ea31d6754acaff2ea7f6e&req=fSElF897nIJeFb4f3HP0gFLVWTHqgmyf%2Bwh21oHsljHXrko%2BT8%2FifGNIkvOD%0A%2BpI%3D%0A)
 
 - **Creating Demo Orders (https://web.zid.sa/orders)**
 
@@ -100,7 +100,7 @@ You are publishing a new application and you want to test it, but you still don'
 
 - Fill in all required information to be able to place an order.
 
-(https://downloads.intercomcdn.com/i/o/902431142/8404a4175582cc2c611786a5/Screenshot+2023-12-06+at+5.45.24%E2%80%AFPM.png?expires=1794345300&signature=8d1af902e0d465b6c44e2dda9abe6256da69b9d33f3f8a058ebdd111a3db8c98&req=fSAlEsp%2FnIVdFb4f3HP0gDlOpqjRH2hOqbVL%2FcPaN8p5K%2F7deo6NKM7UCQ34%0A5pg%3D%0A)
+(https://downloads.intercomcdn.com/i/o/902431142/8404a4175582cc2c611786a5/Screenshot+2023-12-06+at+5.45.24%E2%80%AFPM.png?expires=1796665500&signature=adfb0bd801689c17fd0b6aedd1e33679742b4352609a109b4f42f116c425034d&req=fSAlEsp%2FnIVdFb4f3HP0gDlOpK3TH25OqbVL%2FcPaN8rl3DgbuEQzUUmDIXXr%0AZN4%3D%0A)
 
 ## **4. Prepare the Store for Testing**
 
@@ -110,7 +110,7 @@ To simulate a fully functional storefront, set up your development store with ne
 
 - Navigate to the **“Marketing”** section, select **“Landing Pages,”** and import sample landing page using the provided upload tool. (Reference Video (https://jam.dev/c/d2dea004-5c19-4a20-b72c-662a69c9c5cc))
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1612691529/eeb69f5b5a49de2411effeda0ed2/image+%2847%29.png?expires=1794345300&signature=2b3f9a62b1b98e731240487469382eec4e0edb6092f612766c1c89469a4110eb&req=dSYmFM93nIRdUPMW1HO4zdIz5n8LFRNeGT6jfj5EugAPGEGWpw%2FwBIC7%2BR2G%0AwF4Z%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1612691529/eeb69f5b5a49de2411effeda0ed2/image+%2847%29.png?expires=1796665500&signature=537f59e6d74fc0eefff6468da277b3f014f05d80729d79b9325dabf02a0105c0&req=dSYmFM93nIRdUPMW1HO4zdIz5n0OFxNYGT6jfj5EugBJtghkFVyFcBIm5OfZ%0A3wFW%0A)
 
 - Activate Zid features in the store
 
@@ -120,7 +120,7 @@ To simulate a fully functional storefront, set up your development store with ne
 
 ## **5. Validate Landing Page Behavior**
 
-Once your landing page is uploaded, begin a full-cycle test to validate using the **testing cases (https://downloads.intercomcdn.com/i/o/u7vuis4c/1620720523/5a0533d5c9f45ae263ba7badcfe4/Landing+Page+TC+-+Sheet1.pdf?expires=1794474000&signature=ac121dde4c175ceaccc5e8e253810988c0328e3beb78e50e75dde8947f0dcd2f&req=dSYlFs58nYRdWvMW3Hu4gWQ4iD4SOihwqZfFs826c5u76Qdf%2BxBvqJR%2FTlGp%0AXQ%3D%3D%0A)** guide:
+Once your landing page is uploaded, begin a full-cycle test to validate using the **testing cases (https://downloads.intercomcdn.com/i/o/u7vuis4c/1620720523/5a0533d5c9f45ae263ba7badcfe4/Landing+Page+TC+-+Sheet1.pdf?expires=1796796000&signature=5f15bf1febb0688d87bd20180ba05ebbae5411dd5e1269f3f0b602da37874689&req=dSYlFs58nYRdWvMW3Hu4gWQ4iD4SOCt%2Bq5fFs826c5sdhkFOZx%2FpgfonoXT2%0Arg%3D%3D%0A)** guide:
 
 ### **Visual Layout**
 
@@ -164,9 +164,9 @@ Once you’ve thoroughly tested the landing page and resolved any issues, it wil
 
 Related Articles
 
-- Introduction to Landing Pages on Zid
+- Test Your Theme
 
-(https://help-partner.zid.sa/en/articles/11642766-introduction-to-landing-pages-on-zid)
+(https://help-partner.zid.sa/en/articles/11461482-test-your-theme)
 
 - Creating a New Landing Page
 

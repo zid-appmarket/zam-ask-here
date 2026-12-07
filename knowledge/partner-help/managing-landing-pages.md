@@ -62,7 +62,7 @@ Edit icon that allows updating and re-submitting the landing page.
 
 - Click the **Edit** icon next to any listed landing page.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1594886409/84a92b5caa6dc5e71ce345c6c34c/image+%2841%29.png?expires=1794345300&signature=19d7c400f1bd20cdcb74686c9d263f0d21951452799f2f4a1b3f092222f1a2c9&req=dSUuEsF2m4VfUPMW1HO4zaSs%2FeWRzHLAXHpvQzV5EcxWuYAkzYrVjuXli00C%0AXXqFQYsRxoebvQn2zKY%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1594886409/84a92b5caa6dc5e71ce345c6c34c/image+%2841%29.png?expires=1796665500&signature=dd2f06b83d46f22985ecb6d974da86da1cec6729bd14b5261c4896a49d1fefd9&req=dSUuEsF2m4VfUPMW1HO4zaSs%2FeeUznLGXHpvQzV5Ecwj3CZrRB7byo9BmJYo%0AwOMO9lphRcdtY9O7tjc%3D%0A)
 
 - You’ll be taken back to the multi-step creation form where you can:
 
@@ -72,7 +72,7 @@ Edit icon that allows updating and re-submitting the landing page.
 
 - Upload new images or replace existing ones
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1594887232/ee22e347f9ff67a7202007e5d3e4/Screenshot+2025-06-24+130116+%281%29.png?expires=1794345300&signature=617103893557b06640dc19ad0512a25a83a8a8811d342ac54fb9871de023e86a&req=dSUuEsF2moNcW%2FMW1HO4zU%2F8FkNiaP2rnSPLx0wm4T8dzaBceDdFMCdwzOkl%0Ad69WNW941MtkD2AeWG0%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1594887232/ee22e347f9ff67a7202007e5d3e4/Screenshot+2025-06-24+130116+%281%29.png?expires=1796665500&signature=114a719e3bc629796e13c8db20dd7bc472cfbaf2ab7e7f42dce054875a1e2923&req=dSUuEsF2moNcW%2FMW1HO4zU%2F8FkFnav2tnSPLx0wm4T%2FedA5LcccZKxqa4XP3%0ABArTqMBoZYeitlvXkAg%3D%0A)
 
 ⚠️ Note: Editing a published landing page will require resubmission and a new review cycle.
 
@@ -84,7 +84,7 @@ Currently, landing pages cannot be deleted from the dashboard. If you submitted 
 
 You can track each landing page’s current state:
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1594888492/61bff36aa027cbdf94708794cf4d/image+%2842%29.png?expires=1794345300&signature=ba87ddc77712fe4daed774dd270cd5f58d6fc3336f99323626b66b05bf80f0e5&req=dSUuEsF2lYVWW%2FMW1HO4zZPGLBcNDwvVq7AMcKY6jrsYeZ%2FaYekpJSl347aq%0AYxlsqGpWA4GWyZtW9IY%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1594888492/61bff36aa027cbdf94708794cf4d/image+%2842%29.png?expires=1796665500&signature=410c85bf7031864b235fb6e2de9c768737f442a310123e80db72f04102269425&req=dSUuEsF2lYVWW%2FMW1HO4zZPGLBUIDQvTq7AMcKY6jruMYxPF1cVeOPU6%2FVjr%0ARlyhWir3CE7R45Vh57U%3D%0A)
 
 **Status**
 
@@ -108,7 +108,7 @@ Your landing page is live and available in the Theme Market.
 
 # **Landing Page Purchase List**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1594889448/0fd2402d9538dc8b11a0013834e4/image+%2843%29.png?expires=1794345300&signature=0f591ddd3a754b3db6109b8f55c3cdaded9cc4377f762b051cba30ee2b640dcd&req=dSUuEsF2lIVbUfMW1HO4zSClf1Q68yqYEX2DNhYn%2F3SpVthusVhMDJGqwBI1%0Aiu5AIjVy%2B2P2ZEZ2QDY%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1594889448/0fd2402d9538dc8b11a0013834e4/image+%2843%29.png?expires=1796665500&signature=bd40220e8dcd1ac41c95dbfbad2bdb21d335f6aa6bee72b425d94ebc8b79dfe9&req=dSUuEsF2lIVbUfMW1HO4zSClf1Y%2F8SqeEX2DNhYn%2F3RoFANdFory0p%2FoXBdg%0AmqU3LX%2ByASBEKmY3ImY%3D%0A)
 
 The **Purchase List** section in the partner dashboard provides detailed information about all the landing pages purchased by merchants. This section helps you keep track of the transactions and provides insight into each purchase.
 
