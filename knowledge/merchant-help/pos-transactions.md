@@ -7,7 +7,7 @@ title: "سجل عمليات نقاط البيع"
 product: general
 audience: all
 status: verified
-updated: 2026-11-02
+updated: 2026-12-01
 source_url: https://help.zid.sa/ar/pos/transactions
 tags: [from-docs-site, merchant-help-center]
 language: ar
@@ -80,6 +80,8 @@ language: ar
 
 وإن خلا الجدول من النتائج، عرض عبارة **لم يُعثر على سجل معاملات** مع تلميح إلى المعيار الذي أفرغه.
 
+شاهد «سجل العمليات» على يوتيوب (https://www.youtube.com/watch?v=CThME8Ghzg8)
+
 ## فتح العمليات من التقارير والمبيعات
 
 تنقلك صفحات أخرى في نقاط البيع إلى هنا ومعاييرها مطبّقة:
@@ -102,7 +104,7 @@ language: ar
 
 - المرتجعات والاسترداد
 
-آخر تحديث: 2 نوفمبر 2026
+آخر تحديث: 1 ديسمبر 2026
 
 هل حلّ المقال مشكلتك؟
 

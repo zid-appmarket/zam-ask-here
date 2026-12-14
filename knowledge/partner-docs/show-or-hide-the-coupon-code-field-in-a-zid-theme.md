@@ -7,7 +7,7 @@ title: "Show or Hide the Coupon Code Field in a Zid Theme"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
+updated: 2026-12-14
 source_url: https://docs.zid.sa/show-or-hide-the-coupon-code-field-in-a-zid-theme-2283520m0
 tags: [from-docs-site, partner-docs]
 language: en
@@ -479,7 +479,7 @@ Modified at 2026-08-04 09:37:54
 
 Previous
 
-Display Product Options as Colors or Images
+Display Images for Product Customization Choices
 
 Next
 

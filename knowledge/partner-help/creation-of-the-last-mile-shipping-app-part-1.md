@@ -46,7 +46,7 @@ This is the most critical point in this phase, as the selection here will dictat
 
 **Very Critical Warning:** We reiterate that this step is **Irreversible**. If you choose the wrong type that does not align with your company's Business Model, you will be forced to recreate a new application from scratch. You must accurately define the service type based on what your company provides.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484177342/2b582432b5a534129598e08a276f/Screenshot+2026-06-17+213213.png?expires=1794346200&signature=08586affc5c14d671ae8e78209ed6857b50d521e9771fca2823d4d960d2b3ed5&req=diQvEsh5moJbW%2FMW1HO4zdrBgQGRAAuztOx9KEUXGUQ9%2Bd9%2F%2BNL%2FIDzWtLrA%0AiLDwx1dOTiQaWqrdr7g%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484177342/2b582432b5a534129598e08a276f/Screenshot+2026-06-17+213213.png?expires=1797290100&signature=731b2f92f37dafea4a94f79e09d02293658b1f8e97839cf24c9562bf157f5cf0&req=diQvEsh5moJbW%2FMW1HO4zdrBgQKQDQ2wtOx9KEUXGUS2xEr0sPTx4TJnY0dj%0A6y1%2F3rPDc%2F2qb%2BGyYH4%3D%0A)
 
 ## **III. Additional Details (Description, Logo, and Shipping Type)**
 
@@ -62,7 +62,7 @@ After determining the application type, we move on to completing the application
 
 - **Heavy Shipping**. If your company supports these types, activate them (check the box) next to them. If they are not available, leave them unchecked.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484181269/53b1447af8909090a78e1e747f62/image.png?expires=1794346200&signature=bb902b2ecf35b15d89a2e726c6ff7ab6fe2f042e780fff7d4190189784661ea6&req=diQvEsh2nINZUPMW1HO4zbatP%2BrRnCHEkhgsVkuhVlhiaJsJd0T0W3ABVojQ%0AjwOg%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484181269/53b1447af8909090a78e1e747f62/image.png?expires=1797290100&signature=9a7f99717a6dd7b0800544b9ce8eda11d2c09c88807f226333f4df9b3f4d7bf5&req=diQvEsh2nINZUPMW1HO4zbatP%2BnQkSfHkhgsVkuhVlhxNnBgVhJK0JrBMY8i%0AZ2SL%0A)
 
 ## **IV. Setting Up Authorization URLs**
 
@@ -76,7 +76,7 @@ In this step, you must enter two highly important URLs to execute and receive th
 
 (You can refer to the Zid API Documentation under the Authorization section to learn how to build these links and how they work, or use the ready-made "Sample Auth Clients" explained in the previous chapter).
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484182395/f5ed353d2193cdb69ee88b41ee23/image.png?expires=1794346200&signature=3b16987cdab270a31e82bee054c650e8c5b3dd8db6b8cfc564dd318984d4ada4&req=diQvEsh2n4JWXPMW1HO4zT2AVmcZorIT5i2Sa4HjZVdpnRIfnRHIWaqiUxjI%0AnKyfCxBGuMe5nEAXOFs%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484182395/f5ed353d2193cdb69ee88b41ee23/image.png?expires=1797290100&signature=a6051b14b7525acc00418eab7d52e590fd1f56ce081595b4a9dc21112ead67e2&req=diQvEsh2n4JWXPMW1HO4zT2AVmQYr7QQ5i2Sa4HjZVdJP9uZWZt2DfUxwfNm%0A4foT%2FyKdoCnuFLGifI0%3D%0A)
 
 ## **V. Using Tunneling Services for Local Development**
 
@@ -92,7 +92,7 @@ To solve this issue and complete the authorization process during development, i
 
 The final step on this screen is choosing the Development Store you previously created from the Partner Dashboard to test the application on. You can do this step now, or postpone it since the application settings (like Webhooks) are not yet fully completed, which will be explained in detail in the next part.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484194053/0f4418cf834ac99453167b383936/image.png?expires=1794346200&signature=a1a5e09945fbda0cf0b8a29bb3caa5050a047208310f419220bd9e2ef93687e0&req=diQvEsh3mYFaWvMW1HO4zcw5pjkfl3gYPVqb6Qa9xAmnqZ3mD9cFG5OPergO%0A3DUPRfG2dfc9w%2B3Eizw%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484194053/0f4418cf834ac99453167b383936/image.png?expires=1797290100&signature=ad69b21d1ebbddfcfd2578972d6b4a0673bc3a97bbad27365abd70e195bf0b10&req=diQvEsh3mYFaWvMW1HO4zcw5pjoemn4bPVqb6Qa9xAkU%2BVnY41F2SJ9DGQWA%0AYjDp62HCkeXRTAn24Zs%3D%0A)
 
 Related Articles
 

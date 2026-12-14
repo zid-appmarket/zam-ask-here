@@ -7,7 +7,7 @@ title: "Update Product"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
+updated: 2026-12-14
 source_url: https://docs.zid.sa/update-an-existing-product
 tags: [from-docs-site, partner-docs]
 language: en
@@ -76,6 +76,8 @@ Body application/json
 
 🔴 500 Internal Server error
 
+🟠 400 Bad Request
+
 Request Request Example
 
 Shell
@@ -109,6 +111,7 @@ Swift
 },
 "sku": "FULL-001",
 "barcode": "1234567890128",
+"hs_code": "6109.10.00",
 "price": 199.99,
 "sale_price": 149.99,
 "cost": 80.00,
@@ -170,6 +173,7 @@ Response Response Example
 "product_class" : null ,
 "sku" : "WH-1000XX3" ,
 "barcode" : "" ,
+"hs_code" : "61091000" ,
 "parent_id" : null ,
 "name" : {
 "ar" : "منتج" ,
@@ -405,7 +409,7 @@ Response Response Example
 } `
 ```
 
-Modified at 2026-06-17 12:18:53
+Modified at 2026-12-10 10:20:36
 
 Previous
 

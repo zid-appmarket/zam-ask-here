@@ -7,7 +7,7 @@ title: "Vitrin Changelog"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
+updated: 2026-12-14
 source_url: https://docs.zid.sa/vitrin-changelog-1769483m0
 tags: [from-docs-site, partner-docs]
 language: en
@@ -15,6 +15,18 @@ language: en
 
 > Vitrin Changelog - Zid Docs
 # Vitrin Changelog
+
+November 30, 2026
+
+Feature Update Products
+
+### Product Customization Choice Images #
+
+Vitrin now supports images for product customization choices in dropdown and checkbox fields. Theme developers can enable image rendering by passing `enable_custom_choice_kits=true` to the shared customization fields template (requires Vitrin SDK v3.40.0 or later), or by using `choice.image_url` in custom markup.
+
+The feature is already enabled in Growth Theme. Adoption is optional for other themes, and existing choice selection, pricing, and order behavior remains unchanged.
+
+Read full post → (https://docs.zid.sa/display-images-for-product-customization-choices-2556368m0)
 
 September 15, 2026
 
@@ -200,7 +212,7 @@ experience.
 
 Read full post → (https://docs.zid.sa/addresses-popup-1706785m0)
 
-Modified at 2026-09-15 09:59:47
+Modified at 2026-12-08 09:40:46
 
 Previous
 

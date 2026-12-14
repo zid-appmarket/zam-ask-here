@@ -16,9 +16,9 @@ authorization code grant is used to authorize apps on Zid, Read more here (https
 
 Related Articles
 
-- Zid App Market: App Review Requirements Checklist
+- What webhook events does Zid support?
 
-(https://help-partner.zid.sa/en/articles/10658329-zid-app-market-app-review-requirements-checklist)
+(https://help-partner.zid.sa/en/articles/8486213-what-webhook-events-does-zid-support)
 
 - Oddo Integration - Arabic session on how to connect Odoo with Zid App Market APIs
 
@@ -28,10 +28,10 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/15544622-guide-to-integrating-shipping-systems-with-the-zid-platform)
 
-- Creation of the Last Mile Shipping App part 4
-
-(https://help-partner.zid.sa/en/articles/15545553-creation-of-the-last-mile-shipping-app-part-4)
-
 - Connect your Zid partner account to your AI assistant with Partner MCP
 
 (https://help-partner.zid.sa/en/articles/17430435-connect-your-zid-partner-account-to-your-ai-assistant-with-partner-mcp)
+
+- Accepting Zid Partner Terms & Conditions
+
+(https://help-partner.zid.sa/en/articles/18346966-accepting-zid-partner-terms-conditions)

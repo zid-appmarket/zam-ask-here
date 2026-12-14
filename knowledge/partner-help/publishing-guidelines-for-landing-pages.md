@@ -26,7 +26,7 @@ language: en
 
 - Select **Landing Pages**. This will direct you to the landing page dashboard where you can manage your created landing pages.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1612677149/11d42d58bdaa6de174f53d3f7ae8/image+%2844%29.png?expires=1794345300&signature=9397cfadf987d0a695139a9752fcc1e7249e123957ca5dd1b795cafd789db972&req=dSYmFM95moBbUPMW1HO4zTDxDWvUQAcTjcITdfnSWpdTkJkh24Qf7jWmauK6%0ANEpiPQyJwNZeD0G1gsw%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1612677149/11d42d58bdaa6de174f53d3f7ae8/image+%2844%29.png?expires=1797290100&signature=33c58c88d400b2e8015e3e2ed7c494c44090ab2122bc7b9583345e73eb83c655&req=dSYmFM95moBbUPMW1HO4zTDxDWjVTQIRjcITdfnSWpezorXlfUIr%2BfSP8pnK%0Av%2F1GtQUxD6YheochFaQ%3D%0A)
 
 # **Pre-Publishing Checklist**
 

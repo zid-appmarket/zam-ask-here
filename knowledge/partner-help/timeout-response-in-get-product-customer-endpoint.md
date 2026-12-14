@@ -48,7 +48,7 @@ Make sure you don't send long capacity requests and only use the pagination
 
 connect with us via chat support and share the cURL command. This will enable us to conduct a more in-depth analysis and provide thorough support.
 
-(https://downloads.intercomcdn.com/i/o/908115027/26b16809a6cf4ee47c4012ee/IMG_20231112_195857.png?expires=1794345300&signature=0824dbef724e31ac3442c0acd22d5c2f04f5c031e959dcb6746f6c6da49c0ab4&req=fSAvF8h7nYNYFb4f3HP0gK1Y6PYWY9BDnc2W4OjU4QmxP7fEQRhFKXLrUSTZ%0AYdQ%2BC9g6NhjD9oODWA%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/908115027/26b16809a6cf4ee47c4012ee/IMG_20231112_195857.png?expires=1797290100&signature=876477592cdbf9682402c3b2c017e2464a0620e4bba09e57d3a0ea28a6eb1a25&req=fSAvF8h7nYNYFb4f3HP0gK1Y6%2FcbZtJDnc2W4OjU4QktvmYuvScuUpGPCgXH%0AqHc1mVRjObLlCY0EdA%3D%3D%0A)
 
 Related Articles
 
@@ -56,18 +56,18 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8693827-missing-some-details-in-get-products-endpoint)
 
-- If you got a bad request in Create a new product endpoint
+- Troubleshooting the request is missing a required parameter, including an invalid parameter value,. 'Includes a parameter more than once, or is otherwise malformed.
 
-(https://help-partner.zid.sa/en/articles/8718008-if-you-got-a-bad-request-in-create-a-new-product-endpoint)
+(https://help-partner.zid.sa/en/articles/8717683-troubleshooting-the-request-is-missing-a-required-parameter-including-an-invalid-parameter-value-includes-a-parameter-more-than-once-or-is-otherwise-malformed)
 
-- Inventory address not found in calling List Store Locations endpoint
+- OAuth Authorization Server Error
 
-(https://help-partner.zid.sa/en/articles/8718029-inventory-address-not-found-in-calling-list-store-locations-endpoint)
+(https://help-partner.zid.sa/en/articles/8718045-oauth-authorization-server-error)
 
-- No such user - Unauthorized request
+- Internal server error - OAuth
 
-(https://help-partner.zid.sa/en/articles/8718037-no-such-user-unauthorized-request)
+(https://help-partner.zid.sa/en/articles/8718071-internal-server-error-oauth)
 
-- Too Many Attempts, Please slow down for few seconds !
+- Invalid order status
 
-(https://help-partner.zid.sa/en/articles/8718081-too-many-attempts-please-slow-down-for-few-seconds)
+(https://help-partner.zid.sa/en/articles/8718076-invalid-order-status)

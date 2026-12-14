@@ -14,7 +14,7 @@ language: en
 ---
 
 > This article explains how Zid Partner payouts, automatic invoice generation, tax handling, payout statuses, and settlement work in the Partner Dashboard.
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734114331/22989dd43d2657c72618adc0e77e/Payout+Banner.png?expires=1794345300&signature=ab6491130b20e713f7aea090f87f2890ea7cdb020d9b2200a6630b5e4ad6cb51&req=dickEsh%2FmYJcWPMW1HO4za9uDW62VnVYXG%2FLRvIlJx4KWY5wJLh%2FwrkoYd9f%0A4MiGb81H%2FzJxYZA3eyE%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734114331/22989dd43d2657c72618adc0e77e/Payout+Banner.png?expires=1797290100&signature=cc0ab1f62700c3ebd6dd4e97172cf4d279aa2df02d21d04e7cda6724705454e6&req=dickEsh%2FmYJcWPMW1HO4za9uDW23W3BaXG%2FLRvIlJx6aJJ84C6qzb8vc158a%0A1BdDSWRSM%2FnkfZ7erec%3D%0A)
 
 This article explains how partner payouts work in the Partner Dashboard, including payout records, invoice generation, tax handling, Finance review, and settlement.
 
@@ -32,7 +32,7 @@ The invoice and settlement process depends on the **tax type configured in the a
 
 - Navigate to **Payments → Payouts (https://partner.zid.sa/payouts)** in the Partner Dashboard.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734165188/d419c2d2abb1c41090a15a5d4e21/image.png?expires=1794345300&signature=87cc35be1fa769094cf819da23ebd6c6142c29e0e06ddc560242daba1b2c5831&req=dickEsh4mIBXUfMW1HO4zS42coHDEs4qx%2BFjY0dBfYp%2Fa0VdJObP3KR%2BNMTL%0ATYKS%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734165188/d419c2d2abb1c41090a15a5d4e21/image.png?expires=1797290100&signature=2829f4729e1a29c3984be178d5613628a9480be704f764ad1c4079c52fed8a35&req=dickEsh4mIBXUfMW1HO4zS42coLCH8sox%2BFjY0dBfYop19zNSXHlOB6SAl4i%0AV9W%2F%0A)
 
 - Select the relevant service type using the available payout tabs, such as:
 
@@ -46,13 +46,13 @@ The invoice and settlement process depends on the **tax type configured in the a
 
 - Review payout records grouped by month along with their current statuses. **Available payout actions include:**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734169643/db5d183922ea73d83c85e3ab9bd2/image.png?expires=1794345300&signature=c714f71a204131f4aa9f8f5e32b5a0c7e50a07d8defb535a7f28eb59e033601c&req=dickEsh4lIdbWvMW1HO4zeRJhgk11UU6o6wGe0CR4OqdIApJNzmdcZNkVGdY%0ANjBO%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734169643/db5d183922ea73d83c85e3ab9bd2/image.png?expires=1797290100&signature=d7f29a085122db5b01c9b7f8327d5aa20705342726271855dc9edaae4b714ed5&req=dickEsh4lIdbWvMW1HO4zeRJhgo02EA4o6wGe0CR4OpUnS4A7cZLxpikmBe6%0AQu7C%0A)
 
 - **Payout Details:** Open the payout details to review settlement information, invoice attachments, receipts, or any actions required from you.
 
 - **Payout Report:** Download a detailed sheet containing all transactions associated with a specific payout.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734169119/f8ca6dd206358dce0612a0c15ddd/Screenshot-2B2026-10-12-2Bat-2B3_49_51-E2-80-AFAM.png?expires=1794345300&signature=0eeccad8690f6e357a1fb56d26b5a861170b0c9cb58ab88441da27764a5f18cc&req=dickEsh4lIBeUPMW1HO4zRzDsb2C7FYhm8ds8pvlOoJgciTAmgliK5lalt6f%0AyDrdvNfyNPVolK726lk%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734169119/f8ca6dd206358dce0612a0c15ddd/Screenshot-2B2026-10-12-2Bat-2B3_49_51-E2-80-AFAM.png?expires=1797290100&signature=c9b4d40022b65f30070d0edfa16d1ecce1e016c0ced033fef8da37c67996fd87&req=dickEsh4lIBeUPMW1HO4zRzDsb6D4VMjm8ds8pvlOoKe6lSkclC%2Be17IP5Yl%0AP9YMmVfBHl4%2FKpxuLu4%3D%0A)
 
 ## **Understanding the Payment Process**
 
@@ -114,7 +114,7 @@ To access an invoice:
 
 - Navigate to **Payments → Payouts**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734155045/4ae5402126d851d3518d7613449d/image.png?expires=1794345300&signature=be655fcb008f2b4b77f6bb1cde148c2fa55fd3503b671a9e5e035068da4e3df7&req=dickEsh7mIFbXPMW1HO4zR7azlsbHvmgaIoIValbrgAsXRLQFVFix5aO4iZj%0AIdGV%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734155045/4ae5402126d851d3518d7613449d/image.png?expires=1797290100&signature=acf59fdcdedd4bbfc8c1cb8e1793c2b80bdc5410d028e71dd6be9f202bde87aa&req=dickEsh7mIFbXPMW1HO4zR7azlgaE%2FyiaIoIValbrgDma7h8AJWK779Gqc5u%0A40sH%0A)
 
 - Select the relevant service tab:
 
@@ -130,11 +130,11 @@ To access an invoice:
 
 - Search using the **payout code**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734154504/1a6500c120891d3445660351bb8c/image.png?expires=1794345300&signature=59d0441bcd93fb528ef571ba1b92d87a9f0385dbff9d7c47af0cbe1160020526&req=dickEsh7mYRfXfMW1HO4zb1iL8PlDSx1YO07uAkB53vOc626DBO4Po8GskhL%0AeQGMH3lN9Pnzun%2FiSyY%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734154504/1a6500c120891d3445660351bb8c/image.png?expires=1797290100&signature=fa18cbe5bb7b24c3a83104a84da7bee8bfe916dcb78c0b3991720dd152cb6d18&req=dickEsh7mYRfXfMW1HO4zb1iL8DkACl3YO07uAkB53vMugdys8N%2FhvIgjIjn%0AiL%2BoQilgrlpZRJmxE7Q%3D%0A)
 
 4. Click **Open details**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734159981/ef2ffae0ffba0c02f1be3578464c/Screenshot-2B2026-10-12-2Bat-2B3_49_51-E2-80-AFAM.png?expires=1794345300&signature=6d619f572738151b6da194d599f790e145d85148d4ca297ac2f4cb7a27fb3aed&req=dickEsh7lIhXWPMW1HO4zZm%2FhlSz%2BrvfIANcH2TDPxL7KRGMjX%2BOUAyS8GJ3%0ArhIvIABfC6u2vI%2B9nCE%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734159981/ef2ffae0ffba0c02f1be3578464c/Screenshot-2B2026-10-12-2Bat-2B3_49_51-E2-80-AFAM.png?expires=1797290100&signature=10fd1371d3440525def9614f47df8acc9413a5f8814b7bd2d599dc45922efc9d&req=dickEsh7lIhXWPMW1HO4zZm%2Fhley977dIANcH2TDPxIIrV8eeWoz64rp7Od6%0Ax%2FplfV49%2F2t9VfOqb8E%3D%0A)
 
 5. Open **Attachments**.
 
@@ -356,10 +356,6 @@ If automatic regeneration is required, it must be handled by the Zid team throug
 
 Related Articles
 
-- Old: Explore the Previous Partner Dashboard
-
-(https://help-partner.zid.sa/en/articles/8635324-old-explore-the-previous-partner-dashboard)
-
 - For Theme Partners
 
 (https://help-partner.zid.sa/en/articles/8750109-for-theme-partners)
@@ -375,3 +371,7 @@ Related Articles
 - Theme Payouts
 
 (https://help-partner.zid.sa/en/articles/17432699-theme-payouts)
+
+- New: Explore Your Partner Dashboard
+
+(https://help-partner.zid.sa/en/articles/17731590-new-explore-your-partner-dashboard)

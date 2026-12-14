@@ -80,21 +80,21 @@ When inspecting this Webhook, we will find that it contains a highly important d
 
 Related Articles
 
-- Guide to Integrating Shipping Systems with the Zid Platform
+- Create a shipping app or Fulfillment App
 
-(https://help-partner.zid.sa/en/articles/15544622-guide-to-integrating-shipping-systems-with-the-zid-platform)
+(https://help-partner.zid.sa/en/articles/8637270-create-a-shipping-app-or-fulfillment-app)
 
 - Creation of the Last Mile Shipping App part 1
 
 (https://help-partner.zid.sa/en/articles/15545034-creation-of-the-last-mile-shipping-app-part-1)
 
-- Creation of the Last Mile Shipping App part 2
-
-(https://help-partner.zid.sa/en/articles/15545303-creation-of-the-last-mile-shipping-app-part-2)
-
 - Creation of the Last Mile Shipping App part 3
 
 (https://help-partner.zid.sa/en/articles/15545496-creation-of-the-last-mile-shipping-app-part-3)
+
+- Creating and Setting Up a Shipping & Fulfillment App - part 2
+
+(https://help-partner.zid.sa/en/articles/15545648-creating-and-setting-up-a-shipping-fulfillment-app-part-2)
 
 - Creating and Setting Up a Shipping & Fulfillment App - part 3
 

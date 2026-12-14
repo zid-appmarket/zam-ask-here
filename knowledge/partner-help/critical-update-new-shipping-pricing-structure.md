@@ -12,7 +12,7 @@ source_url: https://help-partner.zid.sa/en/articles/10325692-critical-update-new
 tags: [from-docs-site, partner-help-center]
 language: en
 ---
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1311074413/c1944ac29d9eddcc2d5f684ba80e/image.png?expires=1794345300&signature=9407f23698cccf7244380a31fb0e66220b96ef82809fc529b551de73df60e660&req=dSMmF8l5mYVeWvMW1HO4zZgl5fzK4zE0d7nNNV5Evzqh7UpicMR%2FrfX12YAZ%0AohGlwb7yUrQjT5Qm6t0%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1311074413/c1944ac29d9eddcc2d5f684ba80e/image.png?expires=1797290100&signature=57685680dbfc12183c136052e55c1a5f4b1cefb1924b1a123d75b526497f9aca&req=dSMmF8l5mYVeWvMW1HO4zZgl5f%2FL7jQ2d7nNNV5EvzrUD5xWoAVtmbmOjwUL%0ANAf8ZiAcIAb73uVS5pw%3D%0A)
 
 As part of Zid’s commitment to enhancing our partners' experience and supporting their growth within our modern retail ecosystem, we are implementing a new pricing structure effective January 1, 2025. These updates are designed to create more uniformity and provide added incentives for our valued partners.
 

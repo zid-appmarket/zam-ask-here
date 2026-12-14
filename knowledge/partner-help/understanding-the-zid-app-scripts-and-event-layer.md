@@ -30,7 +30,7 @@ App Scripts allow Zid apps to insert JavaScript directly into merchant storefron
 
 - **Event-Driven Scripts** – triggered by user interactions such as product views, add-to-cart actions, or purchases
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1512104904/e8dd02f85f585157fed6c848e223/image+%281%29.png?expires=1794345300&signature=48512ce0e14cf01d3b9ab69ea046e78796dd0cd45c0470c8fc19626e45280732&req=dSUmFMh%2BmYhfXfMW1HO4zUoZJY0i8Bqck5fZG4hCsnyjGReSD%2FdjuPinnH4R%0AWEPg%2Brjg5YXZKnCFxvU%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1512104904/e8dd02f85f585157fed6c848e223/image+%281%29.png?expires=1797290100&signature=b5d799e90a27fdf69fff19e9f728c9ba59177ee287cdfeaec31df1142e944481&req=dSUmFMh%2BmYhfXfMW1HO4zUoZJY4j%2FR%2Bek5fZG4hCsnz3qlASrk2H8q8%2BZwkR%0Agh2Ieq6oOqAKKywj3ns%3D%0A)
 
 ## Accessing the Global & Customer Objects
 
@@ -132,7 +132,7 @@ As a Zid app partner, you can deliver your code to all stores using **Custom Sni
 
 ## How to Add Snippets
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1512105860/b1d94a081954eacb50eaa34a3433/image+%282%29.png?expires=1794345300&signature=b8a97ca3dd30bcfef3fafaf5dfb7c3249224bef6c2e18160e1fe02c86d093a13&req=dSUmFMh%2BmIlZWfMW1HO4zb8jFCchGMHONd69CmyDmMrIjjZIuXW62HtI4vsy%0AxJBIVYf12a45nGaQopY%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1512105860/b1d94a081954eacb50eaa34a3433/image+%282%29.png?expires=1797290100&signature=463cbb7ea1515f536c6e2c350048356760b458bf53027066dd227c98a210a8fd&req=dSUmFMh%2BmIlZWfMW1HO4zb8jFCQgFcTMNd69CmyDmMokGWaqGQfKNZahBlrq%0AQi2CFsrl7KMfRE7w2z8%3D%0A)
 
 - Open the **Partner Dashboard**
 

@@ -20,7 +20,7 @@ language: en
 
 The partner logs into the Zid Partner Dashboard.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1635817522/d87e352c552393bd9964b3511da1/Partner+Dashboard+Login.png?expires=1794345300&signature=2ba5ed1602ff13fade5653bdde184812905824bfbbfd93a398ce51d44a7b72a5&req=dSYkE8F%2FmoRdW%2FMW1HO4zWdd274%2F%2FelHpPqa6W4B3zigMAZw%2BPrWC11ypUR6%0A33%2BH%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1635817522/d87e352c552393bd9964b3511da1/Partner+Dashboard+Login.png?expires=1797290100&signature=2217b93491642111c72b149e260b543bb78c4f568dbabc22934e710aac107a79&req=dSYkE8F%2FmoRdW%2FMW1HO4zWdd270%2B8OxFpPqa6W4B3zjluptgnJOXeGq0GTNY%0AcOqC%0A)
 
 - **Navigate to My Apps**
 
@@ -28,13 +28,13 @@ From the sidebar, go to **"My Apps"**.
 
 A list of the partner’s published applications will be displayed.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1635819528/07d9d973b83612ee39e92f965910/My+Apps.png?expires=1794345300&signature=4e89d12f428128be70fa2004931588ac2b947bb145f85974a6f933b3bef819c5&req=dSYkE8F%2FlIRdUfMW1HO4zZwVlQHwQGjtS1dxJBOt1xGVzAEatozGKuGPoeGg%0ASsao%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1635819528/07d9d973b83612ee39e92f965910/My+Apps.png?expires=1797290100&signature=6a8ebe2f017118803fabea632da04bf26a846d8158fb02a111eb06885a1636bf&req=dSYkE8F%2FlIRdUfMW1HO4zZwVlQLxTW3vS1dxJBOt1xFPty77ESUfayEEZG54%0Azz09%0A)
 
 - **Open Partner Reviews**
 
 Click on the **"View"** button under the **Merchant Reviews** column for the desired app.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1635821275/80e2cb4bdf0a580ec30a05165c24/Merchant+Reviews.png?expires=1794345300&signature=c8d243ae33d43858319ce95d371485ee59982169cb5b715b0b730b2937fadca7&req=dSYkE8F8nINYXPMW1HO4zVf0tgLKy%2BQ5OpAa5GhIRTOhnTt4hzmb5m8sjYqf%0A2TjU%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1635821275/80e2cb4bdf0a580ec30a05165c24/Merchant+Reviews.png?expires=1797290100&signature=39fa7662e7f4ba17cbb461885f3698194e3fe43969bfb046a53f7b6f87f74139&req=dSYkE8F8nINYXPMW1HO4zVf0tgHLxuE7OpAa5GhIRTNL%2Fh2kdiioO81ER699%0ApB48%0A)
 
 - **View Ratings & Reviews and Uninstall Reasons**
 
@@ -44,7 +44,7 @@ On the next screen, two tabs will be available:
 
 - **Uninstall Reason**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1635824806/206bbc777dbe994b8c0ee910286c/Rating+-+Reviews.png?expires=1794345300&signature=23f8402e8bbc62ba3be9c818a8ff99ec967ae0bb5266623a8236aada5d6ec5a1&req=dSYkE8F8mYlfX%2FMW1HO4zcKqRs4roSv9cSr0YWfHf2OcX63fkmwzS97%2FuXAK%0ASDNi%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1635824806/206bbc777dbe994b8c0ee910286c/Rating+-+Reviews.png?expires=1797290100&signature=f032dda7a4f7decfdba50d8f8960e3bbbf5af79494e4742acf01a81efa5c0add&req=dSYkE8F8mYlfX%2FMW1HO4zcKqRs0qrC7%2FcSr0YWfHf2P%2B7hibdiDvijQBPgDA%0AIED0%0A)
 
 - **Rates & Reviews Section**
 
@@ -54,7 +54,7 @@ On the next screen, two tabs will be available:
 
 - The partner may choose not to publish a review if desired.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1635827835/67b30eca8592f9f6967aa987cab5/Rate+-+Reviews.png?expires=1794345300&signature=06b544dfb957b365b5a87e4e6032d717fef80360854316b6971df6facac0d938&req=dSYkE8F8molcXPMW1HO4zYEua%2BWyPq7uVFMvySq%2F0PdJy5d18fQ1liB6OTKG%0AO0YX%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1635827835/67b30eca8592f9f6967aa987cab5/Rate+-+Reviews.png?expires=1797290100&signature=3ca842d05c99398b367a3e6859f8e82565ab720841d3b005219ab3d8d5914d5e&req=dSYkE8F8molcXPMW1HO4zYEua%2BazM6vsVFMvySq%2F0Pd03Dsv35cGp6cx2FTJ%0AoqdO%0A)
 
 - **Uninstall Reason Section**
 
@@ -64,7 +64,7 @@ On the next screen, two tabs will be available:
 
 Will list all the subscription details in your Apps.
 
-(https://downloads.intercomcdn.com/i/o/912520866/dd42034358c04278634dcb10/image.png?expires=1794345300&signature=96678a41294140442aff9eb93008ba381c4007aa4446e17f068d08b79e3b47be&req=fSElE8t%2BlYdZFb4f3HP0gKyVqTgI78UnaOJX1IKjf%2FNGhNbz%2FizDReYLsx%2BW%0AU48VhkavmT%2BnFLtyIQ%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/912520866/dd42034358c04278634dcb10/image.png?expires=1797290100&signature=664e81094497bf021c963044ded0dfd3511053ad92320d39b6b05672b146697f&req=fSElE8t%2BlYdZFb4f3HP0gKyVqjkF6scnaOJX1IKjf%2FNCUXhx4Z4i0V43prJl%0AtiObsKFqv%2BA80ziijA%3D%3D%0A)
 
 ## Subscription Statuses:
 
@@ -84,7 +84,7 @@ Will list all the subscription details in your Apps.
 
 ## Export Subscription lists
 
-(https://downloads.intercomcdn.com/i/o/912521014/b708ef38c7acb52bd3c1cb45/image.png?expires=1794345300&signature=0b6465b260c308ef7fdda66675f2ad2ad1c7772851a7025fbb0e76a710933ef1&req=fSElE8t%2FnYBbFb4f3HP0gIqJCpLwNlRiQu2zVzWUrJCUNN3GSrWrlkq51k8o%0ADiRCEQdAnUiPHlPddA%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/912521014/b708ef38c7acb52bd3c1cb45/image.png?expires=1797290100&signature=5586455d5e0b990e520759d4466f18c3699be0fbb4278c21ce2dc9130d0f56b9&req=fSElE8t%2FnYBbFb4f3HP0gIqJCZP9M1ZiQu2zVzWUrJBL%2BOQRTAYDS09muMPh%0Aw86zrCvQLC9t8cJG5Q%3D%3D%0A)
 
 Once you export the list, you'll get more details such as:
 

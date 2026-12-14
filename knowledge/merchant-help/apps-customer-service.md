@@ -7,7 +7,7 @@ title: "إضافة المحادثة المباشرة وأزرار واتساب �
 product: zam
 audience: all
 status: verified
-updated: 2026-10-26
+updated: 2026-12-06
 source_url: https://help.zid.sa/ar/apps/customer-service
 tags: [from-docs-site, merchant-help-center]
 language: ar
@@ -142,7 +142,7 @@ language: ar
 
 يضيف تطبيقان زر واتساب يفتح محادثة معك:
 
-- **GetButton** يعرض أيقونة واتساب في متجرك.
+- **زر الوتساب **يعرض أيقونة واتساب في متجرك.
 
 - تطبيق استفسار الواتساب يضيف زرًا إلى صفحات المنتجات، فيسألك العميل عن المنتج الذي يتصفحه مباشرة.
 
@@ -162,7 +162,7 @@ language: ar
 
 - تطبيقاتي
 
-آخر تحديث: 26 أكتوبر 2026
+آخر تحديث: 6 ديسمبر 2026
 
 هل حلّ المقال مشكلتك؟
 

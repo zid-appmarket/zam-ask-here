@@ -7,7 +7,7 @@ title: "Create Product"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
+updated: 2026-12-14
 source_url: https://docs.zid.sa/create-a-new-product
 tags: [from-docs-site, partner-docs]
 language: en
@@ -179,6 +179,7 @@ cURL
 },
 "sku": "FULL-001",
 "barcode": "1234567890128",
+"hs_code": "6109.10.00",
 "price": 199.99,
 "sale_price": 149.99,
 "cost": 80.00,
@@ -243,6 +244,7 @@ Response Response Example
 } ,
 "product_class" : "dynamic_bundle" ,
 "sku" : "BUNDLE-001" ,
+"hs_code" : "" ,
 "price" : 0 ,
 "is_draft" : false ,
 "is_published" : false ,
@@ -254,7 +256,7 @@ Response Response Example
 } `
 ```
 
-Modified at 2026-06-10 07:51:16
+Modified at 2026-12-10 10:00:59
 
 Previous
 

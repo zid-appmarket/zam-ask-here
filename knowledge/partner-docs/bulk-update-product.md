@@ -7,7 +7,7 @@ title: "Bulk Update Products"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
+updated: 2026-12-14
 source_url: https://docs.zid.sa/bulk-update-product
 tags: [from-docs-site, partner-docs]
 language: en
@@ -78,6 +78,7 @@ Swift
 {
 "id": "a497974d-1755-423a-b06c-e0578ba8c318",
 "sku": "WH-1000XX3",
+"hs_code": "6109.10.00",
 "name": {
 "ar": "تويتر",
 "en": "twitter"
@@ -117,6 +118,7 @@ Response Response Example
 "product_class" : null ,
 "sku" : "WH-1000XX3" ,
 "barcode" : "" ,
+"hs_code" : "61091000" ,
 "parent_id" : null ,
 "name" : {
 "ar" : "تويتر" ,
@@ -356,7 +358,7 @@ Response Response Example
 ] `
 ```
 
-Modified at 2026-02-10 18:47:34
+Modified at 2026-12-10 10:41:32
 
 Previous
 

@@ -100,7 +100,7 @@ You can preview how merchants discover and compare your app on the Zid App Marke
 
 As soon as your application is ready, send it to review from your partner dashboard
 
-(https://downloads.intercomcdn.com/i/o/903208155/dce8a4300ef434447d7c1364/Screenshot+2023-12-07+at+1.41.09%E2%80%AFPM.png?expires=1794346200&signature=d2c08f85d6bbe126fa5d124eb85d97640b40ff8b229be5bfe03e310b7e3dab90&req=fSAkFMl2nIRaFb4f3HP0gKyYOXu1shH7l20t013GrIheuoimuYhXbUySJ64B%0AyTA%2FVEP3xx4TR1tF2w%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/903208155/dce8a4300ef434447d7c1364/Screenshot+2023-12-07+at+1.41.09%E2%80%AFPM.png?expires=1797290100&signature=d8d32182d4b309d9aeb6631a54241e2c90a18356b7c6773a1137267e2ab3d118&req=fSAkFMl2nIRaFb4f3HP0gKyYOnq4tBL7l20t013GrIgzZxil%2BVgK%2Bk91NF%2Bl%0AcamDdEPd9386nZHcdw%3D%3D%0A)
 
 # 3. Send testing requirements to our team
 
@@ -128,7 +128,7 @@ To do so:
 
 - You'll be contacted in your dashboard to follow up this phase with you.
 
-(https://downloads.intercomcdn.com/i/o/903242599/317bc0176a9c5debdd437ce7/support.png?expires=1794346200&signature=29c6922a28b08263263e8d8283cbc54af3d35714ba8d37d468e17cceac177b73&req=fSAkFM18mIhWFb4f3HP0gA66TsupLfND7QEJGorD9XWiSA5q0QgukgaHvvxU%0AdRfne07jxotmDy2X%2FA%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/903242599/317bc0176a9c5debdd437ce7/support.png?expires=1797290100&signature=4ebe36eef8de127415f2279e44f5c433f0431e034b5db3f3ca3245121ae1e106&req=fSAkFM18mIhWFb4f3HP0gA66TcqkK%2FBD7QEJGorD9XU3WLR8AROdO%2Bm3eQGl%0Azh80MwnYBRDgt0rLzw%3D%3D%0A)
 
 Related Articles
 
