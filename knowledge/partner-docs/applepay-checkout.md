@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/applepay-checkout-1032876m0
+# Synced from https://docs.zid.sa/applepay-checkout-2536873m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-applepay-checkout
@@ -7,8 +7,8 @@ title: "ApplePay Checkout"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/applepay-checkout-1032876m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/applepay-checkout-2536873m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -43,11 +43,11 @@ merchantCapabilities : [ 'supports3DS' , 'supportsCredit' , 'supportsDebit' ]
 
 The next step is handling the onvalidatemerchant event in the payment sheet. Here we call an API provided by the partner / provider to validate the merchant with Apple, and obtain a merchant session to be passed to completeMerchantValidation callback function defined by Apple.
 
-Here's a detailed description of this step: Providing Merchant Validation (https://docs.zid.sa/api-17111709)
+Here's a detailed description of this step: Providing Merchant Validation
 
 **Note:** The domain where the Apple Pay button is displayed must be registered with Apple as a prerequisite. We will do this through an API endpoint exposed by the provider.
 
-See Register Domain (https://docs.zid.sa/api-17111260) for more details
+See Register Domain for more details
 
 ## On Payment Authorized #
 
@@ -55,11 +55,9 @@ During the onpaymentauthorized event after the customer authenticates the transa
 
 `Once the payment is authorized and an execute payment request is sent to the provider, the customer should be charged immediately.`
 
-Modified at 2026-07-30 11:49:13
-
 Previous
 
-ApplePay
+Get payment status
 
 Next
 

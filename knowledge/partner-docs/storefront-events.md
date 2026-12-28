@@ -1,369 +1,219 @@
 ---
-# Synced from https://docs.zid.sa/storefront-events-649611m0
+# Synced from https://docs.zid.sa/storefront-events-2566437m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-storefront-events
-title: "StoreFront Events"
+title: "Storefront events"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/storefront-events-649611m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/storefront-events-2566437m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
 
-> StoreFront Events - Zid Docs
-# StoreFront Events
+> Storefront events - Zid Docs
+# Storefront events
 
-Zid App Scripts allow merchants to inject custom JavaScript directly into their storefront through the Partner Dashboard (https://partner.zid.sa). This enables dynamic user interactions and personalized experiences.
+The storefront runs your event snippets when a shopper views a product, changes the cart, adds to the wishlist, starts checkout or buys. This page explains how your code receives the event's data, when each event fires, and what the data contains. To add a snippet, see Add scripts and snippets .
 
-This documentation outlines the process of injecting global scripts and implementing event-specific scripts that respond to user actions in real-time.
+## How your snippet receives the data #
 
-### Recommended Use Case #
+For each event, the storefront builds one function from the snippets of **every app** installed on the store, and calls it when the event happens. Your code runs inside that function, and the event's data is a variable with a fixed name:
 
-Tracking Storefront Events (for Apps)
+Location Function the storefront calls Variable your code reads
 
-If you are building an app inside the Zid Dashboard (either embedded app or external) and need to track storefront events via an injected JavaScript snippet, use the following supported storefront events.
+**Product details event** `productDetailsEvent` `productViewd`
 
-These events are officially exposed for client-side tracking and integration.
+**Add to cart event** `addToCartEvent` `productCart`
 
-## Global and Customer Object Scripting #
+**Remove from cart event** `removeFromCartEvent` `productCart`
 
-Zid's API supports global objects for advanced scripting that load upon page initialization.
+**Add to wishlist event** `addToWishlistEvent` `productWishlist`
 
-### Global Objects #
+**Start checkout event** `startCheckoutEvent` `cart`
 
-**Object** **Description**
+**Purchase event** `purchaseEvent` `transactionItems`
 
-`window.customer` Contains details of the logged-in customer. Empty if no user is logged in.
+`productViewd` is spelled that way: use it exactly.
 
-`window.customerAuthState` Authentication state object (available immediately on page load).
+So with two apps installed, the add-to-cart function the storefront runs is, in effect:
 
-`window.customerAsync` A Promise that resolves with the customer data once fetched. Useful for async operations when `window.customer` is not yet available.
+```
+``
+```
 
-### Customer Object Blueprint: #
+The storefront puts `;` after each app's snippet, so a snippet that does not end with one cannot run into the next. If you build these functions yourself, for example in a mobile app's hidden page, separate the snippets with `;` the same way.
 
-**Parameter** **Description**
+## Rules for event snippets #
 
-`id` Unique identifier for the customer
-
-`name` Full name of the customer
-
-`firstname` First name (derived from full name)
-
-`lastname` Last name (derived from full name)
-
-`mobile` Mobile number of the customer
-
-`email` Email address of the customer
-
-### customerAuthState Object: #
-
-**Parameter** **Description**
-
-`isAuthenticated` `true` if the user is logged in, `false` otherwise
-
-`isGuest` `true` if the user is a guest, `false` otherwise
-
-These global objects enable dynamic interactions and personalized user experiences.
-
-## Event-Driven Scripting #
-
-Zid supports event-driven scripting, allowing JavaScript execution in response to specific storefront events. These events trigger JavaScript functions to track user interactions and enhance engagement.
-
-**Supported Events:**
+Because every app's snippets share one function, a mistake in yours can stop other apps' code, and theirs can stop yours.
 
 1 .
 
-Purchase Event
+**Wrap your code in a function**, so your variable names cannot clash with another app's. Two apps declaring the same `const` or `let` name break the whole page's events.
 
 2 .
 
-Product View Event
+**Catch your own errors**, and never `return` or `throw` at the top level: that skips the apps after yours.
 
 3 .
 
-Add to Cart Event
+**Check before you read**: fields can be missing or `null`.
 
 4 .
 
-Remove from Cart Event
+**No `<script>` tags** in event snippets.
 
 5 .
 
-Start Checkout Event
+**Never assign these functions yourself** (`window.addToCartEvent = ...`) from a script: that replaces every app's snippets for the event.
 
 6 .
 
-View Item List Event (New)
+**Keep it short and quick**: hand the data to your library and return.
 
-7 .
+A safe template:
 
-Select Item Event (New)
+```
+``
+```
 
-(Please note that `productCart` refers to the product in the cart, and `productViewd` refers to the viewed product. The unconventional spelling is consistent with the codebase.)
+Load `myApp` itself with a **Document head** snippet or your script file.
 
-### 1. Purchase Event #
+## Product details event #
 
-Parameter Description
+**Fires:** once when a product page or a product landing page loads. Choosing another variant on the page does not fire it again.
 
-`order` The full order object containing all order details.
+`productViewd`:
 
-`transaction_id` Order ID.
+Field Type Value
 
-`value` Total order value.
+`id` string The product ID (the parent product's ID for a variant), with dashes
 
-`currency` Currency code (e.g., SAR).
+`name` string The product name, cut to the first 50 characters
 
-`items` Array of purchased items (see below).
+`price` number The sale price when there is one, otherwise the price
 
-**Items Array:**
+`sku` string The SKU
 
-Parameter Description
+`category` string or null The name of the product's first category
 
---- ---
+`position` number or null The product's display order
 
-`item_id` Product ID
+## Add to cart event #
 
-`item_name` Product Name
+**Fires:** when a product is added to the cart, and when a cart line's quantity is increased (with the increase as `quantity`).
 
-`item_sku` Product SKU code
+`productCart`: the fields of `productViewd`, plus `quantity` (number added). On stores with Theme Market themes, `price` is the **regular** price, not the sale price.
 
-`price` Product Price
+## Remove from cart event #
 
-`quantity` Product Quantity
+**Fires:** when a product is removed from the cart, and when a cart line's quantity is decreased (with the decrease as `quantity`).
 
-`item_category` Product Category Name (if available)
+`productCart`: as for add to cart. Removing a whole line reports `quantity: 1` whatever the line held. Emptying the cart in one go fires nothing.
 
-#### Legacy System #
+## Add to wishlist event #
 
-In the old system, `transactionItems` was passed as a flat array of products:
+**Fires:** when a product is added to the wishlist, once per product. **Only on stores with Theme Market themes.**
 
-Parameter Description
+`productWishlist`: `id`, `name`, `sku`, `price` (sale price when set), `currency`, `category`, and `quantity` (always `1`).
 
-transactionItems List of products the user purchased.
+## Start checkout event #
 
-id Order Id
+**Fires:** once when the checkout page opens. If the shopper's cart changes to another cart during checkout, it fires again for that cart.
 
-product id Product Id
+`cart` is the cart as the checkout holds it. The main fields:
 
-name Product Name
+Field Value
 
-sku Product Sku code
+`id`, `session_id` The cart ID
 
-category Product Category Name
+`products` The cart lines: `id`, `product_id`, `parent_id`, `name`, `sku`, `price`, `sale_price`, `currency`, `quantity`, `category`
 
-price Product Price
+`products_subtotal` Subtotal of the products
 
-quantity Product Quantity
+`totals` Lines of the summary: `code`, `title`, `value`, `value_string`
 
-currency currency
+`currency` `code` and `cart_currency.code`
 
-total Product Total
+`coupon` The applied coupon's `code`, if any
 
-### 2. Product View Event #
+On the new checkout your snippet runs a moment after the page appears, once the checkout has rendered.
 
-Parameter Description
+## Purchase event #
 
-productViewd Single product details object.
+**Fires:** once per order, on the order confirmation page, in the browser that placed the order. Reloading the page or opening it again later does not fire it again, and it does not fire for orders placed elsewhere (another device, the merchant's dashboard, a marketplace). To receive **every** order, use the order events webhooks.
 
-id Product Id
+If the payment went through but the shopper did not come back from the payment page, the new checkout finds the order and opens its confirmation page, and the event fires there. An unpaid SADAD order does not fire it.
 
-name Product Name
+It does not fire when the confirmation page gets the order more than 24 hours after it was placed (for a SADAD order, after the bill was paid, when that is later), even if it was never sent.
 
-sku Product SKU code
+If the page cannot reach the store to get the order, it tries again after 2 seconds and then after 5 more.
 
-category Product Category Name
+The data in `transactionItems` depends on the store's theme. Handle both:
 
-price Product Price
+**Stores with Theme Market themes:** one object.
 
-position Display Order
+Field Value
 
-### 3. Add to Cart Event #
+`transaction_id` The order ID
 
-Parameter Description
+`value` The order total
 
-productCart Single product cart object.
+`currency` The currency code, for example `SAR`
 
-id Product Id
+`items` One entry per product: `item_id`, `item_name`, `item_sku`, `price` (sale price when set), `quantity`, and `item_category` when known
 
-name Product Name
+`order` The full order
 
-sku Product SKU code
+**Stores with older themes:** an array, one entry per product.
 
-category Product Category Name
+Field Value
 
-price Product Price
+`id` The order ID
 
-position Display Order
+`product_id` The product ID, with dashes
 
-quantity Product Quantity
+`name`, `sku`, `category` The product's name, SKU and first category
 
-### 4. Remove from Cart Event #
+`price`, `quantity`, `total` Unit price, quantity and line total
 
-Parameter Description
+`currency` The currency code
 
-productCart Single product cart object.
+`order.total` The order total
 
-id Product Id
+```
+``
+```
 
-name Product Name
+## Events you cannot add a snippet to #
 
-sku Product SKU code
+Category and search result views (view item list), taps on a product in a list (select item), cart page views, and the shipping and payment steps of checkout go only to the store's own pixels (Meta, Snapchat, TikTok, Google). There is no snippet location for them.
 
-category Product Category Name
+## FAQ #
 
-price Product Price
+### My purchase snippet did not run when I reloaded the confirmation page. #
 
-position Display Order
+That is expected: it runs once per order, in the browser that placed it. Place a new test order on a development store to test again.
 
-quantity Product Quantity
+### My purchase snippet did not run for an order I opened a day later. #
 
-### 5. Start Checkout Event #
+The purchase event fires only within 24 hours of the order (for SADAD, of the bill's payment), so that ad networks do not count one sale twice. Test with a new order.
 
-The start checkout event now receives the full `cart` object:
+### Why is `price` different in the product view and the add-to-cart event? #
 
-**Parameter** **Description**
+The product view reports the sale price when there is one. On Theme Market themes, add to cart and remove from cart report the regular price.
 
-`id` Unique identifier for the shopping cart.
+### Can I tell which app's snippet broke the events? #
 
-`session_id` Session identifier.
-
-`products` Array of cart products (see below).
-
-`products_count` Total number of products in the cart.
-
-`products_subtotal` Subtotal of all products before discounts/shipping.
-
-`totals` Array of totals (subtotal, tax, shipping, total).
-
-`currency` Currency object with `cart_currency.code`.
-
-`coupon` Applied coupon object (if any).
-
-**Cart Products Array:**
-
-**Parameter** **Description**
-
------------------------- -------------------------------------------------------
-
-`product_id` Product ID.
-
-`name` Product name.
-
-`sku` Product SKU code.
-
-`price` Product price.
-
-`quantity` Quantity in cart.
-
-#### Legacy System #
-
-In the old system, the event received flat parameters:
-
-**Parameter** **Description**
-
-`cart_id` Unique identifier for the shopping cart.
-
-`cart_total` Total value of the cart.
-
-`currency` Currency used for the transaction.
-
-`items` List of items in the cart, each represented by its own object.
-
-`item_id` Unique identifier for each product in the cart.
-
-`item_name` Name of the product.
-
-`item_price` Price of the product.
-
-`item_quantity` Quantity of the product in the cart.
-
-`item_category` Category of the product.
-
-`user_id` Unique identifier of the user (if logged in).
-
-`session_id` Unique identifier for the session (if user is not logged in).
-
-`cart_discount` Any discount applied to the cart.
-
-`shipping_cost` Estimated shipping cost for the cart.
-
-`checkout_step` Current step in the checkout process (e.g., shipping, payment, confirmation).
-
-`payment_method` Selected payment method (if chosen).
-
-### 6. View Item List Event (New) #
-
-Fired when a user views a list of products (e.g., category page, search results, product listing).
-
-**Parameter** **Description**
-
-`listName` Name of the list (e.g., category name, "all_products").
-
-`products` Array of products in the list (see below).
-
-**Products Array:**
-
-**Parameter** **Description**
-
------------------------- -------------------------------------------------------
-
-`item_id` Product ID.
-
-`item_name` Product name.
-
-`item_sku` Product SKU code.
-
-`currency` Currency code.
-
-`price` Product price.
-
-`quantity` Product quantity.
-
-`item_category` Product category name (if available).
-
-### 7. Select Item Event (New) #
-
-Fired when a user clicks on a product in a list to view its details.
-
-**Parameter** **Description**
-
-`product` Product object (same structure as productViewd).
-
-`listName` Name of the list where the product was selected.
-
-## Script Injection for App Partners #
-
-Custom Snippets allow you to inject scripts into stores where your app is installed, enabling enhanced functionality, better store customization, and seamless integration. This feature provides flexibility to optimize the merchant experience without requiring them to manually modify their store's code.
-
-### How to Enable Custom Snippets #
-
-Before publishing, always test your changes in a development store to ensure smooth functionality. Optimize scripts for performance to prevent any impact on storefront loading times.
-
-1 .
-
-Open the Partner Dashboard (https://partner.zid.sa/applications) and navigate to the General Settings of your app.
-
-2 .
-
-Click on Add Snippet and enter your JavaScript or CSS snippet in the provided field.
-
-3 .
-
-Define the snippet's placement and configure any required parameters.
-
-4 .
-
-Submit your changes for review and approval. You can modify or remove the snippet from your app at any time.
-
-Modified at 2026-07-30 11:49:13
+Open the browser console on the store: a syntax error in the inline script that defines these functions means one snippet is invalid. Follow the rules above so it is never yours, and see Troubleshooting .
 
 Previous
 
-Embedded Apps
+Add scripts and snippets
 
 Next
 
-Zid MUI
+Store context in JavaScript

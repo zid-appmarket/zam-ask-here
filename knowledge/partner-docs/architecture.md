@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/architecture-1379322m0
+# Synced from https://docs.zid.sa/architecture-2536709m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-architecture
@@ -7,8 +7,8 @@ title: "Architecture"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/architecture-1379322m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/architecture-2536709m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -52,7 +52,7 @@ The storefront is assembled in layers, starting from the layout and breaking dow
 
 **`Layout`**
 
-Defines base HTML wrappers which inject shared `<head>` tags, header/footer, and global scripts. Templates extend these layouts. Needs to include vitrin tags (https://app.apidog.com/project/613905#docId1379315-base-layout).
+Defines base HTML wrappers which inject shared `<head>` tags, header/footer, and global scripts. Templates extend these layouts. Needs to include the `vitrin_head` and `vitrin_body` tags (see Theme Development ).
 
 2 .
 
@@ -94,7 +94,7 @@ Example routes:
 
 Each template references a layout and one or more sections.
 
-**👉 Read more:** Templates Overview (https://docs.zid.sa/overview-1379323m0)
+**👉 Read more:** Templates Overview
 
 ## Gettext Localization #
 
@@ -110,9 +110,7 @@ localization msgid
 
 make sure that the msgid is unique in the .po translation file, otherwise file won't be compiled properly
 
-**👉 Read more:** Localization (https://docs.zid.sa/localization-jinja-v-twig-1379352m0)
-
-Modified at 2026-07-30 11:49:13
+**👉 Read more:** Localization
 
 Previous
 

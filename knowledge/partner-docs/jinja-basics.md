@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/jinja-basics-1379353m0
+# Synced from https://docs.zid.sa/jinja-basics-2536743m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-jinja-basics
@@ -7,8 +7,8 @@ title: "Jinja Basics"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/jinja-basics-1379353m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/jinja-basics-2536743m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -151,8 +151,6 @@ so you can check if a variable is iterable by testing
 ```
 
 📚 Refernce: Jinja's builtin tests (https://jinja.palletsprojects.com/en/stable/templates/#list-of-builtin-tests)
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/show-or-hide-the-coupon-code-field-in-a-zid-theme-2283520m0
+# Synced from https://docs.zid.sa/show-or-hide-the-coupon-code-field-in-a-zid-theme-2536772m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-show-or-hide-the-coupon-code-field-in-a-zid-theme
@@ -7,8 +7,8 @@ title: "Show or Hide the Coupon Code Field in a Zid Theme"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/show-or-hide-the-coupon-code-field-in-a-zid-theme-2283520m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/show-or-hide-the-coupon-code-field-in-a-zid-theme-2536772m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -474,8 +474,6 @@ Use the following condition around every coupon section in your Zid theme:
 ```
 
 Hide the complete coupon interface only when the setting is explicitly `false`. Keep it visible when the value is `true`, `null`, or missing.
-
-Modified at 2026-08-04 09:37:54
 
 Previous
 

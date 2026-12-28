@@ -16,10 +16,6 @@ If your app or theme is rejected, you will receive an email with the reasons for
 
 Related Articles
 
-- Get Started with Partner Payouts
-
-(https://help-partner.zid.sa/en/articles/8750045-get-started-with-partner-payouts)
-
 - For Theme Partners
 
 (https://help-partner.zid.sa/en/articles/8750109-for-theme-partners)
@@ -35,3 +31,7 @@ Related Articles
 - Theme Payouts
 
 (https://help-partner.zid.sa/en/articles/17432699-theme-payouts)
+
+- Merchant Support Ticket Response Guidelines
+
+(https://help-partner.zid.sa/en/articles/18666605-merchant-support-ticket-response-guidelines)

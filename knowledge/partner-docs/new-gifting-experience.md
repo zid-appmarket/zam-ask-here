@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/new-gifting-experience-2381965m0
+# Synced from https://docs.zid.sa/new-gifting-experience-2536773m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-new-gifting-experience
@@ -7,8 +7,8 @@ title: "New Gifting Experience"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/new-gifting-experience-2381965m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/new-gifting-experience-2536773m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -106,7 +106,7 @@ If your theme requires supported style adjustments, you can target the gifting d
 `gift_dialog`
 ```
 
-For implementation details, see the Custom Styles Guide for Theme Developers (https://docs.zid.sa/custom-styles-guide-1702191m0).
+For implementation details, see the Custom Styles Guide for Theme Developers .
 
 ## Summary #
 
@@ -129,8 +129,6 @@ Gift details Available in `cart.gift_card_details`
 Custom styles key `gift_dialog`
 
 The gifting experience itself is managed by Zid. Themes should integrate the provided component rather than recreate the gifting flow.
-
-Modified at 2026-09-28 09:15:23
 
 Previous
 

@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/progressive-discounts-2072813m0
+# Synced from https://docs.zid.sa/progressive-discounts-2536767m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-progressive-discounts
@@ -7,8 +7,8 @@ title: "Progressive Discounts"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/progressive-discounts-2072813m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/progressive-discounts-2536767m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -20,7 +20,7 @@ The Progressive Discount feature displays a tiered discount progress meter in th
 
 ## Merchant Setup #
 
-Go to Marketing → Discounts (https://dashboard.zid.sa/ar-sa/stores/423202/marketing/discounts) → Create, then select Progressive Discount.
+Go to Marketing → Discounts (https://dashboard.zid.sa/) → Create, then select Progressive Discount.
 
 **From there, the merchant configures:**
 
@@ -154,7 +154,7 @@ Class Name Element Description
 
 .zid-kit-progressive-discount-skeleton-progress` Skeleton Skeleton progress bar
 
-For complete Custom Styles documentation, see the **Custom Styles Guide for Theme Developers**. (https://docs.zid.sa/custom-styles-guide-1702191m0)
+For complete Custom Styles documentation, see the **Custom Styles Guide for Theme Developers**.
 
 ## Best Practices #
 
@@ -177,8 +177,6 @@ For complete Custom Styles documentation, see the **Custom Styles Guide for Them
 5 .
 
 **Responsive design** — The component is designed to work across all screen sizes.
-
-Modified at 2026-04-16 11:19:50
 
 Previous
 

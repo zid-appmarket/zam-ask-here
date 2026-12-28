@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/localization-jinja-v-twig-1379352m0
+# Synced from https://docs.zid.sa/localization-jinja-v-twig-2536738m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-localization-jinja-v-twig
@@ -7,8 +7,8 @@ title: "localization (jinja v. twig)"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/localization-jinja-v-twig-1379352m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/localization-jinja-v-twig-2536738m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -160,8 +160,6 @@ After updating templates, run extraction and compilation. Your translators will 
 ## Practical tips that save time #
 
 Keep HTML **outside** the translatable text when possible (translate text, not tags), avoid building messages dynamically (concatenation hides strings from extractors), and remember to recompile after any change to `.po` files. With those habits, Gettext + Jinja gives you a clean, scalable, and translator-friendly localization system—far more robust than passing a bespoke `locals.*` mapping into your views.
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

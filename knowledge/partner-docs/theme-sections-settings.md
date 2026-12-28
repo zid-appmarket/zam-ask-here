@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/theme-sections-settings-2258380m0
+# Synced from https://docs.zid.sa/theme-sections-settings-2536777m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-theme-sections-settings
@@ -7,8 +7,8 @@ title: "Theme Sections Settings"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/theme-sections-settings-2258380m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/theme-sections-settings-2536777m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -17,6 +17,10 @@ language: en
 # Theme Sections Settings
 
 # Theme Settings #
+
+Building a mobile app?
+
+The Storefront API tab covers mobile apps end to end: products, cart, login, checkout and more. This page covers only the part that comes from the theme.
 
 Template settings are now accessible through the Storefront APIs:
 
@@ -66,12 +70,6 @@ Make any update to each section — no need to delete it — so its schema refre
 
 Request `api/v1/template-settings?template=home` and inspect the `meta.type` field on each section.
 
-Modified at 2026-07-15 14:33:15
-
 Previous
 
 Login & Checkout via Page Views
-
-Next
-
-Logout

@@ -38,7 +38,7 @@ By leveraging the development store, you can:
 
 - Experience your theme just like an actual merchant would
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1542467158/160a3f6ef1ccffbb8db014ac0118/image+%285%29.png?expires=1794345300&signature=a8cbf3370159eab19a430093fd274669da2badb08191812b108ea4f1b1654024&req=dSUjFM14moBaUfMW1HO4zQRtsRgzdFGCt3xbdjINPX5Qo1%2Fb%2FJdEvRoSLpT%2B%0AsSKMx5hllDmzn6S5lVw%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1542467158/160a3f6ef1ccffbb8db014ac0118/image+%285%29.png?expires=1798470000&signature=066c01b4e345444d702cc4a04b0f932c4f15c4b796574b06574744f391b9907e&req=dSUjFM14moBaUfMW1HO4zQRtsRQ0d1SBt3xbdjINPX6YxNZuCeTbydklJC1M%0Av3cJcfHeQ7h8jN1rAlk%3D%0A)
 
 ## 2. Access Your Development Store
 
@@ -56,7 +56,7 @@ To simulate a fully functional storefront, set up your development store with ne
 
 - This helps you verify how product cards, collections, and filters render.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1542468666/698d7e8d8cb9c2b6fdc75bd56758/image.png?expires=1794345300&signature=6569e15021944353775b953c129d68c6e75710707138b94bdd49b9b0ff62bbed&req=dSUjFM14lYdZX%2FMW1HO4ze6pZlRTgmCpyCPByyWXaPs3SIZWYuDHwFP4NmOo%0AD%2F0hyBlpZtsBbqrwV38%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1542468666/698d7e8d8cb9c2b6fdc75bd56758/image.png?expires=1798470000&signature=336fbb51797c25e4e9a81a091cc010f69de26f76d4d87e0e5e08e8fe8d5bab8a&req=dSUjFM14lYdZX%2FMW1HO4ze6pZlhUgWWqyCPByyWXaPsfWmOP6ck0j8z142Vl%0AWHpXn4HQnmBHdLgiJw4%3D%0A)
 
 - Activate Zid features in the store
 
@@ -70,7 +70,7 @@ To simulate a fully functional storefront, set up your development store with ne
 
 - Scroll to the **bottom of the page** and click **Upload Theme**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1542469799/e972ae28669f86d61bb06ef9a08c/image.png?expires=1794345300&signature=d5a9760c82ebf679361d51047bfaba50be73e34384e802b8c98cf47d33d49571&req=dSUjFM14lIZWUPMW1HO4zUE5gtFv0Ag12qWSmCsTJY%2FBoaQ%2FXIA9JW1kB19a%0A5TqtW5Ymnr6ldk9xCEE%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1542469799/e972ae28669f86d61bb06ef9a08c/image.png?expires=1798470000&signature=26976b845401ff85f44f0bd62fcc2bb5aea3dc73b29dc602303fb80724590161&req=dSUjFM14lIZWUPMW1HO4zUE5gt1o0w022qWSmCsTJY%2FRaworKq69KDGn5N6u%0AvWkpVzNoPiD%2FYroAxPg%3D%0A)
 
 Fill out the theme upload form:
 
@@ -80,7 +80,7 @@ Fill out the theme upload form:
 
 - **Theme File** – Upload your `.zip` package created using the Zid Theme Packager.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1542495449/59d3b0512d8d0de812fdbdb42df9/image+%288%29.png?expires=1794345300&signature=c487a0edb2eb5617069303c1f30fb4e49ce18d608a8e8b3b8b8fdf6c74ba8719&req=dSUjFM13mIVbUPMW1HO4zb4nt20eLXpU3u9VWlpZZJDrYlkye5ZtizH87o%2Ff%0AR%2F3JrGwpQPW%2F8IZQrv8%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1542495449/59d3b0512d8d0de812fdbdb42df9/image+%288%29.png?expires=1798470000&signature=618e59a21bac3cc7a7d1da3a765b1fc9a2d9544ea117c3ca24c5c0a403fc0afd&req=dSUjFM13mIVbUPMW1HO4zb4nt2EZLn9X3u9VWlpZZJAWv%2Bh9OrEEKO2wzf%2F7%0AMGPJErtNWbQ42oWmPAw%3D%0A)
 
 ## 5. Validate Theme Behavior
 
@@ -116,7 +116,7 @@ Once your theme is uploaded, begin a full-cycle test to validate using the testi
 
 - Adjust store settings and observe how your theme adapts (e.g., store logos, banners, custom CSS, RTL support).
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1542494558/b043c6761380429d77b0dfc2f572/image+%289%29.png?expires=1794345300&signature=dd086dd119c1b722f6ecf93fc62fd5a5dce8e123d8be623ef7395a81cf63ff82&req=dSUjFM13mYRaUfMW1HO4zfGERz2mhjdltsj4BihDp5w5gWJzTAgLaE2dbMLt%0AXv%2FbzUEKp%2BeMpbJK0X8%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1542494558/b043c6761380429d77b0dfc2f572/image+%289%29.png?expires=1798470000&signature=34e8e5ac367d92d488f766de363d448328010980103d152902bc942dc0a74a23&req=dSUjFM13mYRaUfMW1HO4zfGERzGhhTJmtsj4BihDp5wz%2Ft1wLcwOx8tjDqCa%0AYzby8cfCXT3KwtkYp64%3D%0A)
 
 # **Private Themes Flow**
 

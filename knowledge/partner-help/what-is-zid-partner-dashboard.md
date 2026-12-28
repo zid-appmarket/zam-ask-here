@@ -24,10 +24,6 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8635324-old-explore-the-previous-partner-dashboard)
 
-- Guide to Integrating Shipping Systems with the Zid Platform
-
-(https://help-partner.zid.sa/en/articles/15544622-guide-to-integrating-shipping-systems-with-the-zid-platform)
-
 - Connect your Zid partner account to your AI assistant with Partner MCP
 
 (https://help-partner.zid.sa/en/articles/17430435-connect-your-zid-partner-account-to-your-ai-assistant-with-partner-mcp)
@@ -35,3 +31,7 @@ Related Articles
 - New: Explore Your Partner Dashboard
 
 (https://help-partner.zid.sa/en/articles/17731590-new-explore-your-partner-dashboard)
+
+- Accepting Zid Partner Terms & Conditions
+
+(https://help-partner.zid.sa/en/articles/18346966-accepting-zid-partner-terms-conditions)

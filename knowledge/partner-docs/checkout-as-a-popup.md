@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/checkout-as-a-popup-1806668m0
+# Synced from https://docs.zid.sa/checkout-as-a-popup-2536763m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-checkout-as-a-popup
@@ -7,8 +7,8 @@ title: "Checkout as a Popup"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/checkout-as-a-popup-1806668m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/checkout-as-a-popup-2536763m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -34,7 +34,7 @@ To enable the checkout popup in your theme, include the following template:
 
 It is recommended to use the checkout popup primarily on the Product Details Page (PDP), where the full product context (variants, quantity, options, etc.) is already available.
 
-If you need to trigger the checkout popup from any other page, make sure you pass the exact same arguments required by the “Add Product” API, so the checkout receives the correct product data more on the add product api — Please refer add product guide for theme developers. (https://docs.zid.sa/cart-1475306m0#add-product)
+If you need to trigger the checkout popup from any other page, make sure you pass the exact same arguments required by the “Add Product” API, so the checkout receives the correct product data more on the add product api — Please refer add product guide for theme developers.
 
 ## Global API Objects #
 
@@ -80,7 +80,7 @@ The Checkout Popup supports the Zid Custom Styles system. You can override speci
 
 The component key for the checkout popup is **`checkout_dialog`**.
 
-To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the Custom Styles Guide for Theme Developers. (https://docs.zid.sa/custom-styles-guide-1702191m0)
+To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the Custom Styles Guide for Theme Developers.
 
 ## Best Practices #
 
@@ -113,8 +113,6 @@ Supports custom flow types through `source`
 Optional chaining recommended
 
 Fully style-able through `window.zidCustomStyles.checkout_dialog`
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

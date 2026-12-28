@@ -24,13 +24,13 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8486221-what-is-the-oauth-flow-used-by-zid-for-authorizing-apps)
 
+- Understanding the Zid App Scripts and Event Layer
+
+(https://help-partner.zid.sa/en/articles/11311085-understanding-the-zid-app-scripts-and-event-layer)
+
 - Oddo Integration - Arabic session on how to connect Odoo with Zid App Market APIs
 
 (https://help-partner.zid.sa/en/articles/12867648-oddo-integration-arabic-session-on-how-to-connect-odoo-with-zid-app-market-apis)
-
-- Guide to Integrating Shipping Systems with the Zid Platform
-
-(https://help-partner.zid.sa/en/articles/15544622-guide-to-integrating-shipping-systems-with-the-zid-platform)
 
 - Connect your Zid partner account to your AI assistant with Partner MCP
 

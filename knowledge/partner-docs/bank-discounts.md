@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/bank-discounts-2332488m0
+# Synced from https://docs.zid.sa/bank-discounts-2536768m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-bank-discounts
@@ -7,8 +7,8 @@ title: "Bank Discounts"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/bank-discounts-2332488m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/bank-discounts-2536768m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -248,8 +248,6 @@ Verify Bank Discounts appear when the merchant has enabled them for the correspo
 Verify product and cart layouts when multiple Bank Discounts are available.
 
 No checkout template changes are required.
-
-Modified at 2026-08-20 10:17:20
 
 Previous
 

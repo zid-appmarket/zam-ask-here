@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/store-settings-mapping-1379317m0
+# Synced from https://docs.zid.sa/store-settings-mapping-2536708m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-store-settings-mapping
@@ -7,8 +7,8 @@ title: "Store Settings Mapping"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/store-settings-mapping-1379317m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/store-settings-mapping-2536708m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -295,8 +295,6 @@ Type New Path Old Path
 `string` `store.settings.published_app_scripts[].version` `store.app_scripts[].version`
 
 ✅ **Next Step:** After updating your settings references, test your theme in a staging environment to confirm all features and visual elements render correctly.
-
-Modified at 2026-08-04 09:49:50
 
 Previous
 

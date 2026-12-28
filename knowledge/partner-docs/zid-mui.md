@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/zid-mui-1973669m0
+# Synced from https://docs.zid.sa/zid-mui-2536527m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-zid-mui
@@ -7,8 +7,8 @@ title: "Zid MUI"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/zid-mui-1973669m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/zid-mui-2536527m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -22,11 +22,11 @@ Visit Zid MUI Storybook (https://ui.zid.sa/) for more details
 
 ### Recommended Use Case #
 
-If you are building an Embedded Apps ￼ inside Zid Dashboard, use one of the available Zid MUI options to ensure UI consistency and seamless integration with Zid’s design system.
+If you are building an Embedded Apps inside Zid Dashboard, use one of the available Zid MUI options to ensure UI consistency and seamless integration with Zid’s design system.
 
 ## What is Zid MUI? #
 
-Zid MUI (https://ui.zid.sa/) is a UI library library built on the MUI design system, adhering to Zid's brand guidelines (https://brand.zid.sa/). It provides shared components, icons, hooks, and theme utilities for building consistent UIs across Zid products.
+Zid MUI (https://ui.zid.sa/) is a UI library built on the MUI design system, adhering to Zid's brand guidelines (https://brand.zid.sa/). It provides shared components, icons, hooks, and theme utilities for building consistent UIs across Zid products.
 
 ## Why it matters #
 
@@ -106,11 +106,9 @@ Add IBM Plex Sans Arabic to your HTML:
 ``
 ```
 
-Modified at 2026-07-30 11:49:13
-
 Previous
 
-StoreFront Events
+🚀 Start Here
 
 Next
 

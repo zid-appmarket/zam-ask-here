@@ -7,7 +7,7 @@ title: "Create a Public App"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
+updated: 2026-11-18
 source_url: https://help-partner.zid.sa/en/articles/8637655-create-a-public-app
 tags: [from-docs-site, partner-help-center]
 language: en
@@ -38,7 +38,7 @@ If you are not familiar with OAUTH 2.0 or you need more information about OAUTH 
 
 Select the App permissions from the **Application scopes** section. Check the radio buttons of each App permission that you want to use. When you submit your application to be published, our team will review the selected scopes and notify you.
 
-(https://downloads.intercomcdn.com/i/o/893883232/4c536c807cd2d2a8ea0173e1/P2.png?expires=1794441600&signature=90ea61b4d21213d6af92ac948437d5aee9502a2bc632779bb26ad1c5351b307d&req=fCkkHsF9n4JdFb4V1XW4gSnGpRBojHWlpRpwjJaN8cgwV0xwxZyB4HU7P1rj%0AcOA63kTCzvEVtqfrPsKGGld7xg%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/893883232/4c536c807cd2d2a8ea0173e1/P2.png?expires=1798470000&signature=bb9f5905b835487ee5e72bc5512832758a1458b2bc9cd0089df822016d6b20b4&req=fCkkHsF9n4JdFb4f3HP0gELk4mHb4MQAgGruuy8UmKsDksuG7SMi5hMG4AHE%0ASCsjAjJ8jov3xTNihQ%3D%3D%0A)
 
 ##
 
@@ -46,7 +46,7 @@ Select the App permissions from the **Application scopes** section. Check the ra
 
 Give merchants the ability to access the app directly from their dashboard, click here (https://docs.zid.sa/embedded-apps-2168216m0)to view the documentation.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1371965284/b9d51d5ec114fa70b34476b60f42/image.png?expires=1794441600&signature=ae3cf2bbf62a5a6ee6dcd8e8d3d84f1100c29aa9d2cd6b983fd7dc673d6e6016&req=dSMgF8B4mINXXfMW3nq%2BgTN%2FzN1p%2FNr0bqftkIUzO%2Fb%2FvlGso3oMOUtgjKNe%0A7G2AWtMxCXH6ou8BTZRV%2F5Cszb8%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1371965284/b9d51d5ec114fa70b34476b60f42/image.png?expires=1798470000&signature=ec280a258cd64cb77330409213e87c578fbd40af616180653e6efc34dfc1bcb5&req=dSMgF8B4mINXXfMW1HO4zWqAeTxfuBqXnLJUZNJV1h53ms5bUUcmuwLUg2Ub%0AuVzSRJEh%2F46qQfOA4nU%3D%0A)
 
 Example:
 
@@ -58,9 +58,9 @@ Add custom HTML and JavaScript snippets to stores using your app.
 
 ​
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1371985989/8c797db7eca5fb9c7358f2367547/image.png?expires=1794441600&signature=153dd29fe479f998dd5f8892312843a336099700c87a5de461e437287e414d94&req=dSMgF8B2mIhXUPMW3nq%2Bgd6OQGavm2LJRwqQ6xMzgWRUT%2BVFCJ4WuVgsdXfz%0A3fh9JKqDtw8pmk6HXih2Oj57ytU%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1371985989/8c797db7eca5fb9c7358f2367547/image.png?expires=1798470000&signature=7527e01b430819e4d078bea72f3f8ab4f005b5d771716f9dc5a200120645439b&req=dSMgF8B2mIhXUPMW1HO4zYKBJIBk3xPI1P14H69ri7aSqq8as%2F4uQd4yPml%2B%0A3uiWuchrHjYSDerjXj0%3D%0A)
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1371986511/2b850714bcc4d3c5e64b902302a3/image.png?expires=1794441600&signature=8e5836cc0721afc93cd11c1638276f116789aafa6e20e09dcc69e5fef8154a2a&req=dSMgF8B2m4ReWPMW3nq%2BgT%2BGTDamfntRQZZ38qU43bo8UJbqv86ZeJJBvMlb%0A0n3Ig8V7zL%2F4AgEUAo%2FfwGZ1L5s%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1371986511/2b850714bcc4d3c5e64b902302a3/image.png?expires=1798470000&signature=7222ec5d8fa82820043b9c9b8d9919743c97fa66a56ef791ce8f076b8ce7a432&req=dSMgF8B2m4ReWPMW1HO4zbjz95rFOEaT1Y8B8cGD0oNqkyQe02n78p73GADL%0AzB4V4KqtsLRtqPOMMzw%3D%0A)
 
 # Application Details
 
@@ -96,7 +96,7 @@ Add custom HTML and JavaScript snippets to stores using your app.
 
 Download your app on your development store
 
-(https://downloads.intercomcdn.com/i/o/893996477/8f6620961bffeed089fb144a/Partner+Dashboard.png?expires=1794441600&signature=a9049ab14aa7339c046cdf833b01bcb1e43f69d7f850937fa31e33dcf61f366f&req=fCkkH8B4mYZYFb4V1XW4gfx4eiKgzxJp2ClY4NNcuE7%2BF59pzMsQIZG9EqYA%0ANNDHx6b0Gkw6JuQMH8c9WkOn0A%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/893996477/8f6620961bffeed089fb144a/Partner+Dashboard.png?expires=1798470000&signature=94d1f15330ba7945533727a8b4c268064574667d7c62b32f38d314a16b34eb59&req=fCkkH8B4mYZYFb4f3HP0gIoq3cg9N7056%2B8jqr5UrYpu6rjvf%2FOoHtZTHa8G%0AmG6loM1SGAocV7sTTQ%3D%3D%0A)
 
 # Webhook Management
 
@@ -110,7 +110,7 @@ For more information about webhooks, check our technical references (https://doc
 
 You can add a maximum of four plans to the application with features and description details.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1372015931/f0c3162fbaf9c974129b0c022d07/image.png?expires=1794441600&signature=32eec53aad22f682df78fdcbe53673722e6924f89cbdf94468db8298db630dc9&req=dSMgFMl%2FmIhcWPMW3nq%2Bgax%2BFMVj184HEFIPX4uhynS9KE4FAUEVwr5E2nPj%0Aim4KXrsqNMzSLWwb7uniCureka0%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1372015931/f0c3162fbaf9c974129b0c022d07/image.png?expires=1798470000&signature=f79455fe915d2ec95d805bf1132a5291f33202457a226823de968d5ea749486e&req=dSMgFMl%2FmIhcWPMW1HO4zXjNyefEmvC0pUq8IuOXKdO1KJwhyEZd%2F3TL%2FwaE%0AcSRCvmwVb07Z595bO9g%3D%0A)
 
 **Note: **Subscription plans are displayed from the lowest price to the highest price on the app details page, regardless of the order in which they were created.
 
@@ -148,7 +148,7 @@ You can add a maximum of 4 subscription plans so that ZId merchants can benefit 
 
 ​
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1372018554/d7bacdce27847abb59e45bdb285a/image.png?expires=1794441600&signature=46a0046414868281e72f09757d10987ced4cd81046536cefbf1d86a07f158f32&req=dSMgFMl%2FlYRaXfMW3nq%2BgYxGNHuKm%2FE1iVy9ZZrkhmEPPytIsdPxFP1tBxqE%0A%2BCWx8PjeyuX9dbPMVLMQcLx1q3Q%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1372018554/d7bacdce27847abb59e45bdb285a/image.png?expires=1798470000&signature=a724c5dafa4cc9e91fc19661723db895d051e3f375003be8e29409560fd6dbbf&req=dSMgFMl%2FlYRaXfMW1HO4zcWY7wcB1ow0gjY7PIWJS6WpoOuGO4tjZ9ncCmT3%0ATciWTH5dlNWiSKfonKc%3D%0A)
 
 #### **Plan Details**
 
@@ -210,13 +210,29 @@ A one-time fee is an additional setup or onboarding charge applied when a mercha
 
 Allows you to create an offer for the plan (e.g., discount, Buy X get X).​
 
+## What Happens When a Merchant Buys Your Offer
+
+When merchants purchase a plan offer, the following rules apply:
+
+- **Renewals:** Offers apply only to the initial purchase. Subsequent renewals use the plan's regular price, which is shown to merchants before purchase.
+
+- **Offer eligibility:** Each merchant can purchase an offer only once. Merchants with more than four years of committed subscription time (active and frozen combined) cannot purchase additional offers.
+
+- **Refunds:** Refunds are available within **24 hours** of purchase. The normal refund process applies: the app is uninstalled, and any paused subscription behind the refunded offer is cancelled rather than restored.
+
+- **Downgrades:** Downgrades during an active offer are blocked at checkout. However, merchants can move to a lower-priced plan that has its own active offer. In this case, the current subscription is paused and automatically resumes when the new offer ends.
+
+- **Switching to a different plan:** If the new plan has an active offer, the merchant's current subscription is frozen and automatically resumes when the offer ends.
+
+- **Purchasing an offer on the same plan:** The subscription duration is extended by the offer period without generating an invoice for the extension.
+
 ## **Usage-Based Subscription**
 
 Charge merchants based on their app usage with flexible pay-as-you-go pricing options to suit various strategies.
 
 ​
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1372056055/9b910b908e514d6c9cd4950a8865/image.png?expires=1794441600&signature=75cd9324cee12713e2c15ab21cce0d8edceed253efbc701882db7877838fc14c&req=dSMgFMl7m4FaXPMW3nq%2BgdFNYVA0Hmq3UTf55u5N1M%2FlVbSUwDbTZNaLkeNU%0AxsG7xbhZatuAmMM2Mk4%2Fzyr73sA%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1372056055/9b910b908e514d6c9cd4950a8865/image.png?expires=1798470000&signature=622e0f29ec1548d3a8ef1ed0fbfec6eb6b56aa652a99c531729b7891b671c572&req=dSMgFMl7m4FaXPMW1HO4zTc8oG9KfICZKfA6V1O8y58Xt0UasQiGiut1DHYF%0AmQLHokmuEWyVio7Zkm4%3D%0A)
 
 - **Plan Details**
 
@@ -260,7 +276,7 @@ Include the integration and setup fee prior to usage-based charges.
 
 ## **App Add-ons**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2800401816/78f37d1b0c99ab75086c1bdc922c/image.png?expires=1794346200&signature=4ce351249d7e4506e951abe68a418bd157eb7d8ef61cfeaedc3d8c2f5719c1ce&req=dignFs1%2BnIleX%2FMW1HO4zXMQi0C9Zh3C9JG%2BEM9vdnRhzGFJT4IG5NrcOWjk%0AlRGavrcdULGyaRP1WtA%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2800401816/78f37d1b0c99ab75086c1bdc922c/image.png?expires=1798470000&signature=9cafb2394361188e423a0cc488218cfb65bb52ebb0226da03f2bb7a73c531d6c&req=dignFs1%2BnIleX%2FMW1HO4zXMQi0y6ZRvA9JG%2BEM9vdnSIjRdmuD4GRiL9YLn5%0AjNBrJrQzxikHGH7XBL4%3D%0A)
 
 **App Add-ons** allow you to sell additional features or services separately from your application's subscription plans. Merchants can purchase add-ons through Zid's payment flow without changing their existing subscription plan.
 

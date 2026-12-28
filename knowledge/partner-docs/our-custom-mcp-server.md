@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/our-custom-mcp-server-1363315m0
+# Synced from https://docs.zid.sa/our-custom-mcp-server-2536529m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-our-custom-mcp-server
@@ -7,8 +7,8 @@ title: "Our custom MCP server"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/our-custom-mcp-server-1363315m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/our-custom-mcp-server-2536529m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -57,8 +57,6 @@ Test the connection by asking the AI (in Agent mode):
 ```
 
 Successful connection is confirmed when AI returns to you information based on the API documentation context.
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

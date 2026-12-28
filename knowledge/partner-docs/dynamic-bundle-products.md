@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/dynamic-bundle-products-1893948m0
+# Synced from https://docs.zid.sa/dynamic-bundle-products-2536766m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-dynamic-bundle-products
@@ -7,8 +7,8 @@ title: "Dynamic Bundle Products"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/dynamic-bundle-products-1893948m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/dynamic-bundle-products-2536766m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -44,7 +44,7 @@ It is mandatory to add the dynamic bundle primarily on the Product Details Page 
 ``
 ```
 
-🔴 **Important:** The `vitrin:bundle-selections:updated` event will get trigger every time the customer change the selected product bundle so you will get the values of the selected bundle products and you need to store it for later because you will need to send it to the add product api -- Please refer add product guide for theme developers. (https://docs.zid.sa/cart-1475306m0#add-product)
+🔴 **Important:** The `vitrin:bundle-selections:updated` event will get trigger every time the customer change the selected product bundle so you will get the values of the selected bundle products and you need to store it for later because you will need to send it to the add product api -- Please refer add product guide for theme developers.
 
 #### **Example on how to add selected bundle product to cart** #
 
@@ -64,7 +64,7 @@ The Checkout Popup supports the Zid Custom Styles system. You can override speci
 
 The component key for the checkout popup is **`bundle_selection`**.
 
-To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the Custom Styles Guide for Theme Developers. (https://docs.zid.sa/custom-styles-guide-1702191m0)
+To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the Custom Styles Guide for Theme Developers.
 
 ## Best Practices #
 
@@ -91,8 +91,6 @@ Emits the `vitrin:bundle-selections:updated` event on every customer selection c
 Requires storing the emitted bundle payload and sending it with the add-to-cart request.
 
 Supports Zid Custom Styles for safe and isolated UI customization.
-
-Modified at 2026-04-16 11:17:28
 
 Previous
 

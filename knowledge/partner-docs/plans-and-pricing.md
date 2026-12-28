@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/plans-and-pricing-2490911m0
+# Synced from https://docs.zid.sa/plans-and-pricing-2536535m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-plans-and-pricing
@@ -7,8 +7,8 @@ title: "Plans and pricing"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/plans-and-pricing-2490911m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/plans-and-pricing-2536535m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -70,9 +70,9 @@ Merchants purchase add-ons through Zid's payment flow without changing their exi
 
 Use the following integrations to manage add-on fulfillment:
 
-Subscription and App Events (https://docs.zid.sa/subscription-and-app-events-2490915m0): Receive notifications about purchases, renewals, payment failures, cancellations, expirations, and refunds.
+App events : Receive notifications about purchases, renewals, payment failures, cancellations, expirations, and refunds.
 
-Add-on Purchases API (https://docs.zid.sa/add-on-purchases-46829438e0): Retrieve a merchant's purchased add-ons, payment history, and current purchase status.
+Add-on Purchases API : Retrieve a merchant's purchased add-ons, payment history, and current purchase status.
 
 **Note:** Add-ons are separate from subscription plans and do not change the rules governing recurring and usage-based plan types.
 
@@ -84,13 +84,13 @@ An app can have recurring plans or usage-based plans — not both. To switch fro
 
 **2. A merchant holds one subscription per app.**
 
-A merchant can be on only one of your plans at a time. They can move between plans, but they cannot hold two at once. Merchants can also purchase separate add-ons without creating another application subscription.
+A merchant can be on only one of your plans at a time. They can move up to a plan that costs more and lasts at least as long, or to a plan with an offer they have not used, but they cannot hold two at once and cannot move to a cheaper or shorter plan. See Changing a plan . Merchants can also purchase separate add-ons without creating another application subscription.
 
 ## Limits #
 
 Limit
 
-Plans per app 8
+Public plans per app 8 (private plans are not counted)
 
 Currency SAR only
 
@@ -104,7 +104,7 @@ You can create **public add-ons** for all merchants who have installed your app 
 
 Monthly add-ons are also available for recurring additional services.
 
-For technical integration, see Subscription and App Events (https://docs.zid.sa/subscription-and-app-events-2490915m0) and Add-on Purchases API (https://docs.zid.sa/add-on-purchases-46829438e0).
+For technical integration, see App events and Add-on Purchases API .
 
 ### Can I charge a setup fee when a merchant first installs my app? #
 
@@ -116,7 +116,7 @@ Yes, on recurring plans. You can add a free trial of up to 90 days, a discount o
 
 ### Can I change a plan later? #
 
-Yes. Changes you make to your own plans — price, features, duration — are reviewed by Zid before they take effect.
+Yes. Once your app is live, changes you make to your own plans — price, features, duration — are reviewed by Zid before they take effect. Before that, they are reviewed with your app.
 
 If you mean a merchant moving from one of your plans to another, that is a different thing and it has its own rules about what happens to the time they already paid for. See Changing a plan .
 
@@ -124,11 +124,9 @@ If you mean a merchant moving from one of your plans to another, that is a diffe
 
 No. All plans are priced in SAR.
 
-Modified at 2026-11-10 14:19:13
-
 Previous
 
-Plans & billing
+Development stores
 
 Next
 

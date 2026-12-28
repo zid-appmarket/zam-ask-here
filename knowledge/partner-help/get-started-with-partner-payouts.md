@@ -14,7 +14,7 @@ language: en
 ---
 
 > This article explains how Zid Partner payouts, automatic invoice generation, tax handling, payout statuses, and settlement work in the Partner Dashboard.
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734114331/22989dd43d2657c72618adc0e77e/Payout+Banner.png?expires=1794345300&signature=ab6491130b20e713f7aea090f87f2890ea7cdb020d9b2200a6630b5e4ad6cb51&req=dickEsh%2FmYJcWPMW1HO4za9uDW62VnVYXG%2FLRvIlJx4KWY5wJLh%2FwrkoYd9f%0A4MiGb81H%2FzJxYZA3eyE%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734114331/22989dd43d2657c72618adc0e77e/Payout+Banner.png?expires=1798470000&signature=ab9676e25593d1c1e536a7fd1121f7956f6269bffc50acf49c2fc1d3db8cb879&req=dickEsh%2FmYJcWPMW1HO4za9uDWKxVXBbXG%2FLRvIlJx67%2Fy95%2FfaAlUruA0fQ%0AlaHqInITnWt8Dx2ebZE%3D%0A)
 
 This article explains how partner payouts work in the Partner Dashboard, including payout records, invoice generation, tax handling, Finance review, and settlement.
 
@@ -32,7 +32,7 @@ The invoice and settlement process depends on the **tax type configured in the a
 
 - Navigate to **Payments → Payouts (https://partner.zid.sa/payouts)** in the Partner Dashboard.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734165188/d419c2d2abb1c41090a15a5d4e21/image.png?expires=1794345300&signature=87cc35be1fa769094cf819da23ebd6c6142c29e0e06ddc560242daba1b2c5831&req=dickEsh4mIBXUfMW1HO4zS42coHDEs4qx%2BFjY0dBfYp%2Fa0VdJObP3KR%2BNMTL%0ATYKS%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734165188/d419c2d2abb1c41090a15a5d4e21/image.png?expires=1798470000&signature=4fa2ff6e660620d47607868c778985f49d5574725d8a88aaa48db7d1c7a8a1ef&req=dickEsh4mIBXUfMW1HO4zS42co3EEcspx%2BFjY0dBfYoMnGAbMBPowBDCXwsh%0A%2Fpmc%0A)
 
 - Select the relevant service type using the available payout tabs, such as:
 
@@ -46,13 +46,13 @@ The invoice and settlement process depends on the **tax type configured in the a
 
 - Review payout records grouped by month along with their current statuses. **Available payout actions include:**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734169643/db5d183922ea73d83c85e3ab9bd2/image.png?expires=1794345300&signature=c714f71a204131f4aa9f8f5e32b5a0c7e50a07d8defb535a7f28eb59e033601c&req=dickEsh4lIdbWvMW1HO4zeRJhgk11UU6o6wGe0CR4OqdIApJNzmdcZNkVGdY%0ANjBO%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734169643/db5d183922ea73d83c85e3ab9bd2/image.png?expires=1798470000&signature=477c7b0c2bc1b0dda6e5f3ccf055d84a9e26cd27de97916dabfd00e1d2749a52&req=dickEsh4lIdbWvMW1HO4zeRJhgUy1kA5o6wGe0CR4Orzq4i4g5rKpeSOCIHR%0AFs71%0A)
 
 - **Payout Details:** Open the payout details to review settlement information, invoice attachments, receipts, or any actions required from you.
 
 - **Payout Report:** Download a detailed sheet containing all transactions associated with a specific payout.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734169119/f8ca6dd206358dce0612a0c15ddd/Screenshot-2B2026-10-12-2Bat-2B3_49_51-E2-80-AFAM.png?expires=1794345300&signature=0eeccad8690f6e357a1fb56d26b5a861170b0c9cb58ab88441da27764a5f18cc&req=dickEsh4lIBeUPMW1HO4zRzDsb2C7FYhm8ds8pvlOoJgciTAmgliK5lalt6f%0AyDrdvNfyNPVolK726lk%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734169119/f8ca6dd206358dce0612a0c15ddd/Screenshot-2B2026-10-12-2Bat-2B3_49_51-E2-80-AFAM.png?expires=1798470000&signature=8504fbdb3f8b9f8490e3b3c5fdb9b8fefa2e1a24c38fdb45a71a11aa101548dd&req=dickEsh4lIBeUPMW1HO4zRzDsbGF71Mim8ds8pvlOoI0GPcyMHnSUox%2FLE1E%0ANAxkAQwhlCogc4GJ0eI%3D%0A)
 
 ## **Understanding the Payment Process**
 
@@ -114,7 +114,7 @@ To access an invoice:
 
 - Navigate to **Payments → Payouts**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734155045/4ae5402126d851d3518d7613449d/image.png?expires=1794345300&signature=be655fcb008f2b4b77f6bb1cde148c2fa55fd3503b671a9e5e035068da4e3df7&req=dickEsh7mIFbXPMW1HO4zR7azlsbHvmgaIoIValbrgAsXRLQFVFix5aO4iZj%0AIdGV%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734155045/4ae5402126d851d3518d7613449d/image.png?expires=1798470000&signature=817626e2d0a2b0d336afc4e14b4d9ce0f42fc3fe39610aed077fb94867a3fea2&req=dickEsh7mIFbXPMW1HO4zR7azlccHfyjaIoIValbrgBClhoFZDPbNuRt90P5%0AW0Wz%0A)
 
 - Select the relevant service tab:
 
@@ -130,11 +130,11 @@ To access an invoice:
 
 - Search using the **payout code**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734154504/1a6500c120891d3445660351bb8c/image.png?expires=1794345300&signature=59d0441bcd93fb528ef571ba1b92d87a9f0385dbff9d7c47af0cbe1160020526&req=dickEsh7mYRfXfMW1HO4zb1iL8PlDSx1YO07uAkB53vOc626DBO4Po8GskhL%0AeQGMH3lN9Pnzun%2FiSyY%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734154504/1a6500c120891d3445660351bb8c/image.png?expires=1798470000&signature=ba43b548bb4d8192f4a413dbfc5f3ef1016a80b8f16b6c449548215ea167043a&req=dickEsh7mYRfXfMW1HO4zb1iL8%2FiDil2YO07uAkB53tsiY3%2Bgy1QX6ZTAmkA%0ANKIwB2JEgVoTa9t5kw4%3D%0A)
 
 4. Click **Open details**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734159981/ef2ffae0ffba0c02f1be3578464c/Screenshot-2B2026-10-12-2Bat-2B3_49_51-E2-80-AFAM.png?expires=1794345300&signature=6d619f572738151b6da194d599f790e145d85148d4ca297ac2f4cb7a27fb3aed&req=dickEsh7lIhXWPMW1HO4zZm%2FhlSz%2BrvfIANcH2TDPxL7KRGMjX%2BOUAyS8GJ3%0ArhIvIABfC6u2vI%2B9nCE%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734159981/ef2ffae0ffba0c02f1be3578464c/Screenshot-2B2026-10-12-2Bat-2B3_49_51-E2-80-AFAM.png?expires=1798470000&signature=2f0614b1b2af454edb5ede0835e40ce5d301c6f6f3abb2390ecf8ef6b3547c8f&req=dickEsh7lIhXWPMW1HO4zZm%2Fhli0%2Bb7cIANcH2TDPxLUJXibokt8SNt1hhmK%0A4D17RArTIbb1LngyUQU%3D%0A)
 
 5. Open **Attachments**.
 

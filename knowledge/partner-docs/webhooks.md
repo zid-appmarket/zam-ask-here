@@ -1,133 +1,79 @@
 ---
-# Synced from https://docs.zid.sa/webhooks
+# Synced from https://docs.zid.sa/webhooks-2566195m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-webhooks
-title: "Overview"
+title: "Webhooks"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/webhooks
+updated: 2026-12-28
+source_url: https://docs.zid.sa/webhooks-2566195m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
 
-> Overview - Zid Docs
-# Overview
+> Webhooks - Zid Docs
+# Webhooks
 
-Webhooks allow you to receive real-time data updates for various events. These events can range from order creation to customer login activities. This page serves as a comprehensive guide to understanding the supported webhook events, their payloads, and any conditions that can be applied to them.
+Webhooks let Zid tell your app when something changes in a store: a new order, a status change, a product update, a new customer. You subscribe per store through the Merchant API, and Zid sends an HTTPS request to your endpoint each time the event happens. Events about your app itself (installs, subscriptions, add-ons) are subscribed in the Partner Dashboard instead; see Store events and app events below, and the full list in App events .
 
-# How to Subscribe #
+## Choose where to start #
 
-To subscribe to these webhook events, follow these steps:
+Task Start here The one thing to know
+
+See which events exist and what each one sends Events Order webhooks carry the full order, as View order returns it.
+
+Subscribe a store to an event, list or delete subscriptions Manage webhooks Your `target_url` is checked live when you subscribe, so it must already answer.
+
+Build the endpoint that receives deliveries Receive webhooks Answer `200`, `201`, `202` or `204` within 10 seconds; anything else is a failed delivery.
+
+Find out why deliveries stopped Manage webhooks After 30 failed deliveries within an hour a webhook is `broken` and gets nothing until you recover it.
+
+## The usual order of calls #
 
 1 .
 
-Choose the event(s) you would like to subscribe to from the list of Supported Webhook Events below.
+The merchant installs your app and you receive the store's tokens.
 
 2 .
 
-(Optional) If the event supports `conditions`, check out the Event Conditions section to learn how to populate the `conditions` field.
+Create webhook for each event you need, with your HTTPS `target_url`, an `original_id` of your choice and, to have deliveries signed, a `username` and `password`. Add `conditions` to receive only some orders.
 
 3 .
 
-Use the Merchant API to make a request to the Create a Webhook endpoint (Link to API documentation (https://docs.zid.sa/create-a-webhook?nav=1)).
+Receive deliveries: verify the signature, record the event, answer `200`, then process. See Receive webhooks .
 
-In case you require an event or a condition that is not yet supported, please send your suggestion to the Zid App Market Support .
+4 .
 
-# Merchant Events #
+Check health now and then with Get webhook health summary , and recover broken webhooks once your endpoint works again.
 
-The tables below provide a list of merchant events, including their names, descriptions, and hyperlinks to the data structure (schema) of each event's payload. Event names that support conditions are linked to the section detailing their supported conditions.
+5 .
 
-## Order Events #
+When the merchant uninstalls your app, Zid deletes the webhooks your app created on that store and revokes your tokens. You have nothing to clean up on Zid's side: delete the store's data on your side.
 
-Event Name Description Payload Schema
+## Store events and app events #
 
-order.create (Supports `conditions`) Triggered when a new order is created. Order schema
+Store events App events
 
-order.status.update (Supports `conditions`) Triggered when an order's status is updated. Order schema
+**What they tell you** Something changed in the store: orders, products, stock, locations, categories, customers, abandoned carts, failed payments Something changed about your app on a store: installed, uninstalled, authorized, rated, a subscription or add-on changed
 
-order.payment_status.update Triggered when an order's payment status changes to `paid` or `unpaid`. Note that `unpaid` includes `pending`, `refunded`, and `voided` statuses. Order schema
+**Where you subscribe** This section: Create webhook , once per store Your app's **Webhooks** tab in the Partner Dashboard, once for the app
 
-## Product Events #
+**Reference** Events App events in the Apps tab
 
-Event Name Description Payload Schema
+## Credentials and scopes #
 
-product.create Triggered when a new product is created. Product schema
+Create webhook and Delete webhook need **Webhooks** (Read and Write). The other calls in Manage webhooks accept **Webhooks** (Read) or **Webhooks** (Read and Write). A webhook belongs to the app that created it: other apps on the same store cannot see or delete it.
 
-product.update Triggered when a product's details are updated. Product schema
+## FAQ #
 
-product.publish Triggered when a product is published. Product schema
+Can I subscribe once for every store that installs my app?
 
-product.delete Triggered when a product is deleted. Product deleted schema
+Can I receive only some orders?
 
-## Abandoned Cart Events #
-
-Event Name Description Payload Schema
-
-abandoned_cart.created Triggered when a shopping cart is abandoned. Abandoned Cart schema
-
-abandoned_cart.completed Triggered when an abandoned cart is completed. Abandoned Cart schema
-
-## Customer Events #
-
-Event Name Description Payload Schema
-
-customer.create Triggered when a new customer account is created. Customer schema
-
-customer.update Triggered when a customer's details are updated. Customer schema
-
-customer.merchant.update Triggered when a merchant's details related to a customer are updated. Payload
-
-customer.login Triggered when a customer logs in. Customer schema
-
-## Product Category Events #
-
-Event Name Description Payload Schema
-
-category.create Triggered when a new category is created. Category schema
-
-category.update Triggered when a category's details are updated. Category schema
-
-category.delete Triggered when a category is deleted. Category schema
-
-# Event Conditions #
-
-The `conditions` field in the request body allows you to specify additional criteria for your webhook subscription. By setting conditions, you can filter the events that trigger the webhook. For instance, you may want to receive notifications only when an order's status changes to 'delivered' or if the payment method is 'Cash On Delivery'.
-
-**Note:** Conditions are currently supported only for the `order.create` and `order.status.update` events.
-
-## Supported Conditions #
-
-Condition Key Data Type Description Possible Values
-
-`delivery_option_id` Integer The delivery option ID in Zid. Any valid delivery option ID
-
-`status` String Filters the event based on the status of the order. `new`, `preparing`, `ready`, `inDelivery`, `delivered`, `cancelled`
-
-`payment_method` String Filters the event based on the payment method used. `Cash On Delivery`, `Credit Card`, `Bank Transfer`
-
-## Example Usage #
-
-To set conditions, include the `conditions` field in the request body when creating or updating a webhook subscription. Here's an example:
-
-```
-` {
-"conditions" : {
-"delivery_option_id" : "55" ,
-"payment_method" : "Cash On Delivery"
-}
-}
-`
-```
-
-Modified at 2026-07-30 11:49:13
-
-Previous
-
-List
+Does Zid resend events my endpoint missed?
 
 Next
 
-Webhook Health Tracking
+Receive webhooks

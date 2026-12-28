@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/creating-and-managing-theme-presets-1952548m0
+# Synced from https://docs.zid.sa/creating-and-managing-theme-presets-2536704m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-creating-and-managing-theme-presets
@@ -7,8 +7,8 @@ title: "Creating and Managing Theme Presets"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/creating-and-managing-theme-presets-1952548m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/creating-and-managing-theme-presets-2536704m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -32,7 +32,7 @@ Partners creating **ready-made theme presets** for merchants
 
 Before you begin, make sure that:
 
-You have access to the **Zid Partner Dashboard (https://partner.zid.sa/login?redirect=%2F)**
+You have access to the **Zid Partner Dashboard (https://partners.zid.sa)**
 
 You have at least one **development store**
 
@@ -44,7 +44,7 @@ The theme supports presets
 
 1 .
 
-Log in to the **Zid Partner Dashboard (https://partner.zid.sa/login?redirect=%2F)**
+Log in to the **Zid Partner Dashboard (https://partners.zid.sa)**
 
 3 .
 
@@ -186,12 +186,10 @@ Keep preset images and JSON files aligned with the theme’s assets
 
 Document what each preset is designed for (e.g. fashion, electronics, minimal layout)
 
-Modified at 2026-07-30 11:49:13
-
 Previous
 
 Vitrin Changelog
 
 Next
 
-Legacy Theme Migration
+Moving to Vitrin Using LLMs

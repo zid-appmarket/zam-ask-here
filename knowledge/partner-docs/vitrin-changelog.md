@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/vitrin-changelog-1769483m0
+# Synced from https://docs.zid.sa/vitrin-changelog-2536703m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-vitrin-changelog
@@ -7,14 +7,26 @@ title: "Vitrin Changelog"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/vitrin-changelog-1769483m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/vitrin-changelog-2536703m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
 
 > Vitrin Changelog - Zid Docs
 # Vitrin Changelog
+
+November 30, 2026
+
+Feature Update Products
+
+### Product Customization Choice Images #
+
+Vitrin now supports images for product customization choices in dropdown and checkbox fields. Theme developers can enable image rendering by passing `enable_custom_choice_kits=true` to the shared customization fields template (requires Vitrin SDK v3.40.0 or later), or by using `choice.image_url` in custom markup.
+
+The feature is already enabled in Growth Theme. Adoption is optional for other themes, and existing choice selection, pricing, and order behavior remains unchanged.
+
+Read full post →
 
 September 15, 2026
 
@@ -28,7 +40,7 @@ The `product.jinja` template also now exposes `product.brand.name` and `product.
 
 Brand routes are not currently supported by `url_for()`.
 
-Read full post → (https://docs.zid.sa/brands-jinja-2427114m0)
+Read full post →
 
 August 20, 2026
 
@@ -42,7 +54,7 @@ Vitrin now supports Bank Discounts, allowing merchants using ZidPay to offer dis
 
 Without this template, Bank Discounts configured by merchants will not appear on these pages. No theme changes are required for checkout.
 
-Read full post → (https://docs.zid.sa/bank-discounts-2332488m0)
+Read full post →
 
 December 23, 2025
 
@@ -60,7 +72,7 @@ full migration of remaining stores. This change should also be applied to previo
 
 QA test cases will be updated to cover this functionality moving forward.
 
-Read full post → (https://docs.zid.sa/region-language-popup-1861342m0)
+Read full post →
 
 December 16, 2025
 
@@ -94,7 +106,7 @@ Vitrin now fully supports the new Apple Pay Quick Checkout template, enabling fa
 
 All theme developers are required to update their themes to use this new template as soon as possible to prevent any checkout issues.
 
-Read full post → (https://docs.zid.sa/apple-pay-quick-checkout-1859764m0)
+Read full post →
 
 December 7, 2025
 
@@ -104,7 +116,7 @@ Checkout
 
 The checkout popup feature allows customers to display the checkout page inside a modal dialog instead of redirecting customers away from the current page. When enabled, this creates a smoother, faster checkout experience and allows customers to complete their purchase without losing context.
 
-Read full post → (https://docs.zid.sa/checkout-as-a-popup-1806668m0)
+Read full post →
 
 December 4, 2025
 
@@ -128,7 +140,7 @@ The Store Settings Mapping page has been updated with corrected and complete map
 
 Developers should review the page to ensure their themes reflect the correct configuration behavior.
 
-Read full post → (https://docs.zid.sa/store-settings-mapping-1379317m0)
+Read full post →
 
 December 3, 2025
 
@@ -140,7 +152,7 @@ We’ve added a new /validate endpoint is now available for all partners.
 
 Use it to instantly validate theme files, catch issues early, and shorten the testing cycle.
 
-Read full post → (https://docs.zid.sa/theme-development#theme-testing)
+Read full post →
 
 November 18, 2025
 
@@ -152,7 +164,7 @@ We’ve added a detailed guide in the Performance page for the new `image_url` h
 
 We strongly recommend all developers use `image_url` to generate responsive, optimized images, which greatly enhances performance and reduces page load time.
 
-Read full post → (https://docs.zid.sa/performance-1379358m0)
+Read full post →
 
 November 18, 2025
 
@@ -174,7 +186,7 @@ Example `url_for` for a product details link
 
 (https://github.com/zidsa/soft-theme-vitrin/blob/36c31cb1aaa2116c7be9527d12b707ce63bdc213/templates/reviews.jinja#L15)
 
-Read full post → (https://docs.zid.sa/overview-1379323m0)
+Read full post →
 
 October 27, 2025
 
@@ -184,7 +196,7 @@ Action Required Login
 
 The login popup feature allows users to authenticate without leaving the current page. When enabled, it provides a modal dialog for user login, creating a smoother and more seamless user experience.
 
-Read full post → (https://docs.zid.sa/login-popup-1702155m0)
+Read full post →
 
 October 20, 2025
 
@@ -198,9 +210,7 @@ When enabled, it provides a modal dialog for address management, creating a smoo
 
 experience.
 
-Read full post → (https://docs.zid.sa/addresses-popup-1706785m0)
-
-Modified at 2026-09-15 09:59:47
+Read full post →
 
 Previous
 

@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/scripts-1758413m0
+# Synced from https://docs.zid.sa/scripts-2536775m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-scripts
@@ -7,14 +7,18 @@ title: "Scripts"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/scripts-1758413m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/scripts-2536775m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
 
 > Scripts - Zid Docs
 # Scripts
+
+Building a mobile app?
+
+The Storefront API tab covers mobile apps end to end: products, cart, login, checkout and more. This page covers only the part that comes from the theme.
 
 ## JS Apps API #
 
@@ -153,11 +157,9 @@ Inject or reference these scripts according to your app’s architecture (hybrid
 
 Future tracking scripts can be added via new URLs surfaced by the same manifest.
 
-Modified at 2026-07-30 11:49:13
-
 Previous
 
-Bundle Progress
+Display Images for Product Customization Choices
 
 Next
 

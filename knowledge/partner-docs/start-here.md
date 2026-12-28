@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/start-here
+# Synced from https://docs.zid.sa/-start-here-2536520m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-start-here
@@ -7,8 +7,8 @@ title: "🚀 Start Here"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/start-here
+updated: 2026-12-28
+source_url: https://docs.zid.sa/-start-here-2536520m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -38,7 +38,7 @@ Joining Zid as a partner opens the door to numerous benefits, including:
 
 Access Partner Dashboard
 
-(https://partner.zid.sa)
+(https://partners.zid.sa)
 
 ## API Reference and Documentation #
 
@@ -48,61 +48,41 @@ The Merchant API allows developers to interact directly with merchant stores, en
 
 Need a specific endpoint that’s not listed? Click here (https://changelog.partner.zid.sa/feedback) to request and help us tailor our services to your needs!
 
-https://apidog.com/apidoc/project-613905/api-9148544
-
 Orders
 
 Manage and track customer orders, including reversed orders and abandoned carts.
-
-https://apidog.com/apidoc/project-613905/api-9148567
 
 Products
 
 Access and modify store's product catalog, including variants and product setting.
 
-https://apidog.com/apidoc/project-613905/api-9148588
-
 Inventories
 
 Monitor and adjust stock levels for products across different locations.
-
-https://apidog.com/apidoc/project-613905/api-9148605
 
 Shipping
 
 Set up and list shipping options for stores.
 
-https://apidog.com/apidoc/project-613905/api-9148550
-
 Marketing
 
 Create and manage promotions, discounts, and other marketing tools.
-
-https://apidog.com/apidoc/project-613905/api-9148545
 
 Customers
 
 List store customers, including profiles and addresses.
 
-https://apidog.com/apidoc/project-613905/api-9148538
-
 Store Settings
 
 List general store settings, payment methods, and other preferences.
-
-https://apidog.com/apidoc/project-613905/api-9148608
 
 Countries and Cities
 
 List geographic regions for shipping and other location-based settings.
 
-https://apidog.com/apidoc/project-613905/api-9148614
-
 Webhooks
 
 Set up automated notifications for specific store events.
-
-https://apidog.com/apidoc/project-613905/api-9148610
 
 App Scripts
 
@@ -112,15 +92,15 @@ Integrate custom scripts to enhance store functionality and automation.
 
 Our Theme Documentation provides everything you need to build, customize, and manage themes that merchants can use to personalize their online stores. The documentation includes:
 
-https://apidog.com/apidoc/project-613905/folder-1756981?nav=01J3VAFCBFWWG3VR6TJX7F6SBX Templates
+Templates
 
 Files contains specific data that developers can utilize, offering the opportunity to create themes within Zid.
 
-https://apidog.com/apidoc/project-613905/folder-1757054?nav=01J3VAFCBFWWG3VR6TJX7F6SBX Settings Schema
+Settings Schema
 
 Schemas that will enable you to create customizable, SEO-friendly, and user-friendly components for your theme.
 
-https://apidog.com/apidoc/project-613905/folder-1757288?nav=01J3VAFCBFWWG3VR6TJX7F6SBX Code Snippets
+Code Snippets
 
 Files containing data and customization options that developers can utilize to support store features.
 
@@ -154,9 +134,7 @@ Share your feedback and ideas or vote on existing ones to help us improve.
 
 **Telegram**: Join our Telegram community (https://t.me/zidpartnersthemes) for collaboration.
 
-**Book a Meeting**: Schedule time for technical troubleshooting or other issues.
-
-Modified at 2026-10-27 11:16:50
+**Book a Meeting**: Schedule time (https://developers.zid.sa/meeting) for technical troubleshooting or other issues.
 
 Previous
 
@@ -164,4 +142,4 @@ Previous
 
 Next
 
-Responses
+Zid MUI

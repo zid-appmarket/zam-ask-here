@@ -377,14 +377,6 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8637270-create-a-shipping-app-or-fulfillment-app)
 
-- Guide to Integrating Shipping Systems with the Zid Platform
-
-(https://help-partner.zid.sa/en/articles/15544622-guide-to-integrating-shipping-systems-with-the-zid-platform)
-
 - Managing your app's support channels on Zid App Market
 
 (https://help-partner.zid.sa/en/articles/17129233-managing-your-app-s-support-channels-on-zid-app-market)
-
-- Connect your Zid partner account to your AI assistant with Partner MCP
-
-(https://help-partner.zid.sa/en/articles/17430435-connect-your-zid-partner-account-to-your-ai-assistant-with-partner-mcp)

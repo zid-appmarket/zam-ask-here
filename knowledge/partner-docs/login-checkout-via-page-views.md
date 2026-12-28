@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/login-checkout-via-page-views-2258377m0
+# Synced from https://docs.zid.sa/login-checkout-via-page-views-2536776m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-login-checkout-via-page-views
@@ -7,14 +7,18 @@ title: "Login & Checkout via Page Views"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/login-checkout-via-page-views-2258377m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/login-checkout-via-page-views-2536776m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
 
 > Login & Checkout via Page Views - Zid Docs
 # Login & Checkout via Page Views
+
+Building a mobile app?
+
+The Storefront API tab covers mobile apps end to end: products, cart, login, checkout and more. This page covers only the part that comes from the theme.
 
 The Storefront APIs do **not** provide endpoints for login or checkout.
 
@@ -59,8 +63,6 @@ Include the session cookie with the page view request so the logged-in session i
 3. Include the platform header
 
 Send `Zid-Client-Platform: mobile-app` with the page view and all subsequent API requests.
-
-Modified at 2026-07-15 14:30:15
 
 Previous
 

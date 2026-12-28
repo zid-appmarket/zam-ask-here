@@ -60,7 +60,7 @@ Use Keywords of your app features in a short description so your app will be eas
 
 ​
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1403808589/6447105cd2b7c16b08aace61ea74/image+%288%29.png?expires=1794345300&signature=e220e483d6fdcb011448951652a687423b87497004174c7c7cdff1fec82491b9&req=dSQnFcF%2BlYRXUPMW1HO4zeVmWBjWJUXIUXFk5Fkz6Vir2D2Iy%2BRnU5qeEbvL%0A1Ygu%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1403808589/6447105cd2b7c16b08aace61ea74/image+%288%29.png?expires=1798470000&signature=f7fe4307b7a6137902e6ff42a50f65339d0cdd8c46666d11717a088f3129f0bf&req=dSQnFcF%2BlYRXUPMW1HO4zeVmWBTRJkDLUXFk5Fkz6ViqGfz1XuTOzwK9EAOJ%0AaVny%0A)
 
 - **Developed by**
 
@@ -148,6 +148,10 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/8637255-app-type-and-appearance)
 
+- Create a shipping app or Fulfillment App
+
+(https://help-partner.zid.sa/en/articles/8637270-create-a-shipping-app-or-fulfillment-app)
+
 - Create a Public App
 
 (https://help-partner.zid.sa/en/articles/8637655-create-a-public-app)
@@ -155,10 +159,6 @@ Related Articles
 - Oddo Integration - Arabic session on how to connect Odoo with Zid App Market APIs
 
 (https://help-partner.zid.sa/en/articles/12867648-oddo-integration-arabic-session-on-how-to-connect-odoo-with-zid-app-market-apis)
-
-- Guide to Integrating Shipping Systems with the Zid Platform
-
-(https://help-partner.zid.sa/en/articles/15544622-guide-to-integrating-shipping-systems-with-the-zid-platform)
 
 - Create a Private App
 

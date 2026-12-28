@@ -94,7 +94,7 @@ Your submission has been accepted, and payment is being processed!
 
 Upon issuance of the monthly payout, the partner can check the details of a single payout, each payout contains all the payments which can be accessed by clicking on the **Download Report** icon as shown below:
 
-(https://downloads.intercomcdn.com/i/o/918628355/df6d0e716c7f0b5d0d97624d/Download+Report.png?expires=1794345300&signature=29457f4071873af00e0e68ccdd4ff7116c3fb55b31dabc24b91566c9b995f69e&req=fSEvEMt2noRaFb4f3HP0gAb%2BCg9XDI2sVeMKhodsymRYLurhnyhxtrpspEMa%0Av157LwI42dK0kf%2FGtQ%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/918628355/df6d0e716c7f0b5d0d97624d/Download+Report.png?expires=1798470000&signature=70c90d6c71e9080527f792378d1b29bbbc569f898ee199207aa181c528b9799f&req=fSEvEMt2noRaFb4f3HP0gAb%2BBghUCY6sVeMKhodsymRMhnfTL4DipwSrEuf%2B%0A%2Bn87241OHLe%2FJbp7dw%3D%3D%0A)
 
 The payment initial status is **Pending**
 
@@ -102,7 +102,7 @@ The default status for payouts is "Pending", in this phase, you need to initiate
 
 **Action:** Once amounts has been confirmed, please upload and submit your VAT invoice by clicking on the Payout Details icon. Partners located outside of KSA must include withholding tax before submission.
 
-(https://downloads.intercomcdn.com/i/o/918639202/889b49555349305787cda6f3/2023-12-27+00.17.34.gif?expires=1794345300&signature=982da7168c5bf0d0595824d73813545621a73d2dee171a9e8d5114fd837a8b64&req=fSEvEMp3n4FdFb4f3HP0gLowLt85mt3ZFncfqfDri6UycicbilL6S5KkspGI%0ABUKKzPn5nowlOgf8IQ%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/918639202/889b49555349305787cda6f3/2023-12-27+00.17.34.gif?expires=1798470000&signature=555ac3bb6a6ed77245215760f482a1559dfc25f95008b132fa10e69e8f978235&req=fSEvEMp3n4FdFb4f3HP0gLowItg6n97ZFncfqfDri6XQUVgjz0CCaU9JK4XJ%0A548tNHiy%2BZnm3sGcfA%3D%3D%0A)
 
 The payment status is **In Review**
 
@@ -126,7 +126,7 @@ You can access payment information and receipts at any time. 🎉
 
 In case of concerns or issues with the report, contact our team through the support chat widget, navigating to **Finance Concerns → Payout Issue**.
 
-(https://downloads.intercomcdn.com/i/o/918631428/61ccc82092779748f5197a89/2023-12-27+00.00.38.gif?expires=1794345300&signature=c5b425c99de0477bbf3e21eb4bfaba419264a950b0f8ae57a2367e6881bdb7a5&req=fSEvEMp%2FmYNXFb4f3HP0gJWydlW08IdVjBHUNX9qosKswkwyWOU4GHy6QSVZ%0A2TZUtoGLsUQgLZzwTg%3D%3D%0A)
+(https://downloads.intercomcdn.com/i/o/918631428/61ccc82092779748f5197a89/2023-12-27+00.00.38.gif?expires=1798470000&signature=f1a99c3011e72bd3fb08658fb6b1749191db4334dcc491f4fa5f02cfabacfe72&req=fSEvEMp%2FmYNXFb4f3HP0gJWyelK39YRVjBHUNX9qosJCZJXZJnpxqW8nfVU9%0A0NKhO%2BG8VZWX%2B3sxYQ%3D%3D%0A)
 
 Related Articles
 

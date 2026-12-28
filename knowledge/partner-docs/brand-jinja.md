@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/brand-jinja-2427123m0
+# Synced from https://docs.zid.sa/brand-jinja-2536729m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-brand-jinja
@@ -7,8 +7,8 @@ title: "brand.jinja"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/brand-jinja-2427123m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/brand-jinja-2536729m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -91,8 +91,6 @@ Property Description
 {% include 'components/pagination.jinja' %}
 {% endblock %}`
 ```
-
-Modified at 2026-09-15 09:46:31
 
 Previous
 

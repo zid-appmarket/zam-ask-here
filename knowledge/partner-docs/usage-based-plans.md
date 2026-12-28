@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/usage-based-plans-2490913m0
+# Synced from https://docs.zid.sa/usage-based-plans-2536537m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-usage-based-plans
@@ -7,8 +7,8 @@ title: "Usage-based plans"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/usage-based-plans-2490913m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/usage-based-plans-2536537m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -42,7 +42,7 @@ You repeat step 3 as usage continues.
 
 A usage-based subscription has **no end date** and **never renews**. It stays active until a charge goes unpaid. There is no automatic renewal to switch on, and the starting price is not taken again — after the merchant subscribes, every amount you collect comes from the charges you add.
 
-If a subscription does lapse because a charge defaulted and the merchant subscribes again, that is a new subscription and the starting price applies again.
+If a charge defaults, the merchant cannot subscribe to any of your app's plans again until that charge is paid.
 
 ## Before you start #
 
@@ -90,7 +90,7 @@ Header Value
 
 `Accept-Language` `ar` or `en`. Defaults to `en`
 
-**Required scope:** `Subscription.read_write`
+**Required scope:** `third_subscription_write`
 
 ### Body #
 
@@ -137,7 +137,7 @@ The description is shown to the merchant, so write something they will recognise
 
 Status Meaning
 
-401 Your credentials are missing, invalid or expired — **or** the merchant has no active usage-based subscription for your app
+401 Your credentials are missing, invalid or expired — **or** the merchant has no active usage-based subscription for your app — **or** a monthly limit was reached. Tell them apart by `message.description`, and do not refresh your token for the last two
 
 422 The amount or description failed validation
 
@@ -167,21 +167,21 @@ When What happens Event sent to your app
 
 Charge created The merchant is notified and the charge is unpaid —
 
-Merchant pays The charge is settled and the subscription stays active `usage_based.payment_success` and `subscription.renew`
+Merchant pays The charge is settled and the subscription stays active `app.market.subscription.usage_based.payment_success` and `app.market.subscription.renew`
 
-Payment attempt fails The charge stays unpaid `usage_based.payment_failure`
+Payment attempt fails The charge stays unpaid `app.market.subscription.usage_based.payment_failure`
 
-30 days unpaid The charge becomes overdue `subscription.warning`
+30 days unpaid The charge becomes overdue `app.market.subscription.warning`
 
-30 days after that The charge defaults and the subscription expires `subscription.expired`
+30 days after that The charge defaults and the subscription expires `app.market.subscription.expired`
 
-Note that when a charge is paid, your app receives **two** events — `usage_based.payment_success` and `subscription.renew`. The amount paid appears in the `subscription.renew` payload, not in `usage_based.payment_success`. See Subscription events .
+Note that when a charge is paid, your app receives **two** events — `usage_based.payment_success` and `subscription.renew`. The amount paid appears in the `app.market.subscription.renew` payload, not in the payment success event. See App events .
 
 ## Checking a merchant's charges #
 
 Use the Subscription Details endpoint to see the current state of a merchant's subscription and charges.
 
-**GET** `https://api.zid.sa/v1/market/app/subscription` — scope `Subscription.read`
+**GET** `https://api.zid.sa/v1/market/app/subscription` — scope `third_subscription_read`. It returns the 10 most recent charges
 
 Useful fields in the response:
 
@@ -199,15 +199,13 @@ Use this to confirm a charge was created or paid, rather than relying only on ev
 
 ## Things to keep in mind #
 
-Charges are billed **after** usage, not prepaid. You cannot sell a merchant a pack of credits up front.
+Usage charges are billed **after** usage, not prepaid. To sell credits up front, use a one-time add-on.
 
 The merchant has to act. A charge is an amount they settle from their Zid dashboard, so allow time for them to pay it.
 
 Keep your own record of usage. Zid stores the charge amount and description you send, not the underlying usage data.
 
 Send one clear charge per billing period rather than many small ones. The two-per-month limit makes frequent charging impossible.
-
-Modified at 2026-10-28 06:30:21
 
 Previous
 

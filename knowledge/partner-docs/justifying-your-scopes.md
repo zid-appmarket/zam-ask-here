@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/justifying-your-scopes-2490953m0
+# Synced from https://docs.zid.sa/justifying-your-scopes-2536532m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-justifying-your-scopes
@@ -7,8 +7,8 @@ title: "Justifying your scopes"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/justifying-your-scopes-2490953m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/justifying-your-scopes-2536532m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -137,8 +137,6 @@ You chose read rather than read & write wherever your app only reads
 Your description names the features, not the scopes
 
 Your description is between 50 and 200 characters
-
-Modified at 2026-10-21 15:16:30
 
 Previous
 

@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/bnfsj-landing-page-development-2488608m0
+# Synced from https://docs.zid.sa/bnfsj-landing-page-development-2536702m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-bnfsj-landing-page-development
@@ -7,8 +7,8 @@ title: "Bnfsj Landing Page Development"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/bnfsj-landing-page-development-2488608m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/bnfsj-landing-page-development-2536702m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -710,15 +710,13 @@ Updated the `package.json` version and asset `?v=` values.
 
 **Related documentation**
 
-Theme Development (https://docs.zid.sa/theme-development)
+Theme Development
 
-Theme Architecture (https://docs.zid.sa/architecture-1379322m0)
+Theme Architecture
 
-Schema Files (https://docs.zid.sa/schema-files-1702180m0)
+Schema Files
 
-Vitrin's Jinja Extensions (https://docs.zid.sa/vitrins-jinja-extensions-1379354m0)
-
-Modified at 2026-10-20 09:27:15
+Vitrin's Jinja Extensions
 
 Previous
 

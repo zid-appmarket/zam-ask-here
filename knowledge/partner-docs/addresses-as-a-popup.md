@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/addresses-as-a-popup-1706785m0
+# Synced from https://docs.zid.sa/addresses-as-a-popup-2536761m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-addresses-as-a-popup
@@ -7,8 +7,8 @@ title: "Addresses as a Popup"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/addresses-as-a-popup-1706785m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/addresses-as-a-popup-2536761m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -88,7 +88,7 @@ You can customize the look and feel of the Address Dialog using the Zid SDK Cust
 
 The component key for the Address Dialog is `address_dialog`. Use this key to apply scoped style overrides.
 
-To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the **Custom Styles Guide for Theme Developers**. (https://docs.zid.sa/custom-styles-guide-1702191m0)
+To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the **Custom Styles Guide for Theme Developers**.
 
 ## Best Practices #
 
@@ -135,8 +135,6 @@ Fires **`vitrin:address:submitted`** event on success
 Safe with **optional chaining**
 
 Fully customizable via `window.zidCustomStyles.address_dialog`
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

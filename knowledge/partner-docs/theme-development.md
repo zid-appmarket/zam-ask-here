@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/theme-development
+# Synced from https://docs.zid.sa/theme-development-2536701m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-theme-development
@@ -7,8 +7,8 @@ title: "Theme Development"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/theme-development
+updated: 2026-12-28
+source_url: https://docs.zid.sa/theme-development-2536701m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -30,7 +30,7 @@ Understand the Theme Architecture
 
 Before coding, get familiar with how themes are structured in Zid:
 
-Theme Architecture (https://docs.zid.sa/architecture-1379322m0) — high-level design and concepts
+Theme Architecture — high-level design and concepts
 
 2
 
@@ -38,11 +38,9 @@ Learn the Templating Basics
 
 Themes are built on **Jinja**. Developers should review:
 
-Jinja Basics (https://docs.zid.sa/jinja-basics-1379353m0) — syntax for variables, loops, and conditions
+Jinja Basics — syntax for variables, loops, and conditions
 
-Vitrin’s Jinja Extensions (https://docs.zid.sa/vitrins-jinja-extensions-1379354m0) — Zid’s custom tags, filters, and macros
-
-Objects Reference (https://docs.zid.sa/objects-reference-1379355m0) — available objects (e.g., `product`, `cart`, `store`, `settings`)
+Vitrin’s Jinja Extensions — Zid’s custom tags, filters, and macros
 
 3
 
@@ -50,9 +48,9 @@ Explore Available Templates
 
 Get to know the templates you can implement or override:
 
-Template Documentation (https://docs.zid.sa/overview-1379323m0) — all supported templates with routes
+Template Documentation — all supported templates with routes
 
-Template Library — code and UI examples for each template
+Templates Library — code and UI examples for each template, starting with `home.jinja`
 
 4
 
@@ -60,11 +58,11 @@ Build with Sections, Settings & Locales
 
 Make your theme flexible and multilingual:
 
-Sections (https://docs.zid.sa/sections-1379344m0) — break pages into reusable, configurable parts
+Sections — break pages into reusable, configurable parts
 
-Settings Schema (https://docs.zid.sa/input-settings-1379345m0) — define configurable options for merchants
+Settings Schema — define configurable options for merchants
 
-Locales (https://docs.zid.sa/localization-jinja-v-twig-1379352m0) — support translations using gettext and `.po` files
+Locales — support translations using gettext and `.po` files
 
 5
 
@@ -72,9 +70,9 @@ Develop Locally
 
 Choose your development workflow:
 
-Vitrin CLI (https://docs.zid.sa/introduction-1379356m0) — create, preview, package, and publish themes faster
+Vitrin CLI — create, preview, package, and publish themes faster
 
-Or, manually upload your theme via the Partner Dashboard (https://partner.zid.sa/my-themes)
+Or, manually upload your theme via the Partner Dashboard (https://partners.zid.sa)
 
 6
 
@@ -82,11 +80,11 @@ Validate, Publish & Test
 
 Before release, ensure your theme meets requirements:
 
-Theme Publishing Guide (https://docs.zid.sa/introduction-1379356m0) — submission steps and criteria
+Theme Publishing Guide — submission steps and criteria
 
-Vitrin CLI Commands (https://docs.zid.sa/cli-commands-1390556m0) — validate and package your theme
+Vitrin CLI Commands — validate and package your theme
 
-Theme Test Tool (https://docs.zid.sa/theme-development#theme-testing) — automated checks for schema and template rules
+Theme Test Tool — automated checks for schema and template rules
 
 Explore this **ready-to-use sample theme (https://github.com/zidsa/soft-theme-vitrin)** that showcases the **full folder structure, templates, settings schema, and macros**.
 
@@ -138,7 +136,7 @@ No breaking changes will be introduced in the same major API/Theme version.
 
 ### Schema Standards #
 
-Theme schemas must follow the JSON Schema (https://0qyg3ujwfd.apidog.io/sections-1268221m0) standard.
+Theme schemas must follow the JSON Schema (https://json-schema.org/) standard.
 
 ### Theme Testing #
 
@@ -179,8 +177,6 @@ Keep the template context payload within platform size limits. Large contexts sl
 ### Sample template #
 
 You can view and build on top of our latest sample theme Growth (https://github.com/zidsa/growth-theme).
-
-Modified at 2026-05-03 15:59:03
 
 Previous
 

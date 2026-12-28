@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/customer-wallet-cashback-2072778m0
+# Synced from https://docs.zid.sa/customer-wallet-cashback-2536769m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-customer-wallet-cashback
@@ -7,8 +7,8 @@ title: "Customer Wallet & Cashback"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/customer-wallet-cashback-2072778m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/customer-wallet-cashback-2536769m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -20,7 +20,7 @@ The **Customer Wallet (Cashback)** feature displays a cashback progress meter an
 
 ## Merchant Setup #
 
-Go to Loyalty (https://dashboard.zid.sa/ar-sa/stores/3/marketing/loyalty-programs) → Customer Wallet → Activate
+Go to Loyalty (https://dashboard.zid.sa/) → Customer Wallet → Activate
 
 **From there, the merchant manages customer wallets and configures order cashback offers:**
 
@@ -220,7 +220,7 @@ Class Name Element Description
 
 `zid-kit-customer-wallet-skeleton-*` Skeleton Various skeleton elements
 
-For complete Custom Styles documentation, see the **Custom Styles Guide for Theme Developers**. (https://docs.zid.sa/custom-styles-guide-1702191m0)
+For complete Custom Styles documentation, see the **Custom Styles Guide for Theme Developers**.
 
 ## Best Practices #
 
@@ -243,8 +243,6 @@ For complete Custom Styles documentation, see the **Custom Styles Guide for Them
 5 .
 
 **RTL support** — The progress bar handles RTL layouts automatically via CSS transforms.
-
-Modified at 2026-09-01 20:20:38
 
 Previous
 

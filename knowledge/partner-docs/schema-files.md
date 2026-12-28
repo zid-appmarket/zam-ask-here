@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/schema-files-1702180m0
+# Synced from https://docs.zid.sa/schema-files-2536730m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-schema-files
@@ -7,8 +7,8 @@ title: "Schema files"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/schema-files-1702180m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/schema-files-2536730m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -24,7 +24,7 @@ Schema files are represenations of your theme's settings. They are required to:
 
 1 .
 
-Build the **settings form** in the Theme Editor (https://docs.zid.sa/theme-editor-1702203m0).
+Build the **settings form** in the Theme Editor .
 
 2 .
 
@@ -271,8 +271,6 @@ For a section template `featured-products.jinja`:
 ├── featured-products.png # Shown when desktop frame is selected
 └── featured-products_mobile.png # Shown when mobile frame is selected`
 ```
-
-Modified at 2026-05-20 13:44:43
 
 Previous
 

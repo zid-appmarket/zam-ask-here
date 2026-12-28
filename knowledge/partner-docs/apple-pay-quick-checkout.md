@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/apple-pay-quick-checkout-1859764m0
+# Synced from https://docs.zid.sa/apple-pay-quick-checkout-2536764m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-apple-pay-quick-checkout
@@ -7,8 +7,8 @@ title: "Apple Pay Quick Checkout"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/apple-pay-quick-checkout-1859764m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/apple-pay-quick-checkout-2536764m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -231,8 +231,6 @@ Multiple inclusions trigger a warning.
 Only the **first instance** will be rendered.
 
 Apple Pay reads values at click time, always ensure `selected_product` (product page) and cart (cart mode) are up to date.
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

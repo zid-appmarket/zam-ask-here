@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/changing-a-plan-2499430m0
+# Synced from https://docs.zid.sa/changing-a-plan-2536540m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-changing-a-plan
@@ -7,8 +7,8 @@ title: "Changing a plan"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/changing-a-plan-2499430m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/changing-a-plan-2536540m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -38,7 +38,7 @@ Which one you get depends on a single condition: **whether the plan the merchant
 
 ## A merchant holds one subscription per app #
 
-A merchant can only be on one of your plans at a time. So a plan change is always a replacement, never an addition. There is no way for a merchant to hold two of your plans at once, and no way to buy a top-up on top of an existing plan. See Plans and pricing .
+A merchant can only be on one of your plans at a time. So a plan change is always a replacement, never an addition. There is no way for a merchant to hold two of your plans at once. To sell extra credits or services on top of a plan, use an add-on. See Plans and pricing .
 
 ## The four outcomes #
 
@@ -46,13 +46,13 @@ These are conditions, not steps. The merchant's situation selects exactly one.
 
 Outcome When it applies The old subscription Its unused value Credit at checkout
 
-**Credit note** The target plan has no live offer. This is the ordinary upgrade, and the default Replaced Becomes credit on the new invoice Deducted
+**Credited** The target plan has no live offer. This is the ordinary upgrade, and the default Replaced Becomes credit on the new invoice Deducted
 
-**Freeze and start offer** A different plan, and that plan has a live offer this merchant has not used yet Set to `frozen` Held, then resumes after the new plan ends Nothing
+**Paused for an offer** A different plan, and that plan has a live offer this merchant has not used yet Set to `frozen` Held, then resumes after the new plan ends Nothing
 
-**Extend existing** The merchant buys the same plan again, while an offer or a frozen plan is in play Kept as-is Stays on the same subscription; the end date moves out Nothing
+**Same plan extended** The merchant buys the same plan again, while an offer or a frozen plan is in play Kept as-is Stays on the same subscription; the end date moves out Nothing
 
-**Upgrade mid-offer** The merchant is already mid-offer and moves up to a more expensive plan that has no offer of its own Replaced Becomes credit — **including** anything frozen, which is then dropped Deducted
+**Upgrade during an offer** The merchant is already mid-offer and moves up to a more expensive plan that has no offer of its own Replaced Becomes credit — **including** anything frozen, which is then dropped Deducted
 
 ### Why an offer freezes instead of crediting #
 
@@ -92,7 +92,7 @@ The merchant ends up with every day they paid for. Nothing is lost at any point.
 
 ### What the merchant sees #
 
-Your app's plans page in the merchant's Zid dashboard shows the frozen plan next to the active one — its name, the days remaining, the price they paid, and the date it will resume.
+Your app's plans page in the merchant's Zid dashboard shows the frozen plan next to the active one — its name, the days remaining, the plan's price, and the date it will resume.
 
 Send a confused merchant here first. It usually answers the question without a support ticket.
 
@@ -112,15 +112,17 @@ When a frozen plan resumes, `renew` arrives carrying a cheaper plan with a short
 
 If your app assumes a plan change only ever moves upward, it will either ignore this event or keep the merchant on the higher plan. Your entitlements and Zid's billing records then disagree, and the merchant keeps access they are no longer paying for.
 
-A subscription's `status` can be `frozen`. Treat it as "paused, not cancelled" — the merchant has no access on that plan right now, but they will get it back. See Subscription and app events .
+The paused plan is stored with status `frozen`: paused, not cancelled. You will not normally see it, because Subscription Details and App events report the current (offer) subscription. See Track subscriptions .
 
 ## Plan changes that are blocked #
 
 Not every plan change is allowed. These are rejected at checkout, before payment.
 
-**A downgrade while an offer is in play.** If the merchant has a frozen plan behind their subscription, or their subscription came from an offer, they can only move to a plan that is both **longer or equal in duration** and **higher in price**. Moving sideways or down is refused, because it would replace the subscription and leave the frozen plan with nothing to return to.
+**Any downgrade.** A merchant on a paid plan can only move to a plan that costs more and lasts at least as long, or to a plan with an offer they have not used yet. The exceptions are a merchant still in a free trial or on a free plan. A merchant on a usage-based plan cannot switch plans.
 
-**More than four years of committed time.** Zid adds up the days left on the active subscription, the days held in any frozen plan, and the days the new purchase would add. If the total is over 1,460 days, the purchase is refused. A merchant already holding a two-year offer plan plus a frozen year has limited room left, so a second "buy one, get one" purchase on your app will be blocked.
+**A downgrade while an offer is in play.** If the merchant has a frozen plan behind their subscription, or their subscription came from an offer, even a plan with an unused offer must be a genuine upgrade: they can only move to a plan that is both **longer or equal in duration** and **higher in price**. Moving sideways or down is refused, because it would replace the subscription and leave the frozen plan with nothing to return to.
+
+**More than four years of committed time.** When the purchase involves an offer or a frozen plan, Zid adds up the days left on the active subscription, the days held in any frozen plan, and the days the new purchase would add. If the total is over 1,460 days, the purchase is refused. A merchant already holding a two-year offer plan plus a frozen year has limited room left, so a second "buy one, get one" purchase on your app will be blocked.
 
 **An unpaid usage charge.** A merchant with an overdue or defaulted usage-based charge cannot change plans until it is settled.
 
@@ -146,7 +148,7 @@ Nowhere. Check your app's plans page in their dashboard for a frozen plan. If it
 
 ### Can I make the merchant pay only the difference? #
 
-No. There is no top-up, balance adjustment or difference-only purchase. Every plan change is a full purchase of the target plan. A private plan does not help here either — it is still a plan, and for a merchant mid-offer it is only allowed if it costs **more** than the plan they are on. See Private plans .
+No. A plan change cannot be priced as a difference or a balance adjustment. Every plan change is a full purchase of the target plan. A private plan does not help here either — it is still a plan, and for a merchant mid-offer it is only allowed if it costs **more** than the plan they are on. See Private plans .
 
 ### Can the unused value go to the merchant's Zid wallet? #
 
@@ -164,12 +166,10 @@ No. An offer can be redeemed once per store. If the merchant buys the same plan 
 
 If they had automatic renewal switched on, yes — at the end of the resumed period, at that plan's price then. Renewal is restored to the setting they originally had. Tell merchants this up front; it is the part that surprises them.
 
-Modified at 2026-10-28 06:28:55
-
 Previous
 
-Subscription and app events
+Private plans
 
 Next
 
-Authorization
+Track subscriptions

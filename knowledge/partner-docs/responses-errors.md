@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/responses-errors-1572457m0
+# Synced from https://docs.zid.sa/responses-errors-2536749m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-responses-errors
@@ -7,8 +7,8 @@ title: "Responses & Errors"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/responses-errors-1572457m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/responses-errors-2536749m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -75,8 +75,6 @@ Code Meaning
 422 Validation Error
 
 500 Server Error
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

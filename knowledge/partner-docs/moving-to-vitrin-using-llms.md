@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/moving-to-vitrin-using-llms-1379318m0
+# Synced from https://docs.zid.sa/moving-to-vitrin-using-llms-2536705m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-moving-to-vitrin-using-llms
@@ -7,8 +7,8 @@ title: "Moving to Vitrin Using LLMs"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/moving-to-vitrin-using-llms-1379318m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/moving-to-vitrin-using-llms-2536705m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -59,24 +59,24 @@ Prompt 1:
 ```
 `Convert the following twig theme to Jinja based on the following docs:
 
-Introduction: https://docs.zid.sa/theme-development
-Architecture: https://docs.zid.sa/architecture-1379322m0
-Mappings: https://docs.zid.sa/store-settings-mapping-1379317m0
-Twig to Jinja: https://docs.zid.sa/twig-to-jinja-1379319m0
-Breaking changes: https://docs.zid.sa/breaking-changes-1379320m0
+Introduction: /theme-development-2536701m0
+Architecture: /architecture-2536709m0
+Mappings: /store-settings-mapping-2536708m0
+Twig to Jinja: /twig-to-jinja-2536706m0
+Breaking changes: /breaking-changes-2536707m0
 API integrations:
-https://docs.zid.sa/cart-1475306m0
-https://docs.zid.sa/products-1475307m0
-https://docs.zid.sa/schema-files-1702180m0
+/cart-2536750m0
+/products-2536751m0
+/schema-files-2536730m0
 New schema format:
-https://docs.zid.sa/schema-files-1702180m0`
+/schema-files-2536730m0`
 ```
 
 Prompt 2:
 
 ```
 `Find all occurrences of the settings described here and update them to the new paths:
-https://docs.zid.sa/store-settings-mapping-1379317m0
+/store-settings-mapping-2536708m0
 
 Make sure that the settings are store.settings.*
 `
@@ -122,13 +122,11 @@ Test all interactive components (sliders, forms, modals, etc.).
 
 **Performance Testing**
 
-Refer to https://docs.zid.sa/performance-1379358m0 (https://docs.zid.sa/performance-1379358m0)
-
-Modified at 2026-07-30 11:49:13
+Refer to /performance-2536747m0
 
 Previous
 
-Legacy Theme Migration
+Creating and Managing Theme Presets
 
 Next
 

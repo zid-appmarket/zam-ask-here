@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/media-settings-1379346m0
+# Synced from https://docs.zid.sa/media-settings-2536732m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-media-settings
@@ -7,8 +7,8 @@ title: "Media Settings"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/media-settings-1379346m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/media-settings-2536732m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -55,8 +55,6 @@ Allows upload of an image.
 } `
 ```
 
-Output
-
 ### Video #
 
 **Extra fields**
@@ -81,8 +79,6 @@ Allows upload of a video.
 }
 } `
 ```
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

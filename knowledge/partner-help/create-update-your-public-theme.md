@@ -7,7 +7,7 @@ title: "Create & Update Your Public Theme"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-10-26
+updated: 2026-11-24
 source_url: https://help-partner.zid.sa/en/articles/11471777-create-update-your-public-theme
 tags: [from-docs-site, partner-help-center]
 language: en
@@ -70,17 +70,17 @@ You can modify theme details and images anytime through the partner dashboard. Y
 
 The **Detailed Description** fields (Arabic and English) support a rich-text (HTML) editor, allowing you to format text, add headings and lists, and insert links and images.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2753069481/29077fc20a0f25c66577bcb43e65/image.png?expires=1794345300&signature=3980e0ccae4256bb650273cd4b7cda2277770bf33aac14a1b5e20881aec95fef&req=diciFcl4lIVXWPMW1HO4zUhTtFFKWhs3vrXZgXeXy91d%2B4nEAL%2FkzK11HL7p%0AvImhpK4itq6KnGXZ7Vs%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2753069481/29077fc20a0f25c66577bcb43e65/image.png?expires=1798470000&signature=8c41625d58271d8d68150053d414e491170ed1837d74621248c2863f473655f6&req=diciFcl4lIVXWPMW1HO4zUhTtF1NWR40vrXZgXeXy93vpCAgg4bVxR3U%2BUlS%0A%2FhHa%2FKy93%2Btm0rd9EQw%3D%0A)
 
 When updating your theme details, review the selected **Industries** and make sure they still accurately represent the types of stores your theme is designed for. Accurate listing information helps merchants discover your theme through Theme Store filters.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2705653392/cf739b23d2526172af4ab17bd848/image.png?expires=1794345300&signature=bf9b87b75a289f5213eedf9cf6b476e13a1b08663ec0aca74df20361d17b1f0c&req=dicnE897noJWW%2FMW1HO4zcw50xaV2sPzORAm0%2BN2XyV%2B1xG2E%2BRdPon9FMQ8%0Ae%2BYUK6Rkj7HJv1GRMFQ%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2705653392/cf739b23d2526172af4ab17bd848/image.png?expires=1798470000&signature=9e1eb1cfd65b373f5fe4b4c2b0fe5c757d3dc633c3eb7260aa5ea3cbf19a4d29&req=dicnE897noJWW%2FMW1HO4zcw50xqS2cbwORAm0%2BN2XyW7mBvgNWUUqVPuanWa%0AhqA0ZfGZ%2B7WcfKOwZw8%3D%0A)
 
 ## Update Catalog Sizes
 
 You can update the **Catalog sizes** of an existing theme to ensure merchants can find it using the Theme Store's catalog size filters.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765324137/5a703daaa464e4b877efcae480b5/image.png?expires=1794345300&signature=374353dcda84356d70998b2ef78de070810af487745992ec592c06d169a3a39b&req=dichE8p8mYBcXvMW1HO4zcFIuU0FlRyTrUvZF%2FNdNd2mmembX9uTywIHfp%2F9%0A%2F4m8tb2JHNG0uZzROFc%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2765324137/5a703daaa464e4b877efcae480b5/image.png?expires=1798470000&signature=a61cda1d375b38c36e3842933c491db6a9258a09929ed261abc8f5538389ba03&req=dichE8p8mYBcXvMW1HO4zcFIuUEClhmQrUvZF%2FNdNd2JNT6%2FZeOw0K6Ygw%2BL%0AagUcaVuml%2FaC1akkUrA%3D%0A)
 
 To update your theme's Catalog sizes:
 
@@ -102,7 +102,7 @@ To update your theme's Catalog sizes:
 
 ## **Upload a New Theme Version**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2753066781/282dc5f4fff0a6b9f222949fcebd/Screenshot+2026-10-20+at+3_04_27%E2%80%AFAM.png?expires=1794345300&signature=6446ee6af09b243e90c3f29a02228e08d1f9aa2516768b4bf2e318f4d682a2f0&req=diciFcl4m4ZXWPMW1HO4zdTyMds7SjvwkVVYk%2FjBfu2p1fW%2B47CkNbmUoj7T%0AKJKrtF1NPOp5bTFV2Zc%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2753066781/282dc5f4fff0a6b9f222949fcebd/Screenshot+2026-10-20+at+3_04_27%E2%80%AFAM.png?expires=1798470000&signature=b5c9115aacba661f0384fe0b8821d9395c06055d0a29d10294a41ca5a8178a94&req=diciFcl4m4ZXWPMW1HO4zdTyMdc8ST7zkVVYk%2FjBfu0VOqvP3Zsvxz94UERb%0AZwT%2FNXKDSdsRxjn8vm8%3D%0A)
 
 - Log in to your Partner Dashboard (https://partner.zid.sa/).
 
@@ -124,13 +124,33 @@ You can modify your theme details and images as long as the theme is in Draft st
 
 # **Delete Your Theme**
 
-Themes with Draft or Rejected status can be deleted to tidy up your theme list.
+Whether you can delete a theme depends on its purchase history:
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1545454146/fc3f4c10b8ea4303f320291fddea/9b40148b-6dd7-4ecd-a0c1-72a79f3e36d3.png?expires=1794345300&signature=0128312bd0fdaba13c0f567d0b51ee296cdba82bc2ee672c37e4e72d2353e9ac&req=dSUjE817mYBbX%2FMW1HO4zbViPRgRUqNFPSDkHQmycGxoJ9gLnrDN%2B3jqj%2Fm7%0AqWTtuCMHx3Gkj7mj0rU%3D%0A)
+- **Themes with purchases:** Cannot be deleted. The delete icon is disabled. To stop new merchants from purchasing your theme, use the **Hide from Theme Store** option instead. Existing merchants retain access to the theme, including updates and support.
+
+- **Themes with no purchases:** Eligible themes can be deleted by providing a reason and confirming the deletion.
+
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2831365415/cf395b11824112197270e8ad2657/image+-3-.png?expires=1798470000&signature=a03557146b910d01ee64937e767b2f5982e8db55184ab9b517d275d579182b61&req=digkF8p4mIVeXPMW1HO4zVaIh8FqusjBu1muQS7gpP7CTbyYF7l2l0SdWZbD%0AlpFCnqFIH%2B0b%2FltUQ9M%3D%0A)
+
+**Steps to Delete a Theme**
+
+- Log in to your Partner Dashboard (https://partners.zid.sa/).
+
+- Navigate to **Themes → All Themes → Vitrin**.
+
+- Click the delete icon on the theme you want to delete.
+
+- Enter the **Reason for deletion** (required, maximum 500 characters).
+
+- Click **Delete theme** to confirm.
+
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2831364762/bfab5e98bd5c1758e5e2fd4609d0/image+-4-.png?expires=1798470000&signature=bd9957ca759b9495bc0be1b72e5af445d02653efa3494352136b9a6042874fa1&req=digkF8p4mYZZW%2FMW1HO4zT%2FGuJmifRdmNG%2FpbYVsUrF%2BX546%2Bh6wBwvqV2WY%0A9JdkHmnAx375HjS3Y8M%3D%0A)
+
+**Note:** Theme deletion is permanent and cannot be undone. The deletion reason is recorded and shared with the Zid team.
 
 # Hide Your Theme from the Theme Store
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715573299/6fb2adcf9aa0433dd2019c57865c/image.png?expires=1794345300&signature=3e4f1c2f96bf25dfca26082959830f39ad3d0d1ee8e0519a553c517061b6a59c&req=dicmE8x5noNWUPMW1HO4zR9yeqxOF7FprsqJQQ9y4UUPjJ3Gxi919eZqUHpw%0AImKefjZfkLMwz84QuVw%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2715573299/6fb2adcf9aa0433dd2019c57865c/image.png?expires=1798470000&signature=2eee57aead1f13bff7a47bc3e041d175ba5e28314e54b7f78cd093204ecd8880&req=dicmE8x5noNWUPMW1HO4zR9yeqBJFLRqrsqJQQ9y4UVT81kfiRO7KN2T3ifw%0AunwWj3JCnH752o%2BGxe0%3D%0A)
 
 You can temporarily hide a published theme from the Theme Store without unpublishing or deleting it.
 
@@ -160,7 +180,7 @@ You can make the theme visible in the Theme Store again at any time.
 
 Our team reviews new themes for essential features, flexibility, resilience, and performance. The review process takes up to 2 days, and you can track the status through the partner dashboard.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/1545454144/8c1fb15f75af640a0fa656618523/64655b31-acd1-499f-9ce3-813843bdbe40.png?expires=1794345300&signature=8af46e3b2f0513f31de04e59468f7abb992650832230e32cc4f9897afa622b36&req=dSUjE817mYBbXfMW1HO4zYaKw1rS4lIvXBV0mrsAprjWiKoaUK0suBeCV6Zm%0AgSDIQlD0FNesi2gKaK8%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/1545454144/8c1fb15f75af640a0fa656618523/64655b31-acd1-499f-9ce3-813843bdbe40.png?expires=1798470000&signature=062ae55e95bb84f9b21a71510ef54d5e4f1f285d88701847f3e0d6c8ef1a22e7&req=dSUjE817mYBbXfMW1HO4zYaKw1bV4VcsXBV0mrsApribDQ0aw0Z7snyWJZLo%0AYu9%2FOjerDlT%2FPtyptwc%3D%0A)
 
 If your theme meets our requirements, it will be considered for approval. If it lacks any requirements or needs major changes, it will be rejected.
 
@@ -188,6 +208,6 @@ Related Articles
 
 (https://help-partner.zid.sa/en/articles/11471817-publish-your-theme)
 
-- Improve Your Theme Visibility in the Zid Theme Store
+- Maintain Your Theme Support
 
-(https://help-partner.zid.sa/en/articles/17243601-improve-your-theme-visibility-in-the-zid-theme-store)
+(https://help-partner.zid.sa/en/articles/11471850-maintain-your-theme-support)

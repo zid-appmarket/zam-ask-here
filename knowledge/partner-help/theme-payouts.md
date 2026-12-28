@@ -40,7 +40,7 @@ Partners without a VAT agreement follow a separate automatic flow on the **6th o
 
 ## Where to Access Payouts
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734239563/b1c1501b5eb92a4ae200379fd00b/image+-2-.png?expires=1794346200&signature=616260475442eccb44ec01b4ea49a75fc22b30d85872da2b507fd012c689e9be&req=dickEst9lIRZWvMW1HO4zUoX25YJR1Wajz5fUvKfdlhuWafDTfrgxEY4DTli%0AtwqoZzb8naoR%2BXvolVQ%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734239563/b1c1501b5eb92a4ae200379fd00b/image+-2-.png?expires=1798470000&signature=c69dd2fe5ead5ccc3f9317f371c291d27f8ffa4b950f7a3d7b22db63f63572f5&req=dickEst9lIRZWvMW1HO4zUoX25oORFOYjz5fUvKfdljjys8cn7sOOpMagtyz%0AbMhBBhpmVbbGZS7xEaI%3D%0A)
 
 - Go to the Partner Dashboard (https://partners.zid.sa).
 
@@ -148,7 +148,7 @@ To access an automatically generated invoice:
 
 - Click **Open details**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734250505/0a28a808f20f84ac17ad883bc729/image.png?expires=1794346200&signature=aa91a97d057ec898916a2a83bbe135fa94fc93427559c7400bcf451cdff1924e&req=dickEst7nYRfXPMW1HO4zRjp%2FJjOZK18VdZ3%2FGEq3YmxnTOGO2aQFRvDPfS6%0Aj6Hl%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2734250505/0a28a808f20f84ac17ad883bc729/image.png?expires=1798470000&signature=a0fda3b0e9263d9e2dc8774c5a1a41d61ea5a7f93113eff648c26b4824f30486&req=dickEst7nYRfXPMW1HO4zRjp%2FJTJZ6t%2BVdZ3%2FGEq3YkSDEfl4CxQmhgeEuvE%0AdILq%0A)
 
 - Open **Attachments**.
 
@@ -226,7 +226,7 @@ For themes with an approved VAT agreement:
 
 - The payout status changes to **Settled**.
 
-You can access payment information and receipts from the payout details at any time.Settled (https://downloads.intercomcdn.com/i/o/u7vuis4c/1542502786/9451a25916c2bf7f85dc5dedccc9/image.png?expires=1794474000&signature=6193713f917c4cd58442fc2cc6c6f3ce57dfc0f52f93d77433b46042635be883&req=dSUjFMx%2Bn4ZXX%2FMW3Hu4gYeadfNdlUVD0Bto9Dsc%2BufJsDegOg3jMREQsy89%0AVA%3D%3D%0A)
+You can access payment information and receipts from the payout details at any time.Settled (https://downloads.intercomcdn.com/i/o/u7vuis4c/1542502786/9451a25916c2bf7f85dc5dedccc9/image.png?expires=1798578000&signature=c7fe58c5caa7fc1ba7d3673776d7b725f4ed5b2683f1a100ef119bde220a488a&req=dSUjFMx%2Bn4ZXX%2FMW3Hu4gYeadfNdmURD3Bto9Dsc%2BuckgYOET8BFIxc2969G%0AfA%3D%3D%0A)
 
 ### Non-VAT Payout Flow
 
@@ -298,11 +298,11 @@ Partner legal name; Logo (optional); CR number, if applicable; Invoice date; Zid
 
 - Saudi Account
 
-- With a VAT Certificate (https://downloads.intercomcdn.com/i/o/u7vuis4c/1610814174/fd106173d57bf12b897c3529d56b/Saudi+bank+account+%28themes+%2B+Apps%29+-+has+vat+%285%29.pdf?expires=1794474000&signature=66f603093ec73d745eda4a9efa91e1653d2f7af56aa7e10ba12252e7705cd65d&req=dSYmFsF%2FmYBYXfMW3Hu4gYKzYfQIe44iJFenk5OKBlmz4v2hVt%2BE0BJn7A%2BC%0AdQ%3D%3D%0A)
+- With a VAT Certificate (https://downloads.intercomcdn.com/i/o/u7vuis4c/1610814174/fd106173d57bf12b897c3529d56b/Saudi+bank+account+%28themes+%2B+Apps%29+-+has+vat+%285%29.pdf?expires=1798578000&signature=4ed64b6a689d1c9844b5ebffc299040d79e72f0130ccedb5b16454e11b1e57cf&req=dSYmFsF%2FmYBYXfMW3Hu4gYKzYfQId48iKFenk5OKBlnMQ53xgvvQ6pmOakv8%0AdQ%3D%3D%0A)
 
-- Without a VAT Certificate (https://downloads.intercomcdn.com/i/o/u7vuis4c/1610816722/d38c782ed3583a0f78b778283017/Saudi+bank+account+%28themes+%2B+Apps%29+dont+has+vat.pdf?expires=1794474000&signature=935c7d87b6f82e19e0a415794d9648f313a9039de588f33d2ccdd22debd9af71&req=dSYmFsF%2Fm4ZdW%2FMW3Hu4gVUBNjB2OPRO3XCd%2BnUPQJN3tkYEQUljeINCnXT%2B%0Aqw%3D%3D%0A)
+- Without a VAT Certificate (https://downloads.intercomcdn.com/i/o/u7vuis4c/1610816722/d38c782ed3583a0f78b778283017/Saudi+bank+account+%28themes+%2B+Apps%29+dont+has+vat.pdf?expires=1798578000&signature=b9dbc33df1ad16c517f335cc56262a2cffd821eb924269c0a43b46ee48d2e7fc&req=dSYmFsF%2Fm4ZdW%2FMW3Hu4gVUBNjB2NPVO0XCd%2BnUPQJOEW4fAHfCer1qbzLE0%0AyQ%3D%3D%0A)
 
-- Non-Saudi (https://downloads.intercomcdn.com/i/o/u7vuis4c/1610814511/3d32edc07e03c328381d7f9fe894/None-Saudi+bank+account+-+Themes.pdf?expires=1794474000&signature=9005d2bc1ac73061717ccfed697433da150d8abef8930d3fa36d67133594b885&req=dSYmFsF%2FmYReWPMW3Hu4gQHSUWy6tdG9VCdQRUl6sBo1tJgwKYQkWh1NOd3G%0Ang%3D%3D%0A)
+- Non-Saudi (https://downloads.intercomcdn.com/i/o/u7vuis4c/1610814511/3d32edc07e03c328381d7f9fe894/None-Saudi+bank+account+-+Themes.pdf?expires=1798578000&signature=a3dd9645e60072c3a4478e433dc754f72c3770f73659dc1a66b7ebfa2189c354&req=dSYmFsF%2FmYReWPMW3Hu4gQHSUWy6udC9WCdQRUl6sBoNVjln%2FoOtZcFdPgmO%0ApQ%3D%3D%0A)
 
 ## Tax Requirements
 

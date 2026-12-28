@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/region-language-popup-1861342m0
+# Synced from https://docs.zid.sa/region-language-popup-2536765m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-region-language-popup
@@ -7,8 +7,8 @@ title: "Region & Language Popup"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/region-language-popup-1861342m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/region-language-popup-2536765m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -60,7 +60,7 @@ The popup supports the **Zid Custom Styles system**. You can override specific s
 
 The component key for the checkout popup is **`region_settings_dialog`**.
 
-To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the Custom Styles Guide for Theme Developers. (https://docs.zid.sa/custom-styles-guide-1702191m0)
+To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the Custom Styles Guide for Theme Developers.
 
 ## Custom Region and language popup #
 
@@ -97,7 +97,7 @@ Switch OFF: Returns only a list of countries (no cities).
 "name" : "Saudi Arabia" ,
 "code" : "SA" ,
 "country_code" : "+966" ,
-"flag" : "https://zid-testing-907587157081.s3.eu-west-1.amazonaws.com/static/sa.svg" ,
+"flag" : "https://example.com/flags/sa.svg" ,
 "currency_code" : "SAR" ,
 "iso_code_2" : "SA" ,
 "iso_code_3" : "SAU" ,
@@ -123,7 +123,7 @@ Switch ON: Returns countries with cities included. Default city selections are a
 "name" : "السعودية" ,
 "code" : "SA" ,
 "country_code" : null ,
-"flag_icon" : "https://zid-testing-907587157081.s3.eu-west-1.amazonaws.com/static/sa.svg" ,
+"flag_icon" : "https://example.com/flags/sa.svg" ,
 "cities" : [
 {
 "id" : 1 ,
@@ -240,8 +240,6 @@ Exposes `window.region_settings_dialog` global object
 Fully style-able through `window.zidCustomStyles.region_settings_dialog`
 
 Optional chaining recommended
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

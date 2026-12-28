@@ -20,7 +20,7 @@ In the Zid App Market, we support two types of Applications: Public/private Appl
 
 ## 1. **Public/Private Application**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2767517078/4202680074e14258832db6c2fe6f/Screenshot+2026-10-27+at+2_43_59%E2%80%AFAM.png?expires=1794346200&signature=428dedeef738f5d935d3602cc5224444d244fe3e2a6685ee9b4dd488f65f223a&req=dichEcx%2FmoFYUfMW1HO4zcvHnLLJLUnliWGXFFYWYbWGeUnlydrCxk5Y6Nj4%0AE9HPURv7BjHMxHX3yIc%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2767517078/4202680074e14258832db6c2fe6f/Screenshot+2026-10-27+at+2_43_59%E2%80%AFAM.png?expires=1798470000&signature=40bec87d7bfb6f938475b44b7ee65fb10db0c965a4d6ed3a9565d6cb6e4daff9&req=dichEcx%2FmoFYUfMW1HO4zcvHnL7OLk%2FniWGXFFYWYbU2QHaBXZ5BTBN8Jgrw%0ARWlYBvAAWaoWev5Kms0%3D%0A)
 
 Public applications are organized into six main categories in the Zid App Market, each containing subcategories to help merchants discover relevant solutions.
 
@@ -98,7 +98,7 @@ Public applications are organized into six main categories in the Zid App Market
 
 ## 2. **Shipping Application**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2767514937/a9b651e0e13028341aae2db76923/image.png?expires=1794346200&signature=653b98638ce97b9b3b182915f622d777f077a6db6761547a74adf6a94e753b38&req=dichEcx%2FmYhcXvMW1HO4zSgUCIbTo1Ueb0nDjaxyu%2BF%2F62HzT3LJ5gM8g5jw%0AEaRW9wRB%2BJRH1lbONzM%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2767514937/a9b651e0e13028341aae2db76923/image.png?expires=1798470000&signature=db168e69fca78479801596fb9bac9ae8734fec16e547570ef2bc98ae84e7d7f6&req=dichEcx%2FmYhcXvMW1HO4zSgUCIrUoFMcb0nDjaxyu%2BE8VTW7TORVMtBYPVtA%0A5weq37R4fCXvuHLpsHU%3D%0A)
 
 This type includes any logistics services such as:
 
@@ -112,7 +112,7 @@ Shipping applications are listed under **Shipping & Fulfilment** on the public Z
 
 ## **Embedded App Tag**
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2767507764/a35a6121067dcf8254574e92fc06/image.png?expires=1794346200&signature=8c16e6b8e184f55d35cba318817596a444b4062a8720d6e7645e74778e6cacc7&req=dichEcx%2BmoZZXfMW1HO4zR9TLubuxjsnNRQHwDiNCeDImMS3gGnd1mrkBfzl%0AlrhGef%2FIT%2BmjSPbRR1c%3D%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2767507764/a35a6121067dcf8254574e92fc06/image.png?expires=1798470000&signature=fb6097bb0579c7ba10087921f8f1d6167b6e85c0f1dd7bfa3716bdae3a5b7b0d&req=dichEcx%2BmoZZXfMW1HO4zR9TLurpxT0lNRQHwDiNCeB8h6N1EnmL7MYUZyIP%0AhORuvggKElvA2Sdkh2g%3D%0A)
 
 Embedded applications are now identified with an **"Embedded"** tag on their app cards in the Zid App Market, replacing the previous separate embedded apps section.
 

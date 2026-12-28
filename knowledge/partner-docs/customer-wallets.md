@@ -1,725 +1,115 @@
 ---
-# Synced from https://docs.zid.sa/customer-wallets
+# Synced from https://docs.zid.sa/customer-wallets-2535281m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-customer-wallets
-title: "Customer Wallets"
+title: "Customer wallets"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/customer-wallets
+updated: 2026-12-28
+source_url: https://docs.zid.sa/customer-wallets-2535281m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
 
-> Customer Wallets - Zid Docs
-**Zid Docs**
+> Customer wallets - Zid Docs
+# Customer wallets
 
-Apps
+A customer wallet holds store credit a customer can spend at checkout in this store, in the store's currency. Credit comes from manual credits and from cashback rules that reward qualifying orders. This folder reads wallets and their history, credits and debits them, manages cashback rules, and reports on the program. Wallets and cashback explains the settings, the balance fields, the rules and which credit and debit routes to use.
 
-Themes Payments
+## Endpoints by sub-folder #
 
-Apps
+### Wallets and transactions #
 
-Themes Payments
+**Read wallets**
 
-(https://help-partner.zid.sa/en/)
+List customer wallets : every wallet with balances, pending cashback and next expiry; filter by balance or expiry.
 
-(https://t.me/zidpartnersthemes)
+Get customer wallet balance : one customer's balances.
 
-(https://changelog.partner.zid.sa/)
+List customer wallet transactions : credits, debits, cashback, checkout redemptions and refunds.
 
-(https://partner.zid.sa/)
+List customer cashbacks : cashback earned on orders, in every status.
 
-- 🗂️ Overview
+Export customer wallets : queue a spreadsheet for the dashboard.
 
-- 🚀 Start Here
+**Move money**
 
-- Responses
+Credit customer wallet and Debit customer wallet : one customer.
 
-- Rate Limiting
+Bulk credit customer wallets and Bulk debit customer wallets : the same amount for up to 100 customers.
 
-- Embedded Apps
+**Older paths.** Credit, debit, balance, transactions and pending cashbacks also answer under an older path with `/wallet/` in it (for example `/customers/{pk}/wallet/credit/`). They run the same code, are not documented and are due to be removed. Use the paths listed above.
 
-- StoreFront Events
+### Cashback rules #
 
-- Zid MUI
+List cashback rules , Get cashback rule
 
-- Zid SDKs
+Create cashback rule , Update cashback rule , Delete cashback rule
 
-- Our custom MCP server
+### Settings and analytics #
 
-- Zid AI Agent Skill
+**Check whether the program is switched on**
 
-- Build an app
+Get customer wallet settings
 
-- Create your First App
+**Analytics**
 
-- Justifying your scopes
+Get wallet analytics : store-wide totals.
 
-- Test your app before you submit
+Get wallet analytics by rule : totals per cashback rule.
 
-- Submitting your app for review
+## Common jobs #
 
-- Plans & billing
+**Give a customer store credit.** Read Get customer wallet balance , call Credit customer wallet once, and confirm the new entry in List customer wallet transactions . The wallet is created on the first credit.
 
-- Plans and pricing
+**Take credit back.** Read the balance and never debit more than `balance`, then call Debit customer wallet .
 
-- Creating a plan
+**Find customers with credit about to expire.** Call List customer wallets with `expiring_in_days`, using the cursor: send `after=` (empty) first, then each `next_cursor`.
 
-- Usage-based plans
+**Set up cashback.** Call Create cashback rule . An active automatic rule that overlaps another one is refused. See Wallets and cashback .
 
-- Private plans
+## Rules across the folder #
 
-- Subscription and app events
+**Headers:** `X-Manager-Token` and `Store-Id`. `Authorization` is not read. Without `Store-Id` the API returns an HTML 403 page, not JSON.
 
-- Changing a plan
+**Scopes:** reads need **Customer Wallet** (Read), writes **Customer Wallet** (Read and Write). Export customer wallets needs **Customer Wallet** (Read) although it is a POST.
 
-- Authorization
+**Store requirements:** a plan that includes customer wallets, and a store currency of SAR, AED, QAR, KWD, BHD or OMR. The merchant user behind the token needs the dashboard permission to view or manage wallets.
 
-- Authorization
+**Trailing slash:** call every path with the trailing slash shown on its page.
 
-- Public Apps OAuth Requirements
+**Customer IDs** are the numeric customer IDs from the Customers folder. The balance and cashback reads do not check that the ID is a customer of the store: an unknown ID returns zeros or an empty list, not 404.
 
-- OAuth Errors & Troubleshooting
+**Not idempotent:** credits and debits take no idempotency key. A repeated request moves money again.
 
-- Zid Bridge Tool
+**Paging differs per list:** wallets by `page` / `page_size` (1-100) or by cursor `after`; transactions by `page` / `page_size` with a `total` and no links; cashbacks and cashback rules by cursor (`next` URL), fixed 20 per page.
 
-- Merchant APIs
+**Amounts** are numbers in the balance response and decimal strings in the listings, rules and analytics.
 
-- Account
+## FAQ #
 
-- Me
-- Me
+Should I use /customers/{pk}/credit/ or /customers/{pk}/wallet/credit/?
 
-- Store
-- Store
+What happens if I debit more than the customer has?
 
-- Branding
+My credit request timed out. Can I retry it?
 
-- Localization
+Bulk credit returned 200. Did everyone get the credit?
 
-- Social
+Why does List customer wallets return 400 for after=0?
 
-- Operations
+Why does "pending cashbacks" return credited and cancelled records?
 
-- Business
+How do I download the wallet export?
 
-- Upload Logo Image
-
-- Delete Logo Image
-
-- Upload Icon Image
-
-- Delete Icon Image
-
-- Upload Cover Image
-
-- Delete Cover Image
-
-- Orders
-
-- Order Tags
-- List Order Tags
-
-- Create Order Tag
-
-- Validate Order Request
-
-- Create Order
-
-- Change Order Status
-
-- Add Order Comment
-
-- View Order
-
-- List Orders
-
-- List Custom Order Statuses
-
-- List Order Credit Notes
-
-- Get Orders Highlights
-
-- Order Fulfillment Inventories
-
-- Bulk Create/Update Custom Order Statuses
-
-- Reverse Orders
-
-- Create Reverse Orders
-
-- Create Reverse Orders Waybill
-
-- Add Reverse Order Reasons
-
-- List Reverse Reasons
-
-- Calculate Reverse Totals
-
-- Create refund for reverse order
-
-- Upload bank transfer receipt
-
-- Update return products
-
-- Order Details – View for Return
-
-- Abandoned Carts
-
-- List Carts
-
-- View Cart
-
-- Validate Abandoned Cart Messages
-
-- Send Abandoned Cart Notification Manually
-
-- Products
-
-- Managing Products
-- Create Product Types
-
-- Create Product
-
-- List Products
-
-- View Product
-
-- List Product Settings
-
-- Update Product
-
-- Bulk Update Products
-
-- Delete Product
-
-- Digital Vouchers
-- List Vouchers
-
-- Order Vouchers
-
-- Create Voucher
-
-- Import Vouchers
-
-- Export Vouchers
-
-- Update Voucher
-
-- Remove Voucher
-
-- Product Categories
-- List Categories
-
-- View Category
-
-- Create Category
-
-- Create Subcategory
-
-- Update Category
-
-- Assign Product to Category
-
-- Bulk Assign Products to Category
-
-- Publish Category
-
-- Detach Category from All Products
-
-- Remove Product from Category
-
-- Set Categories Nesting
-
-- Delete Category Cover Image
-
-- Upload Category Cover Image
-
-- Delete Category
-
-- Delete Category Image
-
-- Upload Category Image
-
-- Update Category
-
-- Product Brands
-- List Brands
-
-- Single Brand
-
-- Product Badge
-- List Badges
-
-- Product Attributes
-- List Attributes
-
-- View Attribute
-
-- Create Attribute
-
-- Update Attribute
-
-- Delete Attribute
-
-- Product Attribute Presets
-- List Presets
-
-- Create Preset
-
-- Update Preset
-
-- Delete Preset
-
-- Product Variants
-- Create Variants
-
-- Create Custom Option
-
-- Update Custom Option
-
-- Delete Custom Option Field
-
-- Create Custom Input Field
-
-- Update Custom Input Field
-
-- Delete Custom Input Field
-
-- Product Sorting
-- Set Manual Product Order
-
-- Reset Manual Product Order
-
-- Product Images
-- List Images
-
-- Upload Image
-
-- Update Image Order
-
-- Delete Image
-
-- Product Availability Notifications
-- Notification Stats
-
-- Noticiation Settings
-
-- List Notifications
-
-- Create Notification
-
-- Update Settings
-
-- Send Notification Email
-
-- Export Notifications
-
-- Product Export
-- Email All Products to Store Owner
-
-- Import Products via CSV or xlsx File
-
-- Product Stock
-- Retrieve Product Stock
-
-- List Product Stock Records
-
-- Create Product Stock
-
-- Update Product Stock
-
-- Bulk Update Product Stock Records
-
-- Product Questions & Answers
-- Retrieve Product Question
-
-- Retrieve Product Answer
-
-- List Product Questions
-
-- List Answers for Question
-
-- Create Product Question
-
-- Create Product Answer
-
-- Update Product Question
-
-- Update Product Answer
-
-- Delete Product Question
-
-- Delete Product Answer
-
-- List Store Product Questions
-
-- Product Reviews
-- List Reviews
-
-- Count Reviews
-
-- Digital Products
-- Create Downloadable Product
-
-- Generate Upload URL
-
-- Upload File to S3
-
-- Create Product Downloadable
-
-- Get Product Downloadables
-
-- Delete Product Downloadable
-
-- List Store Downloadables
-
-- Create Store Downloadable
-
-- Delete Store Downloadable
-
-- Inventories
-
-- Create Location
-
-- Update Location
-
-- Update Product Stock for Location
-
-- List Locations
-
-- View Location
-
-- Shipping
-
-- List Store Shipping Methods
-
-- Marketing
-
-- Coupons
-
-- List Coupons
-
-- View Coupon
-
-- Create Coupon
-
-- Generate Bulk Coupons
-
-- Duplicate Coupon
-
-- Duplicate Bulk Coupons
-
-- Update Coupon Note
-
-- Update Coupon
-
-- Update Bulk Coupons
-
-- Update Coupon Status
-
-- Update Bulk Coupons Status
-
-- Delete Coupon
-
-- Delete Bulk Coupons
-
-- Bundle Offers
-
-- List Bundle Offers
-
-- View Bundle Offer
-
-- Create Bundle Offer
-
-- Update Bundle Offer
-
-- Delete Bundle Offer
-
-- Bulk Delete Bundle Offers
-
-- Loyalty Program
-
-- Loyalty Program Status
-
-- Loyalty Program Details
-
-- Loyalty Program Info
-
-- Customer Loyalty Summary
-
-- Customer Points History
-
-- Activate Loyalty Program
-
-- Set Points Expiration Rules
-
-- Update Cashback Rule
-
-- Create Points Redemption Method
-
-- Update Points Redemption Method
-
-- Delete Points Redemption Method
-
-- Adjust Customer Points
-
-- Update Redemption Method Status
-
-- Loyalty Program Analytics
-
-- Loyalty Program Settings
-
-- Customer Wallets
-
-- Cashback Rules
-- List Cashback Rules
-
-- Create Cashback Rule
-
-- Retrieve Cashback Rule
-
-- Update Cashback Rule
-
-- Delete Cashback Rule
-
-- Wallet Analytics
-- Get Wallet Analytics
-
-- Get Wallet Analytics by Rule
-
-- Manager Customer Wallet
-- List Customer Wallets
-
-- Bulk Credit Customer Wallets
-
-- Bulk Debit Customer Wallets
-
-- Export Customer Wallets
-
-- Get Customer Wallet Balance
-
-- Credit Customer Wallet
-
-- Debit Customer Wallet
-
-- Customer Pending Cashbacks
-
-- Customer Wallet Transactions
-
-- Customers
-
-- Customer Tags
-- List Customer Tags
-
-- Add Customer Tag
-
-- ْUpdate Customer Tag
-
-- Delete Customer Tag
-
-- Customer Portal Tickets
-- List Customer Portal Tickets
-
-- Customer Portal Ticket Detail
-
-- List Customers
-
-- View Customer
-
-- Primary Customer List
-
-- FInd Customer By Phone Number
-
-- Customer Profile
-
-- Add Customer
-
-- Update Customer
-
-- Delete Customer
-
-- Add Bulk Customers
-
-- Import Customers
-
-- Store Settings
-
-- 📄 User Roles and Permissions
-
-- Retrieve Store Manager Profile
-
-- Retrieve VAT Settings
-
-- List Payment Methods
-
-- List Store Operating Countries
-
-- OneSignal Store Settings
-
-- Create or Update OneSignal Store Settings
-
-- Get Payment Options
-
-- Countries and Cities
-
-- List Countries
-
-- List Cities for Country
-
-- Blogs
-
-- Settings
-- Create
-
-- List
-
-- Categories
-- Create
-
-- List
-
-- Bulk Activate
-
-- Bulk Deactivate
-
-- Bulk Delete
-
-- Retrieve
-
-- Destroy
-
-- Partial Update
-
-- Bulk Add To Posts
-
-- Bulk Remove From Posts
-
-- Bulk Delete Blog Categories
-
-- Posts
-- Media
-- List
-
-- Create
-
-- Destroy
-
-- Create
-
-- List
-
-- Retrieve
-
-- Partial Update
-
-- Destroy
-
-- Archive
-
-- Publish
-
-- Bulk Archive
-
-- Bulk Publish
-
-- Bulk Delete
-
-- Export Posts
-
-- Import Template
-
-- Import Posts
-
-- Tags
-- Create
-
-- List
-
-- Retrieve
-
-- Partial Update
-
-- Destroy
-
-- Bulk Delete Tags
-
-- Bulk Add To Posts
-
-- Bulk Remove From Posts
-
-- Storefront
-- Posts
-- List
-
-- Retrieve
-
-- Categories
-- List
-
-- Retrieve
-
-- Tags
-- List
-
-- Webhooks
-
-- Overview
-
-- Webhook Health Tracking
-
-- Events
-- Order
-
-- Product
-
-- Abandoned Cart
-
-- Customer
-
-- Product Category
-
-- APIs
-- Health Summary
-
-- Broken Webhooks
-
-- Recover Broken Webhooks
-
-- List Webhooks
-
-- Create Webhook
-
-- Delete Webhook
-
-- Delete Webhook By subscriber
-
-- App Management
-
-- Events
-
-- APIs
-- Update Usage-Based Charges
-
-- Subscription Details
-
-- Add-on Purchases
-
-# Customer Wallets
-
-Cashback Rules
-
-Wallet Analytics
-
-Manager Customer Wallet
+Why does Get customer wallet balance return zeros for a customer ID that does not exist?
 
 Previous
 
-Loyalty Program Settings
+Remove customer tag
 
 Next
 
-Cashback Rules
+Wallets and cashback

@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/cart-jinja-1914520m0
+# Synced from https://docs.zid.sa/cart-jinja-2536716m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-cart-jinja
@@ -7,8 +7,8 @@ title: "cart.jinja"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/cart-jinja-1914520m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/cart-jinja-2536716m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -60,7 +60,7 @@ When adding a custom coupon section to `cart.jinja`, check the `store.settings.c
 
 When the setting is `false`, do not render the coupon input, apply button, applied coupon details, remove button, or coupon-related messages.
 
-See **Coupon Form Visibility (https://docs.zid.sa/show-or-hide-the-coupon-code-field-in-a-zid-theme-2283520m0)** for the complete implementation, JavaScript safeguards, testing steps, and troubleshooting guidance.
+See ** Coupon Form Visibility ** for the complete implementation, JavaScript safeguards, testing steps, and troubleshooting guidance.
 
 ## Bank Discounts #
 
@@ -84,7 +84,7 @@ If the Bank Discounts component is not included, available Bank Discounts will n
 
 Bank Discounts require **ZidPay**.
 
-See **Bank Discounts (https://docs.zid.sa/bank-discounts-2332488m0)** for the complete integration requirements.
+See ** Bank Discounts ** for the complete integration requirements.
 
 ## Example #
 
@@ -116,8 +116,6 @@ See **Bank Discounts (https://docs.zid.sa/bank-discounts-2332488m0)** for the co
 {% endif %}
 {% endblock %}`
 ```
-
-Modified at 2026-08-20 10:32:37
 
 Previous
 

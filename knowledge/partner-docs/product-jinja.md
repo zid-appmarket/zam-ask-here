@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/product-jinja-1914519m0
+# Synced from https://docs.zid.sa/product-jinja-2536715m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-product-jinja
@@ -7,8 +7,8 @@ title: "product.jinja"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/product-jinja-1914519m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/product-jinja-2536715m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -123,7 +123,7 @@ Bank Discounts require ZidPay. The component displays Bank Discount offers that 
 
 If the component is not included, available Bank Discounts will not appear on the product details page.
 
-See **Bank Discounts** (https://docs.zid.sa/bank-discounts-2332488m0) for the complete integration requirements.
+See **Bank Discounts** for the complete integration requirements.
 
 ## Example #
 
@@ -157,8 +157,6 @@ See **Bank Discounts** (https://docs.zid.sa/bank-discounts-2332488m0) for the co
 </button>
 {% endblock %}`
 ```
-
-Modified at 2026-09-15 09:52:54
 
 Previous
 

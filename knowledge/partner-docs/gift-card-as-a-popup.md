@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/gift-card-as-a-popup-1697835m0
+# Synced from https://docs.zid.sa/gift-card-as-a-popup-2536760m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-gift-card-as-a-popup
@@ -7,8 +7,8 @@ title: "Gift Card as a Popup"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/gift-card-as-a-popup-1697835m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/gift-card-as-a-popup-2536760m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -114,7 +114,7 @@ In the example above, the **component key** for the gift dialog is clearly shown
 
 You can use this key in your `window.zidCustomStyles` object to apply any style overrides specific to the gift feature.
 
-To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the **Custom Styles Guide for Theme Developers**. (https://docs.zid.sa/custom-styles-guide-1702191m0)
+To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the **Custom Styles Guide for Theme Developers**.
 
 ## Summary #
 
@@ -149,8 +149,6 @@ The dialog automatically closes on successful submission.
 Listen to the `vitrin:gift:submitted` event to update your cart dynamically without refetching.
 
 Use `cart.gift_card_details` to display existing gift details in the cart.
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

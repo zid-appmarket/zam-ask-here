@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/zid-sdks-2008123m0
+# Synced from https://docs.zid.sa/zid-sdks-2536528m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-zid-sdks
@@ -7,8 +7,8 @@ title: "Zid SDKs"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/zid-sdks-2008123m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/zid-sdks-2536528m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -55,8 +55,6 @@ Coming soon...
 ### Typescript #
 
 Coming soon...
-
-Modified at 2026-03-09 19:32:49
 
 Previous
 

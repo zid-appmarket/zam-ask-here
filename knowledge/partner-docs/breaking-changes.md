@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/breaking-changes-1379320m0
+# Synced from https://docs.zid.sa/breaking-changes-2536707m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-breaking-changes
@@ -7,8 +7,8 @@ title: "Breaking Changes"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/breaking-changes-1379320m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/breaking-changes-2536707m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -38,29 +38,27 @@ Old (Twig) New (Jinja)
 
 `products-questions.twig` `questions.jinja`
 
-Deprecated Templates
+Account templates
 
-The following templates will not be allowed to be overriden by themes, but instead provided by zid's storefront system:
-
-(`account-addresses.twig`,`account-profile.twig`,`account-orders.twig`,`account-wishlist.twig`)
+Zid's storefront provides the account pages. A theme can still override `account_profile.jinja`, `account_orders.jinja`, `account_wishlist.jinja`, `loyalty_program.jinja` and `address_form.jinja`: see Overridable Templates . `account_addresses.jinja` is a legacy template: see Legacy Templates .
 
 ## Templates renamed #
 
-#### some templates names were standardazed to use underscore instead of dashes #
+#### Some template names now use underscores instead of dashes #
 
-`shipping-and-payment.twig` is now `shipping_payment.jinja` (https://0qyg3ujwfd.apidog.io/shipping-payment-jinja-1370855m0)
+`shipping-and-payment.twig` is now `shipping_payment.jinja`
 
-`404.twig` was renamed to `404_not_found.jinja` (https://0qyg3ujwfd.apidog.io/shipping-payment-jinja-1370855m0)
+`404.twig` was renamed to `404_not_found.jinja`
 
-`account-addresses.twig` was renamed to `account_addresses.jinja` (https://0qyg3ujwfd.apidog.io/shipping-payment-jinja-1370855m0)
+`account-addresses.twig` was renamed to `account_addresses.jinja`
 
-`account-profile.twig` was renamed to `account_profile.jinja` (https://0qyg3ujwfd.apidog.io/shipping-payment-jinja-1370855m0)
+`account-profile.twig` was renamed to `account_profile.jinja`
 
-`account-orders.twig` was renamed to `account_orders.jinja` (https://0qyg3ujwfd.apidog.io/shipping-payment-jinja-1370855m0)
+`account-orders.twig` was renamed to `account_orders.jinja`
 
-`account-wishlist.twig` was renamed to `account_wishlist.jinja` (https://0qyg3ujwfd.apidog.io/shipping-payment-jinja-1370855m0)
+`account-wishlist.twig` was renamed to `account_wishlist.jinja`
 
-`products-questions.twig` was renamed to `questions.jinja` (https://0qyg3ujwfd.apidog.io/shipping-payment-jinja-1370855m0)
+`products-questions.twig` was renamed to `questions.jinja`
 
 ### Global variables #
 
@@ -73,8 +71,6 @@ Auth state has been simplified, now you can use `window.isAuthenticated` and `wi
 `product.unavailable` is deprecated. You can use `not product.in_stock` instead.
 
 using `request.query` is deprecated. Use `session.query_params`.
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

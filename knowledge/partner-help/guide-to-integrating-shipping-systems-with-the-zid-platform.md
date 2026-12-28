@@ -42,7 +42,7 @@ Here are the steps to create the application in the Partner Dashboard:
 
 - **Define the Exact App Category (Critical Step):** You will be asked to precisely define the type of shipping service. Options include: **Fulfillment & Shipping**, or **Shipping Only / Last Mile**.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484011263/d5009c9585501a3ead3aa217c924/image.png?expires=1794346200&signature=fa9894ad32df976f12754e304d77afcd000324a97f31f514fbfbfd8511e68893&req=diQvEsl%2FnINZWvMW1HO4zZVfc3%2BivAVvaEMVyL1YvbDWFJtkQamrfWqTqOMB%0A2bdx%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484011263/d5009c9585501a3ead3aa217c924/image.png?expires=1798470000&signature=890930a6c3b0b01d36c658a1154bb916cda578bc87a11f7a3049de89ae16784c&req=diQvEsl%2FnINZWvMW1HO4zZVfc3OlvwNtaEMVyL1YvbCZAMCFxSIJqzvZMaEq%0ACn%2Fx%0A)
 
 **Very Important Warning:** Selecting the application type in step (4) is an **irreversible action**. Please ensure you select the exact category that matches your company's business model before saving.
 
@@ -72,7 +72,7 @@ After creating the application through the Partner Dashboard, we now move to und
 
 - **Help Center:** Zid provides a "Help Center," which is a highly important reference for developers and shipping companies before starting. This center helps you understand how the merchant manages their store and how orders are created and processed within the dashboard, giving you an accurate picture of the Order Journey and how your service will intervene.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484007687/aa86a1a11e9b0b336480db26aef6/image.png?expires=1794346200&signature=584c87768752fdde4248340432fb004a39c035a71a1d4a3d4afb3be3aaf40f49&req=diQvEsl%2BmodXXvMW1HO4zRaSOE5UZ%2BacqRxtoMfsINoltSdgjNJBULq6z58s%0ASMRF%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484007687/aa86a1a11e9b0b336480db26aef6/image.png?expires=1798470000&signature=3601816ae74780855c49badf02b01e430f4fad7036a5d2c5e81a29144d11ace1&req=diQvEsl%2BmodXXvMW1HO4zRaSOEJTZOCeqRxtoMfsINrogD5hcIVwejVLGIM6%0AkP6g%0A)
 
 ## **VI. Technical Documentation & APIs**
 
@@ -92,7 +92,7 @@ This step is the technical backbone of the integration process. For your applica
 
 - Upon clicking "Activate," the merchant views the service details and grants your application the authorization to manage their orders. At this precise moment, the Tokens are sent to your system.
 
-(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484032985/d9aee5bbace16a37ad7d90b4d1fe/image.png?expires=1794346200&signature=b31a863a7e78d4586a484c0f49a55e371142f1be918eabdf1f4e4fc015b66763&req=diQvEsl9n4hXXPMW1HO4zUUpgKGn44Cr9DW4wCJU9pVdc8bfOJ3NVON7cay%2B%0As3Qp%0A)
+(https://downloads.intercomcdn.com/i/o/u7vuis4c/2484032985/d9aee5bbace16a37ad7d90b4d1fe/image.png?expires=1798470000&signature=d08ab47ce9e2166e7d39d692bd46559be5e790548b40f92ca13dbaa577e3e5af&req=diQvEsl9n4hXXPMW1HO4zUUpgK2g4Iap9DW4wCJU9pXIkvfKbjTbyAKWrFwa%0A%2B2JE%0A)
 
 **Note on Development Store:** During the development phase, you will be able to see and activate your test application through your own dedicated development store (linked to your account). This application will not be visible to other Zid merchants until it is fully approved and published.
 

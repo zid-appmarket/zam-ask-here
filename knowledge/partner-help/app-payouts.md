@@ -7,7 +7,7 @@ title: "App Payouts"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
+updated: 2026-11-17
 source_url: https://help-partner.zid.sa/en/articles/11501759-app-payouts
 tags: [from-docs-site, partner-help-center]
 language: en
@@ -19,6 +19,10 @@ language: en
 - Partner Help Articles (https://help-partner.zid.sa/en/collections/7487261-partner-payouts?utm_source=chatgpt.com)
 
 Related Articles
+
+- Old: Explore the Previous Partner Dashboard
+
+(https://help-partner.zid.sa/en/articles/8635324-old-explore-the-previous-partner-dashboard)
 
 - Get Started with Partner Payouts
 
@@ -35,7 +39,3 @@ Related Articles
 - Theme Payouts
 
 (https://help-partner.zid.sa/en/articles/17432699-theme-payouts)
-
-- New: Explore Your Partner Dashboard
-
-(https://help-partner.zid.sa/en/articles/17731590-new-explore-your-partner-dashboard)

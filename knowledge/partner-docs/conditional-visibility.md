@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/conditional-visibility-1379350m0
+# Synced from https://docs.zid.sa/conditional-visibility-2536736m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-conditional-visibility
@@ -7,8 +7,8 @@ title: "Conditional Visibility"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/conditional-visibility-1379350m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/conditional-visibility-2536736m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -48,8 +48,6 @@ You can toggle the visibility of settings by adding the field `visible_if` to an
 }
 `
 ```
-
-Modified at 2026-07-30 11:49:13
 
 Previous
 

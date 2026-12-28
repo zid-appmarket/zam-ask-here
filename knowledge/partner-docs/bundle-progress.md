@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/bundle-progress-2470540m0
+# Synced from https://docs.zid.sa/bundle-progress-2536774m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-bundle-progress
@@ -7,8 +7,8 @@ title: "Bundle Progress"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/bundle-progress-2470540m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/bundle-progress-2536774m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -132,7 +132,7 @@ Class Element
 
 `.zid-kit-bundle-progress-success` Set completed message
 
-To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the Custom Styles Guide for Theme Developers. (https://docs.zid.sa/custom-styles-guide-1702191m0)
+To understand the complete flow of the Custom Styles system — including structure, validation, and advanced usage — please refer to the Custom Styles Guide for Theme Developers.
 
 ## JavaScript API #
 
@@ -290,12 +290,10 @@ Fully customizable through `window.zidCustomStyles.bundle_progress`
 
 Responsive layout for desktop and mobile
 
-Modified at 2026-10-28 09:34:45
-
 Previous
 
 New Gifting Experience
 
 Next
 
-Scripts
+Display Images for Product Customization Choices

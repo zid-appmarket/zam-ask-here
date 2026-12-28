@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/brands-jinja-2427114m0
+# Synced from https://docs.zid.sa/brands-jinja-2536728m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-brands-jinja
@@ -7,8 +7,8 @@ title: "brands.jinja"
 product: theme_market
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/brands-jinja-2427114m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/brands-jinja-2536728m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -90,9 +90,7 @@ Property Description
 
 Brand routes are not currently supported by `url_for()`. To link to an individual brand page, use `/brands/{{ brand.slug }}`.
 
-See also: **brand.jinja** (https://docs.zid.sa/brand-jinja-2427123m0) for displaying a specific brand and its products.
-
-Modified at 2026-09-15 10:00:26
+See also: **brand.jinja** for displaying a specific brand and its products.
 
 Previous
 

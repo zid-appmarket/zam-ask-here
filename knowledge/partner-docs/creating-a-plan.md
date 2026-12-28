@@ -1,5 +1,5 @@
 ---
-# Synced from https://docs.zid.sa/creating-a-plan-2490912m0
+# Synced from https://docs.zid.sa/creating-a-plan-2536536m0
 # Do not hand-edit: scripts/sync_docs.py overwrites this file.
 # Correct the upstream page instead, then re-run the sync.
 id: pd-creating-a-plan
@@ -7,8 +7,8 @@ title: "Creating a plan"
 product: zam
 audience: all
 status: verified
-updated: 2026-11-10
-source_url: https://docs.zid.sa/creating-a-plan-2490912m0
+updated: 2026-12-28
+source_url: https://docs.zid.sa/creating-a-plan-2536536m0
 tags: [from-docs-site, partner-docs]
 language: en
 ---
@@ -30,7 +30,7 @@ Your app has no more than 8 plans
 
 All plans are the same type — either all recurring, or all usage-based
 
-You have decided how your app will track subscriptions — webhook events, the Subscription Details endpoint, or both. See Subscription and app events
+You have decided how your app will track subscriptions — webhook events, the Subscription Details endpoint, or both. See Track subscriptions and App events
 
 ## Step 1: Choose the plan type #
 
@@ -42,7 +42,7 @@ Pick one of three types. The fields you fill in depend on which you choose.
 
 **Usage-based** — a starting price plus charges based on consumption.
 
-Remember: all of your app's plans must be the same type. A free plan can sit alongside recurring plans, but recurring and usage-based plans cannot be mixed.
+Remember: all of your app's plans must be the same type. A free plan can sit alongside recurring plans, but recurring and usage-based plans cannot be mixed, and a free plan cannot be combined with usage-based plans.
 
 ## Step 2: Fill in the shared fields #
 
@@ -94,7 +94,7 @@ Usage-based plans do not support free trials, installation fees or offers. A usa
 
 ## Installation fee (one-time fee) #
 
-In the dashboard this field is described as "the additional charges required at the first time of your app installation" . It adds a one-off amount on top of the plan price, charged when a merchant first subscribes to your app.
+In the dashboard, turn on **Charge a one-time setup fee** and enter the **One-time fee (SAR)**. It adds a one-off amount on top of the plan price, charged when a merchant first subscribes to your app.
 
 **It is charged once per merchant, ever.**
 
@@ -118,7 +118,7 @@ Offers are available on **recurring plans only**. Choose one of two kinds:
 
 **Buy X, get Y free** — the merchant subscribes for the plan period and gets extra free time. The free period must be a whole number of months, or exactly 1 year, and it cannot be longer than the plan's own duration.
 
-**Discount** — a percentage off the plan price, up to 60%.
+**Percentage discount** — 1% to 60% off the plan price, for a **Discount period** of whole months or 1 year, no longer than the plan's duration.
 
 Offers cannot be added to free plans or usage-based plans.
 
@@ -130,7 +130,7 @@ Plan changes are sent to Zid for review before they go live. You can save your w
 
 Limit
 
-Plans per app 8
+Public plans per app 8 (private plans are not counted)
 
 Plan name 50 characters
 
@@ -151,8 +151,6 @@ Installation fee At least 1 SAR, charged once per merchant
 Discount offer Up to 60%
 
 Currency SAR only
-
-Modified at 2026-10-28 06:29:26
 
 Previous
 
